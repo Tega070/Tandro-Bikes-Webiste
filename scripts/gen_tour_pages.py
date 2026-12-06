@@ -73,6 +73,21 @@ HEAD_CSS = r"""
     .mobile-links a { display: block; text-align: center; font-size: clamp(28px, 9vw, 40px); line-height: 1.2; }
     @media (min-width: 1024px) { .nav-links { display: flex; gap: 20px; } .nav-links a { white-space: nowrap; } .hamburger { display: none; } .lang-dropdown { display: block; } .mobile-lang-toggle { display: none; } }
     @media (min-width: 1280px) { .nav-social { display: flex; } .nav-links { gap: 32px; } }
+    /* Small phones: keep logo, Book Now and menu button on one line */
+    .footer-socials { flex-wrap: wrap; }
+    @media (max-width: 400px) {
+      #navbar { padding-left: 12px; padding-right: 12px; }
+      #navbar .nav-inner { gap: 8px; }
+      #navbar .nav-logo { gap: 6px; flex-shrink: 0; }
+      #navbar .nav-logo img { height: 36px; }
+      #navbar .nav-logo-name { font-size: 18px; }
+      #navbar .nav-logo-bike-stack img { width: 16px; }
+      #navbar .nav-right { gap: 6px; }
+      #navbar .btn-book { height: 36px; padding: 0 12px; gap: 6px; font-size: 12px; }
+      #navbar .hamburger { min-width: 40px; padding: 6px; }
+    }
+    @media (max-width: 359px) { #navbar .btn-book svg { display: none; } }
+    @media (max-width: 400px) { html[lang="ru"] #navbar .btn-book { padding: 0 10px; font-size: 11px; } }
 
     section { padding: 80px 16px; }
     .container { max-width: var(--max-w); margin: 0 auto; }
