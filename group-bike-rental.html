@@ -320,8 +320,15 @@
     .glass .btn-main { width: 100%; margin-top: 22px; }
     .glass-plus { margin-top: 14px; padding: 12px 14px; border-radius: 10px; background: rgba(74,222,128,0.1); border: 1px solid rgba(74,222,128,0.28); font-size: 14px; line-height: 1.5; color: #dcfce7; }
     .glass-plus strong { color: var(--white); }
-    .glance-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: var(--white); }
-    .glance-row:last-child { border-bottom: none; padding-bottom: 4px; }
+    .glance-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; padding: 14px 14px 14px 16px; border-radius: 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: var(--white); transition: background var(--transition), border-color var(--transition), transform var(--transition); }
+    .glass-label + .glance-row { margin-top: 14px; }
+    .glance-row > span:first-child { min-width: 0; }
+    .glance-row:hover { background: rgba(255,255,255,0.09); border-color: rgba(74,222,128,0.45); transform: translateY(-1px); }
+    .glance-row:focus-visible { outline: 2px solid #4ade80; outline-offset: 2px; }
+    .glance-end { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+    .glance-go { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--white); background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); transition: background var(--transition), border-color var(--transition), transform var(--transition); }
+    .glance-row:hover .glance-go { background: var(--green); border-color: var(--green); transform: translateX(3px); }
+    @media (max-width: 400px) { .glance-price { font-size: 28px; } .glance-end { gap: 8px; } .glance-go { width: 28px; height: 28px; } }
     .glance-name { display: block; font-family: var(--font-heading); font-weight: 700; font-size: 16px; transition: color var(--transition); }
     .glance-sub { display: block; font-size: 12.5px; color: rgba(255,255,255,0.55); margin-top: 2px; }
     .glance-row:hover .glance-name { color: #4ade80; }
