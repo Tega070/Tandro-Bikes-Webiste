@@ -371,10 +371,8 @@ LOCALBUSINESS_LD = r"""  <script type="application/ld+json">
     "image": "https://www.tandrobikes.com/Images/Tandro%20Logo%20Without%20BG.png",
     "url": "https://www.tandrobikes.com/",
     "telephone": "+995599373788",
-    "priceRange": "50-200 GEL",
+    "priceRange": "50-250 GEL",
     "address": { "@type": "PostalAddress", "streetAddress": "8 Peristsvaleba Street", "addressLocality": "Tbilisi", "postalCode": "0179", "addressCountry": "GE" },
-    "geo": { "@type": "GeoCoordinates", "latitude": 41.721046, "longitude": 44.7896721 },
-    "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "09:00", "closes": "15:00" },
     "sameAs": ["https://www.instagram.com/tandrobikes/", "https://www.facebook.com/profile.php?id=100087942223965", "https://maps.app.goo.gl/dW8tMeMxYSkNPnKz7"]
   }
   </script>
@@ -664,7 +662,7 @@ TOURS = [
             "<strong>French Quarter &amp; Jewish District</strong> — Explore Kutaisi's multicultural roots",
             "<strong>1st &amp; 3rd Public Schools</strong> — Where Georgian education history began",
             "<strong>Rioni Water Dam</strong> — A quiet riverside spot with great picture spots",
-            "<strong>Optional: Bagrati Cathedral</strong> — A UNESCO-listed masterpiece with sweeping views",
+            "<strong>Optional: Bagrati Cathedral</strong> — An 11th-century masterpiece with sweeping views",
         ],
         best_for="Best for: solo travelers, couples &amp; families — total beginners welcome.",
         wa_text="Hi%2C+I%27m+interested+in+the+Kutaisi+City+Ride+tour!",
@@ -683,7 +681,7 @@ TOURS = [
         title_html="Winery<br><span>Tour</span>",
         sub="35km through quiet countryside roads to one of Georgia's most celebrated natural wine producers.",
         photos=[dict(src="Images/Winery Tour image.jpeg", alt="Baia's Winery bike tour")],
-        description="Cycle 35 km from Kutaisi through quiet countryside roads to Baia's Winery in the village of Obcha — one of Georgia's most celebrated natural wine producers. A scenic, relaxed ride for casual cyclists. Once the tasting is done, a car picks you up for the ride back. Optional upgrade — return to Kutaisi by car.",
+        description="Cycle 35 km from Kutaisi through quiet countryside roads to Baia's Winery in the village of Obcha — one of Georgia's most celebrated natural wine producers. A scenic, relaxed ride for casual cyclists. Once the tasting is done, a car picks you up for the ride back.",
         highlights_title="Winery Tour Highlights",
         highlights=[
             "<strong>Scenic 35 km countryside ride</strong> — quiet roads, Georgian landscape",

@@ -156,9 +156,9 @@ TOURS = [
         title_html="Kutaisi Bike Tour<br><span>City Center &amp; Riverside</span>",
         sub="Explore Georgia's oldest city in a unique and memorable way: by bike. Ride through its fascinating landmarks and view the city from a fresh perspective.",
         cta_label="Check Availability",
-        intro="Ready to pedal through history? This fun, active, and informative ride allows you to cover a lot, while diving deep into Kutaisi's culture, history, and charm. It's perfect for all fitness levels. A friendly, knowledgeable local guide brings the city's stories to life as you ride past its most iconic landmarks and hidden gems — with the option to climb a gentle hill to the UNESCO-listed Bagrati Cathedral.",
+        intro="Ready to pedal through history? This fun, active, and informative ride allows you to cover a lot, while diving deep into Kutaisi's culture, history, and charm. It's perfect for all fitness levels. A friendly, knowledgeable local guide brings the city's stories to life as you ride past its most iconic landmarks and hidden gems — with the option to climb a gentle hill to the 11th-century Bagrati Cathedral.",
         facts=[
-            (ICON_CLOCK, "Duration", "2 hours"),
+            (ICON_CLOCK, "Duration", "2 hours (about 2.5 hours with the optional Bagrati ascent)"),
             (ICON_USERS, "Group Size", "Minimum 2 people per booking · private groups available"),
             (ICON_FLAG, "Guide", "Live, English-speaking local guide"),
             (ICON_SUN, "Cancellation", "Free cancellation up to 24 hours in advance"),
@@ -171,7 +171,7 @@ TOURS = [
             ("Photo Opportunities", "Cross the famous iconic White Bridge and the Rustaveli Bridge, capturing beautiful river and mountain views."),
             ("Local Life", "Discover the city's oldest educational institutions, the 1st and 3rd Public Schools, and the Rioni riverside settlements."),
             ("Engineering Marvel", "View the impressive Soviet-era architecture of the Gumati Water Dam."),
-            ("Optional Ascent — Bagrati Cathedral (UNESCO)", "Choose to climb a gentle hill, only 1 km from the center, to visit the breathtaking 11th-century Bagrati Cathedral, a magnificent UNESCO World Heritage monument with stunning city views."),
+            ("Optional Ascent — Bagrati Cathedral", "Choose to climb a gentle hill, only 1 km from the center, to visit the breathtaking 11th-century Bagrati Cathedral, a landmark of medieval Georgian architecture with stunning city views."),
         ],
         day_blocks=[
             ("Your Local Expert", "A friendly, knowledgeable local guide brings Kutaisi's history and stories to life, making sure you're comfortable, safe, and enjoying every moment of your active exploration."),
@@ -184,7 +184,7 @@ TOURS = [
             ("White Bridge, Kutaisi", "~20 min", "Crossing the iconic bridge for river and mountain views."),
             ("Gumati 1 HPP", "~40 min", "Riding along the riverside to view the Soviet-era hydroelectric dam."),
             ("Secret Stop", "~20 min", "A local, off-the-guidebook spot your guide will share along the way."),
-            ("Bagrati Cathedral (Optional)", "~40 min", "A gentle climb to the 11th-century UNESCO cathedral, before returning to Hotel Terrace Kutaisi."),
+            ("Bagrati Cathedral (Optional)", "~40 min", "A gentle climb to the 11th-century cathedral, before returning to Hotel Terrace Kutaisi."),
         ],
         included=[
             "A bike for each person",
