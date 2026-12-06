@@ -478,18 +478,6 @@
     .cta-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
     .cta-chips li { font-family: var(--font-heading); font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.88); background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); padding: 7px 12px; border-radius: 999px; }
 
-    /* Feature banner (article promo) */
-    .promo { position: relative; display: grid; overflow: hidden; border-radius: 20px; background: #07111f; color: var(--white); box-shadow: 0 24px 60px rgba(15,23,42,0.18); }
-    @media (min-width: 860px) { .promo { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); } }
-    .promo-img { position: relative; min-height: 220px; background-size: cover; background-position: center; }
-    .promo-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,17,31,0.6), transparent 60%); }
-    .promo-body { padding: 32px 26px; display: flex; flex-direction: column; justify-content: center; }
-    @media (min-width: 860px) { .promo-body { padding: 44px 44px; } }
-    .promo-k { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #4ade80; }
-    .promo-t { font-family: var(--font-heading); font-size: clamp(22px, 2.8vw, 30px); font-weight: 700; line-height: 1.2; margin-top: 10px; }
-    .promo-s { font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.74); margin-top: 12px; }
-    .promo .btn-main { align-self: flex-start; margin-top: 22px; }
-
     /* Reveal */
     .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
     .reveal.visible { opacity: 1; transform: none; }
@@ -498,6 +486,21 @@
       .ph-bg { animation: none; transform: none; }
       .pulse-dot { animation: none; }
     }
+
+    /* Article promo banner */
+    .promo-sec { padding: 72px 16px; }
+    .promo { position: relative; display: grid; overflow: hidden; border-radius: 20px; background: #07111f; color: #fff; box-shadow: 0 24px 60px rgba(15,23,42,0.18); transition: transform 250ms ease, box-shadow 250ms ease; }
+    .promo:hover { transform: translateY(-3px); box-shadow: 0 30px 70px rgba(15,23,42,0.24); }
+    @media (min-width: 860px) { .promo { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); } }
+    .promo-img { position: relative; display: block; min-height: 220px; background-size: cover; background-position: center; }
+    .promo-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,17,31,0.55), transparent 60%); }
+    .promo-body { display: flex; flex-direction: column; justify-content: center; padding: 30px 24px; }
+    @media (min-width: 860px) { .promo-body { padding: 44px; } }
+    .promo-k { font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #4ade80; }
+    .promo-t { font-family: 'Barlow', sans-serif; font-size: clamp(22px, 2.8vw, 30px); font-weight: 700; line-height: 1.2; margin-top: 10px; }
+    .promo-s { font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.75); margin-top: 12px; }
+    .promo .btn-main { display: inline-flex; align-items: center; gap: 10px; align-self: flex-start; margin-top: 22px; background: #16A34A; color: #fff; font-family: 'Barlow', sans-serif; font-weight: 700; font-size: 15px; min-height: 50px; padding: 0 24px; border-radius: 4px; }
+    .promo:hover .btn-main { background: #15803D; }
   </style>
 </head>
 <body>
@@ -729,6 +732,21 @@
     </div>
   </section>
 
+  <!-- ARTICLE PROMO: rent or bring your own bike -->
+  <section class="promo-sec">
+    <div class="container">
+      <a class="promo reveal" href="/rent-or-bring-bike-georgia">
+        <span class="promo-img" style="background-image:url('Images/gwaldi-pass-ebike-adventure.jpeg')"></span>
+        <span class="promo-body">
+          <span class="promo-k" data-i18n="promo_k">Planning guide</span>
+          <span class="promo-t" data-i18n="promo_t">Bringing Your Own Bike to Georgia? Compare It With Renting Locally</span>
+          <span class="promo-s" data-i18n="promo_s">Breakdowns, bike shops, mobile coverage and backup options: what to know before you fly with your bike.</span>
+          <span class="btn-main"><span data-i18n="promo_b">Read the guide</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </span>
+      </a>
+    </div>
+  </section>
+
   <!-- CTA -->
   <section class="cta-band">
     <div class="cta-inner">
@@ -899,6 +917,10 @@
         "ob_ch3": "Bike details",
         "ob_ch4": "Rider height",
         "cta_mail": "Or email us: <a href=\"mailto:kvkcycling@gmail.com?subject=Own%20Bike%20Assistance\">kvkcycling@gmail.com</a>",
+        "promo_k": "Planning guide",
+        "promo_t": "Bringing Your Own Bike to Georgia? Compare It With Renting Locally",
+        "promo_s": "Breakdowns, bike shops, mobile coverage and backup options: what to know before you fly with your bike.",
+        "promo_b": "Read the guide",
         "nav_home": "Home",
         "nav_tours": "Tours",
         "nav_rental": "Bike Rental",
@@ -984,6 +1006,10 @@
         "ob_ch3": "Данные велосипеда",
         "ob_ch4": "Рост велосипедиста",
         "cta_mail": "Или напишите на почту: <a href=\"mailto:kvkcycling@gmail.com?subject=Own%20Bike%20Assistance\">kvkcycling@gmail.com</a>",
+        "promo_k": "Гид по планированию",
+        "promo_t": "Везти свой велосипед в Грузию или арендовать на месте?",
+        "promo_s": "Поломки, веломастерские, мобильная связь и подстраховка — что важно знать, прежде чем лететь со своим велосипедом.",
+        "promo_b": "Читать гид",
         "nav_home": "Главная",
         "nav_tours": "Туры",
         "nav_rental": "Аренда велосипеда",

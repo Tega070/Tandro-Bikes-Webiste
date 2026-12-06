@@ -445,18 +445,6 @@
     .cta-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
     .cta-chips li { font-family: var(--font-heading); font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.88); background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); padding: 7px 12px; border-radius: 999px; }
 
-    /* Feature banner (article promo) */
-    .promo { position: relative; display: grid; overflow: hidden; border-radius: 20px; background: #07111f; color: var(--white); box-shadow: 0 24px 60px rgba(15,23,42,0.18); }
-    @media (min-width: 860px) { .promo { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); } }
-    .promo-img { position: relative; min-height: 220px; background-size: cover; background-position: center; }
-    .promo-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,17,31,0.6), transparent 60%); }
-    .promo-body { padding: 32px 26px; display: flex; flex-direction: column; justify-content: center; }
-    @media (min-width: 860px) { .promo-body { padding: 44px 44px; } }
-    .promo-k { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #4ade80; }
-    .promo-t { font-family: var(--font-heading); font-size: clamp(22px, 2.8vw, 30px); font-weight: 700; line-height: 1.2; margin-top: 10px; }
-    .promo-s { font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.74); margin-top: 12px; }
-    .promo .btn-main { align-self: flex-start; margin-top: 22px; }
-
     /* Reveal */
     .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
     .reveal.visible { opacity: 1; transform: none; }
