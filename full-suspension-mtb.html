@@ -177,7 +177,10 @@
     .mobile-socials { display: flex; gap: 16px; margin-top: 16px; }
     .mobile-socials a { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border: 1px solid rgba(255,255,255,0.2); border-radius: 50%; color: var(--white); opacity: 0.75; transition: opacity var(--transition), border-color var(--transition); }
     .mobile-socials a:hover { opacity: 1; border-color: var(--green); }
-    @media (min-width: 768px) { .nav-links { display: flex; } .nav-social { display: flex; } .hamburger { display: none; } .lang-dropdown { display: block; } .mobile-lang-toggle { display: none; } }
+    #mobile-menu { padding: 88px 16px 32px; overflow-y: auto; justify-content: safe center; }
+    .mobile-links a { display: block; text-align: center; font-size: clamp(28px, 9vw, 40px); line-height: 1.2; }
+    @media (min-width: 1024px) { .nav-links { display: flex; gap: 20px; } .nav-links a { white-space: nowrap; } .hamburger { display: none; } .lang-dropdown { display: block; } .mobile-lang-toggle { display: none; } }
+    @media (min-width: 1280px) { .nav-social { display: flex; } .nav-links { gap: 32px; } }
 
     /* ============================================
        SHARED SECTION STYLES
@@ -937,6 +940,7 @@
         <li><a href="/" data-i18n="nav_home">Home</a></li>
         <li><a href="/tours" data-i18n="nav_tours">Tours</a></li>
         <li><a href="/rental" data-i18n="nav_rental">Bike Rental</a></li>
+        <li><a href="/assistance" data-i18n="nav_assist">Assistance Packs</a></li>
         <li><a href="/#why" data-i18n="nav_about">About</a></li>
         <li><a href="/#cta" data-i18n="nav_contact">Contact</a></li>
       </ul>
@@ -981,6 +985,7 @@
       <li><a href="/" onclick="closeMenu()" data-i18n="nav_home">Home</a></li>
       <li><a href="/tours" onclick="closeMenu()" data-i18n="nav_tours">Tours</a></li>
       <li><a href="/rental" onclick="closeMenu()" data-i18n="nav_rental">Bike Rental</a></li>
+      <li><a href="/assistance" onclick="closeMenu()" data-i18n="nav_assist">Assistance Packs</a></li>
       <li><a href="/#why" onclick="closeMenu()" data-i18n="nav_about">About</a></li>
       <li><a href="/#cta" onclick="closeMenu()" data-i18n="nav_contact">Contact</a></li>
     </ul>
@@ -1102,7 +1107,7 @@
           <li>Spare tube &amp; tire levers</li>
         </ul>
 
-        <p class="pricing-bike-note" style="margin-bottom:0;">Optional add-ons: Helmet &mdash; 10 GEL/day, Country-Wide Insurance &mdash; 150 GEL flat, SPD Pedals &mdash; 10 GEL/day, Inter-City Drop-Off &mdash; 50 GEL.</p>
+        <p class="pricing-bike-note" style="margin-bottom:0;">Optional add-ons: Helmet &mdash; 10 GEL/day, <a href="/rental-bike-assistance" style="color:#4ade80;text-decoration:underline;text-underline-offset:3px;">Rental Bike Assistance</a> &mdash; 150 GEL per bike, SPD Pedals &mdash; 10 GEL/day, Inter-City Drop-Off &mdash; 50 GEL.</p>
       </div>
     </div>
   </section>
@@ -1146,6 +1151,7 @@
           <li><a href="/" data-i18n="nav_home">Home</a></li>
           <li><a href="/tours" data-i18n="nav_tours">Tours</a></li>
           <li><a href="/rental" data-i18n="nav_rental">Bike Rental</a></li>
+          <li><a href="/assistance" data-i18n="nav_assist">Assistance Packs</a></li>
           <li><a href="/#why" data-i18n="nav_about">About</a></li>
           <li><a href="/#cta" data-i18n="nav_contact">Contact</a></li>
         </ul>
@@ -1181,7 +1187,7 @@
   <script>
     const T = {
       en: {
-        nav_home:'Home', nav_tours:'Tours', nav_rental:'Bike Rental', nav_about:'About', nav_contact:'Contact',
+        nav_home:'Home', nav_tours:'Tours', nav_rental:'Bike Rental', nav_assist:'Assistance Packs', nav_about:'About', nav_contact:'Contact',
         btn_book:'Book Now', btn_book_tour:'Book This Tour',
         tours_brand:'Tandro Bike Tours',
         tours_title:'Georgia<br><span>Bike Tours</span>',
@@ -1201,7 +1207,7 @@
         footer_nav:'Navigate', footer_copy:'© 2026 Tandro Bike Tours & Bike Rent Georgia. All rights reserved.'
       },
       ru: {
-        nav_home:'Главная', nav_tours:'Туры', nav_rental:'Аренда велосипеда', nav_about:'О нас', nav_contact:'Контакт',
+        nav_home:'Главная', nav_tours:'Туры', nav_rental:'Аренда велосипеда', nav_assist:'Техпомощь', nav_about:'О нас', nav_contact:'Контакт',
         btn_book:'Забронировать', btn_book_tour:'Забронировать тур',
         tours_brand:'Tandro Велотуры',
         tours_title:'Велотуры<br><span>по Грузии</span>',

@@ -120,7 +120,10 @@
     .mobile-socials { display: flex; gap: 16px; margin-top: 16px; }
     .mobile-socials a { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border: 1px solid rgba(255,255,255,0.2); border-radius: 50%; color: var(--white); opacity: 0.75; transition: opacity var(--transition), border-color var(--transition); }
     .mobile-socials a:hover { opacity: 1; border-color: var(--green); }
-    @media (min-width: 768px) { .nav-links { display: flex; } .nav-social { display: flex; } .hamburger { display: none; } .lang-dropdown { display: block; } .mobile-lang-toggle { display: none; } }
+    #mobile-menu { padding: 88px 16px 32px; overflow-y: auto; justify-content: safe center; }
+    .mobile-links a { display: block; text-align: center; font-size: clamp(28px, 9vw, 40px); line-height: 1.2; }
+    @media (min-width: 1024px) { .nav-links { display: flex; gap: 20px; } .nav-links a { white-space: nowrap; } .hamburger { display: none; } .lang-dropdown { display: block; } .mobile-lang-toggle { display: none; } }
+    @media (min-width: 1280px) { .nav-social { display: flex; } .nav-links { gap: 32px; } }
 
     section { padding: 80px 16px; }
     .container { max-width: var(--max-w); margin: 0 auto; }
@@ -288,6 +291,7 @@
         <li><a href="/">Home</a></li>
         <li><a href="/tours" class="active">Tours</a></li>
         <li><a href="/rental">Bike Rental</a></li>
+        <li><a href="/assistance">Assistance Packs</a></li>
         <li><a href="/#why">About</a></li>
         <li><a href="/#cta">Contact</a></li>
       </ul>
@@ -320,6 +324,7 @@
       <li><a href="/" onclick="closeMenu()">Home</a></li>
       <li><a href="/tours" onclick="closeMenu()" class="active">Tours</a></li>
       <li><a href="/rental" onclick="closeMenu()">Bike Rental</a></li>
+      <li><a href="/assistance" onclick="closeMenu()">Assistance Packs</a></li>
       <li><a href="/#why" onclick="closeMenu()">About</a></li>
       <li><a href="/#cta" onclick="closeMenu()">Contact</a></li>
     </ul>
@@ -618,6 +623,7 @@
           <li><a href="/">Home</a></li>
           <li><a href="/tours">Tours</a></li>
           <li><a href="/rental">Bike Rental</a></li>
+          <li><a href="/assistance">Assistance Packs</a></li>
           <li><a href="/#why">About</a></li>
           <li><a href="/#cta">Contact</a></li>
         </ul>

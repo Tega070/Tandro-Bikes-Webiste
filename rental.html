@@ -177,7 +177,10 @@
     .mobile-socials { display: flex; gap: 16px; margin-top: 16px; }
     .mobile-socials a { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border: 1px solid rgba(255,255,255,0.2); border-radius: 50%; color: var(--white); opacity: 0.75; transition: opacity var(--transition), border-color var(--transition); }
     .mobile-socials a:hover { opacity: 1; border-color: var(--green); }
-    @media (min-width: 768px) { .nav-links { display: flex; } .nav-social { display: flex; } .hamburger { display: none; } .lang-dropdown { display: block; } .mobile-lang-toggle { display: none; } }
+    #mobile-menu { padding: 88px 16px 32px; overflow-y: auto; justify-content: safe center; }
+    .mobile-links a { display: block; text-align: center; font-size: clamp(28px, 9vw, 40px); line-height: 1.2; }
+    @media (min-width: 1024px) { .nav-links { display: flex; gap: 20px; } .nav-links a { white-space: nowrap; } .hamburger { display: none; } .lang-dropdown { display: block; } .mobile-lang-toggle { display: none; } }
+    @media (min-width: 1280px) { .nav-social { display: flex; } .nav-links { gap: 32px; } }
 
     /* ============================================
        SHARED SECTION STYLES
@@ -1087,6 +1090,7 @@
         <li><a href="/" data-i18n="nav_home">Home</a></li>
         <li><a href="/tours" data-i18n="nav_tours">Tours</a></li>
         <li><a href="/rental" class="active" data-i18n="nav_rental">Bike Rental</a></li>
+        <li><a href="/assistance" data-i18n="nav_assist">Assistance Packs</a></li>
         <li><a href="/#why" data-i18n="nav_about">About</a></li>
         <li><a href="/#cta" data-i18n="nav_contact">Contact</a></li>
       </ul>
@@ -1131,6 +1135,7 @@
       <li><a href="/" onclick="closeMenu()" data-i18n="nav_home">Home</a></li>
       <li><a href="/tours" onclick="closeMenu()" data-i18n="nav_tours">Tours</a></li>
       <li><a href="/rental" class="active" onclick="closeMenu()" data-i18n="nav_rental">Bike Rental</a></li>
+      <li><a href="/assistance" onclick="closeMenu()" data-i18n="nav_assist">Assistance Packs</a></li>
       <li><a href="/#why" onclick="closeMenu()" data-i18n="nav_about">About</a></li>
       <li><a href="/#cta" onclick="closeMenu()" data-i18n="nav_contact">Contact</a></li>
     </ul>
@@ -1202,8 +1207,9 @@
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
           <div>
-            <p class="feature-title" data-i18n="feat2_title">Country-Wide Insurance</p>
-            <p class="feature-text" data-i18n="feat2_text">For a flat 150 GEL, get Georgia's only full-coverage guarantee. If you have a mechanical issue, we come to you with parts or a bike swap.</p>
+            <p class="feature-title" data-i18n="feat2_title">Rental Bike Assistance</p>
+            <p class="feature-text" data-i18n="feat2_text">For 150 GEL per bike, add mechanical backup to your rental: troubleshooting with our mechanic by video call, then an on-location repair or replacement bike if needed.</p>
+            <a href="/rental-bike-assistance" data-i18n="feat2_link" style="display:inline-block;margin-top:10px;font-family:var(--font-heading);font-weight:700;font-size:14px;color:var(--green);">See the assistance pack →</a>
           </div>
         </div>
 
@@ -1344,7 +1350,7 @@
           <p class="includes-title" data-i18n="inc2_title">Optional Add-Ons</p>
           <ul class="includes-list">
             <li data-i18n="inc2_helmet">Helmet — 10 GEL / day</li>
-            <li data-i18n="inc2_insurance">Country-Wide Insurance — 150 GEL flat</li>
+            <li><a href="/rental-bike-assistance" data-i18n="inc2_insurance" style="text-decoration:underline;text-underline-offset:3px;">Rental Bike Assistance — 150 GEL per bike</a></li>
             <li data-i18n="inc2_dropoff">Inter-City Drop-Off — 50 GEL</li>
             <li>Rear Pannier Bags — 20 GEL / day</li>
             <li>SPD Pedals — 10 GEL / day</li>
@@ -1491,6 +1497,7 @@
           <li><a href="/" data-i18n="nav_home">Home</a></li>
           <li><a href="/tours" data-i18n="nav_tours">Tours</a></li>
           <li><a href="/rental" data-i18n="nav_rental">Bike Rental</a></li>
+          <li><a href="/assistance" data-i18n="nav_assist">Assistance Packs</a></li>
           <li><a href="/#why" data-i18n="nav_about">About</a></li>
           <li><a href="/#cta" data-i18n="nav_contact">Contact</a></li>
         </ul>
@@ -1526,7 +1533,7 @@
   <script>
     const T = {
       en: {
-        nav_home: 'Home', nav_tours: 'Tours', nav_rental: 'Bike Rental', nav_about: 'About', nav_contact: 'Contact',
+        nav_home: 'Home', nav_tours: 'Tours', nav_rental: 'Bike Rental', nav_assist: 'Assistance Packs', nav_about: 'About', nav_contact: 'Contact',
         btn_book: 'Book Now',
         hero_label: 'Tandro Bikes',
         hero_title: 'Bike Rental<br><span>in Georgia</span>',
@@ -1536,8 +1543,9 @@
         why_sub: "Stop settling for generic rentals and unreliable maintenance. Here's what sets Tandro apart from every other shop in Georgia.",
         feat1_title: 'Elite Bike Fleet',
         feat1_text: 'We exclusively stock Cube, Trek, Specialized, Stevens, KTM, Orbea, and Haibike. Every bike is inspected and serviced after every rental by professional mechanics.',
-        feat2_title: 'Country-Wide Insurance',
-        feat2_text: "For a flat 150 GEL, get Georgia's only full-coverage guarantee. If you have a mechanical issue, we come to you with parts or a bike swap.",
+        feat2_title: 'Rental Bike Assistance',
+        feat2_text: 'For 150 GEL per bike, add mechanical backup to your rental: troubleshooting with our mechanic by video call, then an on-location repair or replacement bike if needed.',
+        feat2_link: 'See the assistance pack →',
         feat3_title: 'Inter-City Drop-Off',
         feat3_text: 'Pick up at our Kutaisi branch, drop off in Tbilisi — or vice versa, for a flat 50 GEL fee. We are the only provider in Georgia offering seamless one-way inter-city rentals.',
         feat4_title: 'Safety & Tech Gold Standard',
@@ -1568,7 +1576,7 @@
         inc1_tube: 'Spare tube & tire levers', inc1_rack: 'Rear rack',
         inc2_title: 'Optional Add-Ons',
         inc2_helmet: 'Helmet — 10 GEL / day',
-        inc2_insurance: 'Country-Wide Insurance — 150 GEL flat',
+        inc2_insurance: 'Rental Bike Assistance — 150 GEL per bike',
         inc2_dropoff: 'Inter-City Drop-Off — 50 GEL',
         tbilisi_label: 'Tbilisi', tbilisi_fleet: 'Our Tbilisi Fleet',
         kutaisi_label: 'Kutaisi', kutaisi_fleet: 'Our Kutaisi Fleet',
@@ -1598,7 +1606,7 @@
         footer_copy: '© 2026 Tandro Bike Tours & Bike Rent Georgia. All rights reserved.',
       },
       ru: {
-        nav_home: 'Главная', nav_tours: 'Туры', nav_rental: 'Аренда велосипедов', nav_about: 'О нас', nav_contact: 'Контакты',
+        nav_home: 'Главная', nav_tours: 'Туры', nav_rental: 'Аренда велосипедов', nav_assist: 'Техпомощь', nav_about: 'О нас', nav_contact: 'Контакты',
         btn_book: 'Забронировать',
         hero_label: 'Tandro Bikes',
         hero_title: 'Аренда<br><span>велосипедов в Грузии</span>',
@@ -1608,8 +1616,9 @@
         why_sub: 'Хватит мириться с дешёвыми прокатами и ненадёжным обслуживанием. Вот что отличает Tandro от всех остальных магазинов в Грузии.',
         feat1_title: 'Элитный парк велосипедов',
         feat1_text: 'Мы предлагаем исключительно Cube, Trek, Specialized, Stevens, KTM, Orbea и Haibike. Каждый велосипед проходит осмотр и обслуживание после каждой аренды профессиональными механиками.',
-        feat2_title: 'Страховка по всей Грузии',
-        feat2_text: 'За фиксированные 150 ГЕЛ получите единственную в Грузии полную страховку. От Местии до Кахетии — при любой неисправности мы приедем с запчастями или заменим велосипед.',
+        feat2_title: 'Техпомощь для арендованного велосипеда',
+        feat2_text: 'За 150 ГЕЛ за велосипед добавьте к аренде техническую подстраховку: диагностика с нашим механиком по видеосвязи, а при необходимости — ремонт на месте или велосипед на замену.',
+        feat2_link: 'Подробнее о пакете →',
         feat3_title: 'Межгородской возврат',
         feat3_text: 'Берите в Кутаиси — сдавайте в Тбилиси, или наоборот, за фиксированную плату 50 ГЕЛ. Мы единственный провайдер в Грузии, предлагающий удобные однонаправленные межгородские аренды.',
         feat4_title: 'Золотой стандарт безопасности',
@@ -1640,7 +1649,7 @@
         inc1_tube: 'Запасная камера и монтажки', inc1_rack: 'Задний багажник',
         inc2_title: 'Дополнительные услуги',
         inc2_helmet: 'Шлем — 10 ГЕЛ / день',
-        inc2_insurance: 'Страховка по всей Грузии — 150 ГЕЛ',
+        inc2_insurance: 'Техпомощь для арендованного велосипеда — 150 ГЕЛ за велосипед',
         inc2_dropoff: 'Межгородской возврат — 50 ГЕЛ',
         tbilisi_label: 'Тбилиси', tbilisi_fleet: 'Наш тбилисский парк',
         kutaisi_label: 'Кутаиси', kutaisi_fleet: 'Наш кутаисский парк',
