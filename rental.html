@@ -1059,6 +1059,28 @@
     .tour-promo-text {
       animation: tourFloat 3s ease-in-out infinite;
     }
+
+    /* City chooser + group teaser */
+    .city-pick { padding: 64px 16px; }
+    .city-grid { display: grid; gap: 16px; margin-top: 28px; }
+    @media (min-width: 700px) { .city-grid { grid-template-columns: 1fr 1fr; gap: 20px; } }
+    .city-card { position: relative; display: block; min-height: 260px; border-radius: 12px; overflow: hidden; color: var(--white); box-shadow: 0 10px 30px rgba(15,23,42,0.12); }
+    .city-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 600ms ease; }
+    .city-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,17,31,0.92) 0%, rgba(7,17,31,0.35) 60%, rgba(7,17,31,0.08) 100%); }
+    .city-card:hover img { transform: scale(1.04); }
+    .city-card-body { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: 22px 24px; display: flex; flex-direction: column; gap: 6px; }
+    .city-card-name { font-family: var(--font-display); font-size: 40px; line-height: 1; letter-spacing: 1px; }
+    .city-card-meta { font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.82); }
+    .city-card-cta { font-family: var(--font-heading); font-weight: 700; font-size: 14px; color: #4ade80; margin-top: 4px; }
+    .city-note { font-size: 14px; color: var(--muted); margin-top: 14px; }
+    .group-teaser { margin-top: 32px; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 18px; background: linear-gradient(135deg, #0F172A 0%, #1A3A6B 100%); border-radius: 12px; padding: 28px 24px; color: var(--white); }
+    @media (min-width: 768px) { .group-teaser { flex-direction: row; align-items: center; padding: 32px 36px; } }
+    .group-teaser-k { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #4ade80; }
+    .group-teaser-t { font-family: var(--font-display); font-size: clamp(28px, 4vw, 38px); line-height: 1; margin-top: 6px; }
+    .group-teaser-s { font-size: 15px; line-height: 1.6; color: rgba(255,255,255,0.75); margin-top: 8px; max-width: 580px; }
+    .group-teaser-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--green); color: var(--white); font-family: var(--font-heading); font-weight: 700; font-size: 14px; padding: 14px 22px; border-radius: var(--radius); white-space: nowrap; transition: background var(--transition); }
+    .group-teaser-btn:hover { background: #15803D; }
+    .practical-list a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   </style>
 </head>
 <body>
@@ -1170,14 +1192,43 @@
           <span class="hero-stat-label" data-i18n="stat_bike_types">Bike Types</span>
         </div>
         <div class="hero-stat">
-          <span class="hero-stat-num">3</span>
-          <span class="hero-stat-label" data-i18n="stat_city_locs">City Locations</span>
+          <span class="hero-stat-num">2</span>
+          <span class="hero-stat-label" data-i18n="stat_city_locs">Pickup Cities</span>
         </div>
         <div class="hero-stat">
           <span class="hero-stat-num">24/7</span>
           <span class="hero-stat-label" data-i18n="stat_support">Support</span>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CHOOSE YOUR CITY
+  =========================================== -->
+  <section id="cities" class="city-pick">
+    <div class="container">
+      <p class="section-label" data-i18n="cities_label">Pickup Cities</p>
+      <h2 class="section-title" data-i18n="cities_title">Choose Your City</h2>
+      <div class="city-grid">
+        <a href="/kutaisi-bike-rental" class="city-card reveal">
+          <img src="Images/Kutaisi City Ride Image.jpg" alt="Cyclists with rental bikes at the Colchis Fountain in Kutaisi" loading="lazy" />
+          <span class="city-card-body">
+            <span class="city-card-name" data-i18n="city_k_name">Kutaisi</span>
+            <span class="city-card-meta" data-i18n="city_k_meta">Hotel Terrace Kutaisi · 09:00–21:00 daily · free luggage storage</span>
+            <span class="city-card-cta" data-i18n="city_cta">Rental details →</span>
+          </span>
+        </a>
+        <a href="/tbilisi-bike-rental" class="city-card reveal" data-delay="100">
+          <img src="Images/Imige 1.jpeg" alt="Cyclists riding below Metekhi Church in Tbilisi" loading="lazy" />
+          <span class="city-card-body">
+            <span class="city-card-name" data-i18n="city_t_name">Tbilisi</span>
+            <span class="city-card-meta" data-i18n="city_t_meta">By appointment, year-round · agreed meeting point</span>
+            <span class="city-card-cta" data-i18n="city_cta">Rental details →</span>
+          </span>
+        </a>
+      </div>
+      <p class="city-note" data-i18n="city_note">One-way rentals between Kutaisi and Tbilisi: 50 GEL per bike.</p>
     </div>
   </section>
 
@@ -1265,7 +1316,7 @@
       <p class="section-label" data-i18n="pricing_label">Rental Prices</p>
       <h2 class="section-title" data-i18n="pricing_title">Bikes & Daily Rates</h2>
       <p class="section-sub" data-i18n="pricing_sub">All prices in Georgian Lari (GEL). Discounts apply automatically for longer rentals — no negotiation needed.</p>
-      <p class="pricing-note" data-i18n="pricing_note">Delivery to any location in Georgia upon request</p>
+      <p class="pricing-note" data-i18n="pricing_note">Paid delivery from our Kutaisi base can be arranged. Tbilisi rentals are collected at an agreed meeting point.</p>
 
       <div class="pricing-grid pricing-grid-top">
 
@@ -1304,7 +1355,7 @@
             <span class="price-badge badge-mtb">MTB</span>
           </div>
           <div class="price-card-body">
-            <p class="price-teaser" data-i18n="bike4_teaser">From 150 GEL/day, with discounts for longer rentals.</p>
+            <p class="price-teaser" data-i18n="bike4_teaser">From 160 GEL/day, with discounts for longer rentals.</p>
             <a href="full-suspension-mtb.html" class="btn-rent" data-i18n="bike4_cta">See Full Suspension MTB Options ↗</a>
           </div>
         </div>
@@ -1357,6 +1408,14 @@
           </ul>
         </div>
       </div>
+      <div class="group-teaser reveal">
+        <div>
+          <p class="group-teaser-k" data-i18n="grp_k">Riding as a group?</p>
+          <p class="group-teaser-t" data-i18n="grp_t">Group Bike Rental</p>
+          <p class="group-teaser-s" data-i18n="grp_s">Mix hardtails, e-bikes and gravel bikes in one booking, with optional transfers and a support vehicle.</p>
+        </div>
+        <a href="/group-bike-rental" class="group-teaser-btn" data-i18n="grp_cta">Plan a group rental →</a>
+      </div>
     </div>
   </section>
 
@@ -1405,8 +1464,9 @@
           </div>
           <p class="practical-title" data-i18n="loc_title">Our Locations</p>
           <ul class="practical-list">
-            <li data-i18n-html="loc_tbilisi_html"><strong style="color:var(--dark);">Tbilisi:</strong> 8 Peristsvaleba Street, Tbilisi 0179</li>
-            <li data-i18n-html="loc_kutaisi_html"><strong style="color:var(--dark);">Kutaisi:</strong> 26 May Street, N10<br>Inside Hotel Terrace Kutaisi</li>
+            <!-- SEASONAL (Tbilisi winter pickup): update in April 2027 -->
+            <li data-i18n-html="loc_tbilisi_html"><strong style="color:var(--dark);">Tbilisi:</strong> 8 Peristsvaleba Street, Tbilisi 0179 — closed for the off-season until April 2027; winter pickup in the Dinamo Stadium area or Vake. <a href="/tbilisi-bike-rental">Tbilisi details →</a></li>
+            <li data-i18n-html="loc_kutaisi_html"><strong style="color:var(--dark);">Kutaisi:</strong> 26 May Street, N10<br>Inside Hotel Terrace Kutaisi. <a href="/kutaisi-bike-rental">Kutaisi details →</a></li>
           </ul>
         </div>
 
@@ -1538,7 +1598,7 @@
         hero_label: 'Tandro Bikes',
         hero_title: 'Bike Rental<br><span>in Georgia</span>',
         hero_sub: 'The only specialized provider in Tbilisi and Kutaisi offering a professionally tuned, elite fleet — for serious explorers, gravel adventurers, and city riders alike.',
-        stat_bike_types: 'Bike Types', stat_city_locs: 'City Locations', stat_support: 'Support',
+        stat_bike_types: 'Bike Types', stat_city_locs: 'Pickup Cities', stat_support: 'Support',
         why_label: 'The Tandro Difference', why_title: 'Why Riders Choose Us',
         why_sub: "Stop settling for generic rentals and unreliable maintenance. Here's what sets Tandro apart from every other shop in Georgia.",
         feat1_title: 'Elite Bike Fleet',
@@ -1556,7 +1616,13 @@
         feat6_text: 'Single-day urban rides to multi-week cross-country expeditions. Transparent discount tiers for longer rentals — the more days, the lower your daily rate.',
         pricing_label: 'Rental Prices', pricing_title: 'Bikes & Daily Rates',
         pricing_sub: 'All prices in Georgian Lari (GEL). Discounts apply automatically for longer rentals — no negotiation needed.',
-        pricing_note: 'Delivery to any location in Georgia upon request',
+        pricing_note: 'Paid delivery from our Kutaisi base can be arranged. Tbilisi rentals are collected at an agreed meeting point.',
+        cities_label: 'Pickup Cities', cities_title: 'Choose Your City',
+        city_k_name: 'Kutaisi', city_k_meta: 'Hotel Terrace Kutaisi · 09:00–21:00 daily · free luggage storage',
+        city_t_name: 'Tbilisi', city_t_meta: 'By appointment, year-round · agreed meeting point',
+        city_cta: 'Rental details →', city_note: 'One-way rentals between Kutaisi and Tbilisi: 50 GEL per bike.',
+        grp_k: 'Riding as a group?', grp_t: 'Group Bike Rental', grp_cta: 'Plan a group rental →',
+        grp_s: 'Mix hardtails, e-bikes and gravel bikes in one booking, with optional transfers and a support vehicle.',
         bike2_name: 'Hardtail MTB', bike3_name: 'Gravel Bike',
         bike4_name: 'Full Suspension MTB', bike5_name: 'Hardtail E-Bike', bike6_name: 'Full Suspension E-Bike',
         price_unit: 'GEL / day',
@@ -1564,7 +1630,7 @@
         bike2_cta: 'See Hardtail MTB Options ↗',
         bike3_teaser: 'From 100 GEL/day, with discounts for longer rentals.',
         bike3_cta: 'See Gravel Bike Options ↗',
-        bike4_teaser: 'From 150 GEL/day, with discounts for longer rentals.',
+        bike4_teaser: 'From 160 GEL/day, with discounts for longer rentals.',
         bike4_cta: 'See Full Suspension MTB Options ↗',
         bike5_teaser: 'From 180 GEL/day, with discounts for longer rentals.',
         bike5_cta: 'See Hardtail E-Bike Options ↗',
@@ -1582,8 +1648,8 @@
         kutaisi_label: 'Kutaisi', kutaisi_fleet: 'Our Kutaisi Fleet',
         practical_label: 'Before You Ride', practical_title: 'Practical Information',
         loc_title: 'Our Locations',
-        loc_tbilisi_html: '<strong style="color:var(--dark);">Tbilisi:</strong> 8 Peristsvaleba Street, Tbilisi 0179',
-        loc_kutaisi_html: '<strong style="color:var(--dark);">Kutaisi:</strong> 26 May Street, N10<br>Inside Hotel Terrace Kutaisi',
+        loc_tbilisi_html: '<strong style="color:var(--dark);">Tbilisi:</strong> 8 Peristsvaleba Street, Tbilisi 0179 — closed for the off-season until April 2027; winter pickup in the Dinamo Stadium area or Vake. <a href="/tbilisi-bike-rental">Tbilisi details →</a>',
+        loc_kutaisi_html: '<strong style="color:var(--dark);">Kutaisi:</strong> 26 May Street, N10<br>Inside Hotel Terrace Kutaisi. <a href="/kutaisi-bike-rental">Kutaisi details →</a>',
         hours_title: 'Opening Hours',
         hours1: '<strong>Kutaisi:</strong> 09:00 – 21:00 daily', hours2: '<strong>Tbilisi:</strong> Only by appointment / reservation', hours3: 'Flexible opening available by appointment',
         policy_title: 'Rental Policy',
@@ -1611,7 +1677,7 @@
         hero_label: 'Tandro Bikes',
         hero_title: 'Аренда<br><span>велосипедов в Грузии</span>',
         hero_sub: 'Единственный специализированный прокат в Тбилиси и Кутаиси с профессионально настроенным элитным парком — для серьёзных путешественников, гравийщиков и городских райдеров.',
-        stat_bike_types: 'Типов велосипедов', stat_city_locs: 'Города', stat_support: 'Поддержка',
+        stat_bike_types: 'Типов велосипедов', stat_city_locs: 'Города выдачи', stat_support: 'Поддержка',
         why_label: 'Преимущества Tandro', why_title: 'Почему выбирают нас',
         why_sub: 'Хватит мириться с дешёвыми прокатами и ненадёжным обслуживанием. Вот что отличает Tandro от всех остальных магазинов в Грузии.',
         feat1_title: 'Элитный парк велосипедов',
@@ -1629,7 +1695,13 @@
         feat6_text: 'От однодневных городских прогулок до многонедельных экспедиций. Прозрачные скидки при длительной аренде — чем больше дней, тем ниже дневная ставка.',
         pricing_label: 'Цены на аренду', pricing_title: 'Велосипеды и дневные тарифы',
         pricing_sub: 'Все цены в грузинских лари (ГЕЛ). Скидки применяются автоматически при длительной аренде — никаких торгов.',
-        pricing_note: 'Доставка в любую точку Грузии по запросу',
+        pricing_note: 'Платную доставку из нашей базы в Кутаиси можно организовать. В Тбилиси велосипеды выдаются в согласованном месте встречи.',
+        cities_label: 'Города выдачи', cities_title: 'Выберите город',
+        city_k_name: 'Кутаиси', city_k_meta: 'Отель Terrace Kutaisi · 09:00–21:00 ежедневно · бесплатное хранение багажа',
+        city_t_name: 'Тбилиси', city_t_meta: 'По записи, круглый год · согласованное место встречи',
+        city_cta: 'Подробнее об аренде →', city_note: 'Аренда в одну сторону между Кутаиси и Тбилиси — 50 ГЕЛ за велосипед.',
+        grp_k: 'Едете группой?', grp_t: 'Групповая аренда', grp_cta: 'Спланировать групповую аренду →',
+        grp_s: 'Хардтейлы, электровелосипеды и гравийные велосипеды в одном бронировании — с трансферами и машиной сопровождения по желанию.',
         bike2_name: 'Хардтейл МТБ', bike3_name: 'Гравийный велосипед',
         bike4_name: 'Двухподвес МТБ', bike5_name: 'Хардтейл E-Bike', bike6_name: 'Двухподвес E-Bike',
         price_unit: 'ГЕЛ / день',
@@ -1637,7 +1709,7 @@
         bike2_cta: 'Смотреть Хардтейл МТБ ↗',
         bike3_teaser: 'От 100 ГЕЛ/день, со скидками при длительной аренде.',
         bike3_cta: 'Смотреть гравийные велосипеды ↗',
-        bike4_teaser: 'От 150 ГЕЛ/день, со скидками при длительной аренде.',
+        bike4_teaser: 'От 160 ГЕЛ/день, со скидками при длительной аренде.',
         bike4_cta: 'Смотреть Двухподвес МТБ ↗',
         bike5_teaser: 'От 180 ГЕЛ/день, со скидками при длительной аренде.',
         bike5_cta: 'Смотреть Хардтейл E-Bike ↗',
@@ -1655,8 +1727,8 @@
         kutaisi_label: 'Кутаиси', kutaisi_fleet: 'Наш кутаисский парк',
         practical_label: 'Перед поездкой', practical_title: 'Практическая информация',
         loc_title: 'Наши адреса',
-        loc_tbilisi_html: '<strong style="color:var(--dark);">Тбилиси:</strong> проспект Давида Агмашенебели 211',
-        loc_kutaisi_html: '<strong style="color:var(--dark);">Кутаиси:</strong> улица 26 Мая, N10<br>В отеле Terrace Kutaisi',
+        loc_tbilisi_html: '<strong style="color:var(--dark);">Тбилиси:</strong> улица Перисцвалеба, 8, Тбилиси 0179 — закрыто на межсезонье до апреля 2027 года; зимой выдача в районе стадиона «Динамо» или в Ваке. <a href="/tbilisi-bike-rental">Подробнее о Тбилиси →</a>',
+        loc_kutaisi_html: '<strong style="color:var(--dark);">Кутаиси:</strong> улица 26 Мая, N10<br>В отеле Terrace Kutaisi. <a href="/kutaisi-bike-rental">Подробнее о Кутаиси →</a>',
         hours_title: 'Часы работы',
         hours1: '<strong>Кутаиси:</strong> 09:00 – 21:00 ежедневно', hours2: '<strong>Тбилиси:</strong> Только по предварительной записи', hours3: 'Гибкое время по договорённости',
         policy_title: 'Условия аренды',

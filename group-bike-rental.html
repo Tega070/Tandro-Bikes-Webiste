@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G51R4FERYB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-G51R4FERYB');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="Favicons/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="Favicons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="Favicons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="Favicons/apple-touch-icon.png" />
+  <meta name="description" content="Mixed-bike group rentals for multi-day cycling trips in Georgia: hardtails, e-bikes, gravel and full-suspension bikes, pickup in Tbilisi or Kutaisi, optional support." />
+  <title>Group Bike Rental in Georgia | Tandro Bikes</title>
+  <link rel="canonical" href="https://www.tandrobikes.com/group-bike-rental" />
+
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BikeStore",
+    "name": "Tandro Bikes",
+    "image": "https://www.tandrobikes.com/Images/Tandro%20Logo%20Without%20BG.png",
+    "url": "https://www.tandrobikes.com/",
+    "telephone": "+995599373788",
+    "priceRange": "50-250 GEL",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "8 Peristsvaleba Street",
+      "addressLocality": "Tbilisi",
+      "postalCode": "0179",
+      "addressCountry": "GE"
+    },
+    "sameAs": [
+      "https://www.instagram.com/tandrobikes/",
+      "https://www.facebook.com/profile.php?id=100087942223965",
+      "https://maps.app.goo.gl/dW8tMeMxYSkNPnKz7"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.tandrobikes.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Bike Rental",
+        "item": "https://www.tandrobikes.com/rental"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Group Rental",
+        "item": "https://www.tandrobikes.com/group-bike-rental"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&family=DM+Sans:wght@400;500&family=Oswald:wght@500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="Images/Imige%205.jpeg" />
+
+  <style>
+    /* ============================================
+       RESET & BASE
+    ============================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #1A3A6B;
+      --blue:   #2563EB;
+      --green:  #16A34A;
+      --dark:   #0F172A;
+      --surface:#F8FAFC;
+      --white:  #FFFFFF;
+      --muted:  #64748B;
+      --border: #E2E8F0;
+      --font-display: 'Bebas Neue', 'Oswald', sans-serif;
+      --font-heading: 'Barlow', sans-serif;
+      --font-body:    'DM Sans', sans-serif;
+      --radius: 4px;
+      --transition: 250ms ease;
+      --max-w: 1200px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--dark);
+      background: var(--white);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+    button { cursor: pointer; border: none; background: none; font-family: var(--font-body); }
+
+    /* ============================================
+       LOADER
+    ============================================ */
+    #loader {
+      position: fixed;
+      inset: 0;
+      background: var(--navy);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      transition: opacity 0.5s ease, visibility 0.5s ease;
+    }
+    #loader.hidden { opacity: 0; visibility: hidden; }
+    .loader-logo { width: 80px; margin-bottom: 48px; opacity: 0; animation: fadeIn 0.6s ease 0.2s forwards; }
+    .loader-track { width: 280px; height: 60px; position: relative; margin-bottom: 24px; }
+    .loader-road { position: absolute; bottom: 8px; left: 0; right: 0; height: 2px; background: rgba(255,255,255,0.2); border-radius: 1px; }
+    .loader-bike { position: absolute; bottom: 10px; left: -60px; animation: rideAcross 1.8s cubic-bezier(0.4,0,0.6,1) infinite; }
+    @media (prefers-reduced-motion: reduce) { .loader-bike { animation: none; left: 110px; } .loader-logo { animation: none; opacity: 1; } }
+    @keyframes rideAcross { 0% { left: -60px; } 100% { left: 310px; } }
+    @keyframes fadeIn { to { opacity: 1; } }
+    .loader-text { font-family: var(--font-display); font-size: 22px; letter-spacing: 4px; color: rgba(255,255,255,0.7); opacity: 0; animation: fadeIn 0.6s ease 0.5s forwards; }
+
+    /* ============================================
+       NAVBAR
+    ============================================ */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 50;
+      padding: 16px;
+      transition: background var(--transition), backdrop-filter var(--transition), box-shadow var(--transition);
+    }
+    #navbar.scrolled {
+      background: rgba(15,23,42,0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.06);
+    }
+    .nav-inner { max-width: var(--max-w); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; }
+    .nav-logo img { height: 44px; width: auto; }
+    .nav-logo-name { font-family: var(--font-display); font-size: 22px; color: var(--white); letter-spacing: 1px; line-height: 1; display: flex; align-items: flex-end; gap: 5px; }
+    .nav-logo-bike-stack { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+    .nav-logo-bike-stack img { width: 20px; height: auto; opacity: 0.9; display: block; }
+    .nav-links { display: none; list-style: none; gap: 32px; }
+    .nav-links a { font-family: var(--font-heading); font-weight: 600; font-size: 14px; letter-spacing: 0.5px; color: var(--white); opacity: 0.85; transition: opacity var(--transition); }
+    .nav-links a:hover { opacity: 1; }
+    .nav-links a.active { opacity: 1; color: var(--green); }
+    .nav-right { display: flex; align-items: center; gap: 12px; }
+    .nav-social { display: none; align-items: center; gap: 8px; }
+    .nav-social a { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; color: var(--white); opacity: 0.75; transition: opacity var(--transition), background var(--transition); }
+    .nav-social a:hover { opacity: 1; background: rgba(255,255,255,0.1); }
+    .btn-book { display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--green); color: var(--white); font-family: var(--font-heading); font-weight: 700; font-size: 13px; letter-spacing: 0.5px; padding: 0 20px; height: 40px; border-radius: var(--radius); transition: background var(--transition); white-space: nowrap; cursor: pointer; }
+    .btn-book:hover { background: #15803D; }
+    .lang-dropdown { position: relative; display: none; }
+    .mobile-lang-toggle { display: flex; align-items: center; justify-content: center; gap: 6px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: var(--radius); color: var(--white); font-family: var(--font-heading); font-size: 14px; font-weight: 600; letter-spacing: 0.5px; padding: 12px 32px; cursor: pointer; transition: background var(--transition); }
+    .mobile-lang-toggle:hover { background: rgba(255,255,255,0.1); }
+    .lang-current { display: flex; align-items: center; gap: 5px; background: none; border: 1px solid rgba(255,255,255,0.25); border-radius: var(--radius); padding: 5px 10px; cursor: pointer; font-family: var(--font-heading); font-size: 12px; font-weight: 700; color: var(--white); letter-spacing: 0.5px; transition: border-color var(--transition); }
+    .lang-current:hover { border-color: rgba(255,255,255,0.6); }
+    .lang-chevron { transition: transform var(--transition); flex-shrink: 0; }
+    .lang-dropdown.open .lang-chevron { transform: rotate(180deg); }
+    .lang-menu { display: none; position: absolute; top: calc(100% + 6px); right: 0; background: #1a1a1a; border: 1px solid rgba(255,255,255,0.15); border-radius: var(--radius); overflow: hidden; min-width: 100%; }
+    .lang-dropdown.open .lang-menu { display: block; }
+    .lang-menu-item { display: block; width: 100%; padding: 7px 14px; background: none; border: none; font-family: var(--font-heading); font-size: 12px; font-weight: 700; color: rgba(255,255,255,0.6); letter-spacing: 0.5px; cursor: pointer; text-align: center; transition: color var(--transition), background var(--transition); }
+    .lang-menu-item:hover { color: var(--white); background: rgba(255,255,255,0.05); }
+    .hamburger { display: flex; flex-direction: column; gap: 5px; padding: 8px; cursor: pointer; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: var(--white); border-radius: 1px; transition: transform var(--transition), opacity var(--transition); }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    #mobile-menu { display: none; position: fixed; inset: 0; background: var(--dark); z-index: 49; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+    #mobile-menu.open { display: flex; }
+    .mobile-links { list-style: none; display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 40px; }
+    .mobile-links a { font-family: var(--font-display); font-size: 40px; letter-spacing: 2px; color: var(--white); opacity: 0.85; transition: opacity var(--transition), color var(--transition); }
+    .mobile-links a:hover, .mobile-links a.active { opacity: 1; color: var(--green); }
+    .mobile-socials { display: flex; gap: 16px; margin-top: 16px; }
+    .mobile-socials a { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border: 1px solid rgba(255,255,255,0.2); border-radius: 50%; color: var(--white); opacity: 0.75; transition: opacity var(--transition), border-color var(--transition); }
+    .mobile-socials a:hover { opacity: 1; border-color: var(--green); }
+    #mobile-menu { padding: 88px 16px 32px; overflow-y: auto; justify-content: safe center; }
+    .mobile-links a { display: block; text-align: center; font-size: clamp(28px, 9vw, 40px); line-height: 1.2; }
+    @media (min-width: 1024px) { .nav-links { display: flex; gap: 20px; } .nav-links a { white-space: nowrap; } .hamburger { display: none; } .lang-dropdown { display: block; } .mobile-lang-toggle { display: none; } }
+    @media (min-width: 1280px) { .nav-social { display: flex; } .nav-links { gap: 32px; } }
+
+    /* ============================================
+       FOOTER
+    ============================================ */
+    footer { background: #060E1A; padding: 56px 16px 0; }
+    .footer-inner { max-width: var(--max-w); margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 40px; }
+    @media (min-width: 768px) { .footer-inner { grid-template-columns: 2fr 1fr 1fr; gap: 64px; } }
+    .footer-brand img { height: 52px; margin-bottom: 16px; }
+    .footer-tagline { font-size: 14px; color: rgba(255,255,255,0.45); line-height: 1.7; max-width: 280px; }
+    .footer-socials { display: flex; gap: 10px; margin-top: 24px; }
+    .footer-socials a { display: flex; flex-direction: column; align-items: center; gap: 6px; color: rgba(255,255,255,0.55); transition: color var(--transition); cursor: pointer; }
+    .footer-social-icon { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border: 1px solid rgba(255,255,255,0.12); border-radius: 50%; transition: border-color var(--transition); flex-shrink: 0; }
+    .footer-social-icon svg { width: 22px; height: 22px; }
+    .footer-social-label { font-family: var(--font-heading); font-size: 10px; font-weight: 600; letter-spacing: 0.4px; color: rgba(255,255,255,0.35); transition: color var(--transition); white-space: nowrap; }
+    .footer-socials a:hover { color: var(--green); }
+    .footer-socials a:hover .footer-social-icon { border-color: var(--green); }
+    .footer-socials a:hover .footer-social-label { color: var(--green); }
+    .footer-partner-divider { width: 1px; height: 40px; background: rgba(255,255,255,0.15); margin: 0 4px; align-self: flex-start; flex-shrink: 0; }
+    .footer-partner-link:hover { color: #FF8000 !important; }
+    .footer-partner-link:hover .footer-social-icon { border-color: #FF8000 !important; }
+    .footer-partner-link:hover .footer-social-label { color: #FF8000 !important; }
+    .footer-col-title { font-family: var(--font-heading); font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 20px; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .footer-links a { font-size: 15px; color: rgba(255,255,255,0.6); transition: color var(--transition); }
+    .footer-links a:hover { color: var(--white); }
+    .footer-contact-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .footer-contact-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; color: rgba(255,255,255,0.6); }
+    .footer-contact-list li svg { flex-shrink: 0; margin-top: 2px; color: var(--green); }
+    .footer-contact-list a { color: rgba(255,255,255,0.6); transition: color var(--transition); }
+    .footer-contact-list a:hover { color: var(--white); }
+    .footer-map-link { color: var(--green) !important; text-decoration: underline; text-underline-offset: 3px; }
+    .footer-map-link:hover { color: #fff !important; }
+    .footer-bottom { margin-top: 56px; border-top: 1px solid rgba(255,255,255,0.07); padding: 20px 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+    .footer-copy { font-size: 13px; color: rgba(255,255,255,0.3); }
+
+
+    /* ============================================
+       NEW PAGES — SHARED COMPONENTS
+    ============================================ */
+    .footer-socials { flex-wrap: wrap; }
+    section { padding: 72px 16px; }
+    @media (min-width: 768px) { section { padding: 96px 24px; } }
+    .container { max-width: var(--max-w); margin: 0 auto; }
+    .sec-alt { background: var(--surface); }
+    .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+    .section-label::before { content: ''; display: block; width: 24px; height: 2px; background: var(--green); }
+    .sec-head { margin-bottom: 40px; max-width: 720px; }
+    .sec-title { font-family: var(--font-display); font-size: clamp(38px, 6vw, 60px); line-height: 1; letter-spacing: 0.5px; color: var(--dark); }
+    .sec-sub { font-size: 16px; line-height: 1.7; color: var(--muted); margin-top: 14px; max-width: 640px; }
+    html[lang="ru"] .sec-title { font-size: clamp(30px, 4.6vw, 46px); line-height: 1.1; }
+    .prose { font-size: 16px; line-height: 1.75; color: #334155; max-width: 720px; }
+    .prose + .prose { margin-top: 14px; }
+    .prose a, .text-link { color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .prose a:hover, .text-link:hover { color: #15803D; }
+
+    /* Buttons */
+    .btn-main, .btn-ghost, .btn-line { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--font-heading); font-weight: 700; font-size: 15px; letter-spacing: 0.3px; min-height: 52px; padding: 0 26px; border-radius: var(--radius); text-align: center; transition: background var(--transition), transform var(--transition), border-color var(--transition), color var(--transition); }
+    .btn-main { background: var(--green); color: var(--white); box-shadow: 0 10px 28px rgba(22,163,74,0.28); }
+    .btn-main:hover { background: #15803D; transform: translateY(-1px); }
+    .btn-ghost { color: var(--white); border: 1px solid rgba(255,255,255,0.3); }
+    .btn-ghost:hover { border-color: rgba(255,255,255,0.75); background: rgba(255,255,255,0.06); }
+    .btn-line { color: var(--dark); border: 1px solid var(--border); background: var(--white); }
+    .btn-line:hover { border-color: var(--green); color: var(--green); }
+    .btn-main svg, .btn-ghost svg, .btn-line svg { flex-shrink: 0; }
+    .link-arrow { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-heading); font-weight: 700; font-size: 15px; color: var(--green); }
+    .link-arrow svg { transition: transform var(--transition); }
+    .link-arrow:hover svg { transform: translateX(4px); }
+
+    /* Hero */
+    #page-header { position: relative; overflow: hidden; padding: 0; background: linear-gradient(160deg, #07111f 0%, #0F172A 45%, #091a0d 100%); }
+    .ph-bg { position: absolute; inset: 0; background-size: cover; background-position: center; z-index: 0; transform: scale(1.06); animation: heroZoom 16s ease-out forwards; }
+    @keyframes heroZoom { to { transform: scale(1); } }
+    .ph-overlay { position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, rgba(7,17,31,0.97) 0%, rgba(7,17,31,0.8) 50%, rgba(7,17,31,0.5) 100%); }
+    .ph-inner { position: relative; z-index: 2; max-width: var(--max-w); margin: 0 auto; padding: 120px 16px 56px; display: grid; gap: 36px; }
+    @media (min-width: 1024px) {
+      .ph-overlay { background: linear-gradient(90deg, rgba(7,17,31,0.96) 0%, rgba(7,17,31,0.82) 48%, rgba(7,17,31,0.4) 100%); }
+      .ph-inner { grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr); align-items: end; gap: 56px; min-height: 80vh; padding: 160px 24px 88px; }
+    }
+    .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 1px; color: rgba(255,255,255,0.5); margin-bottom: 22px; }
+    .crumbs a { color: rgba(255,255,255,0.8); transition: color var(--transition); }
+    .crumbs a:hover { color: #4ade80; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #4ade80; margin-bottom: 16px; }
+    .eyebrow::before { content: ''; width: 24px; height: 2px; background: var(--green); flex-shrink: 0; }
+    .ph-title { font-family: var(--font-display); font-size: clamp(46px, 9vw, 92px); line-height: 0.95; letter-spacing: 0.5px; color: var(--white); overflow-wrap: break-word; }
+    .ph-title span { color: var(--green); }
+    html[lang="ru"] .ph-title { font-size: clamp(34px, 6.4vw, 70px); line-height: 1.06; }
+    .ph-tagline { font-family: var(--font-heading); font-weight: 700; font-size: clamp(18px, 2.4vw, 22px); color: var(--white); margin-top: 20px; }
+    .ph-sub { font-size: 16px; line-height: 1.7; color: rgba(255,255,255,0.75); max-width: 600px; margin-top: 12px; }
+    .ph-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .ph-points { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 24px; }
+    .ph-points li { display: flex; align-items: center; gap: 8px; font-family: var(--font-heading); font-weight: 600; font-size: 14px; color: rgba(255,255,255,0.9); }
+    .ph-points svg { color: #4ade80; flex-shrink: 0; }
+
+    /* Glass card (hero) */
+    .glass { background: rgba(15,23,42,0.6); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.14); border-radius: 16px; padding: 26px 24px; color: var(--white); box-shadow: 0 24px 60px rgba(0,0,0,0.35); }
+    .glass-label { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #4ade80; }
+    .price-big { display: flex; align-items: baseline; gap: 8px; margin-top: 8px; }
+    .price-big .from { font-family: var(--font-heading); font-weight: 600; font-size: 15px; color: rgba(255,255,255,0.7); }
+    .price-big .num { font-family: var(--font-display); font-size: 76px; line-height: 1; letter-spacing: 1px; }
+    .price-big .cur { font-family: var(--font-display); font-size: 30px; letter-spacing: 1px; }
+    .glass-note { font-size: 14px; line-height: 1.55; color: rgba(255,255,255,0.72); }
+    .glass-list { list-style: none; display: grid; gap: 10px; margin: 18px 0 0; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.12); }
+    .glass-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; line-height: 1.5; color: rgba(255,255,255,0.88); }
+    .glass-list svg { color: #4ade80; flex-shrink: 0; margin-top: 2px; }
+    .glass .btn-main { width: 100%; margin-top: 22px; }
+    .glass-plus { margin-top: 14px; padding: 12px 14px; border-radius: 10px; background: rgba(74,222,128,0.1); border: 1px solid rgba(74,222,128,0.28); font-size: 14px; line-height: 1.5; color: #dcfce7; }
+    .glass-plus strong { color: var(--white); }
+    .glance-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: var(--white); }
+    .glance-row:last-child { border-bottom: none; padding-bottom: 4px; }
+    .glance-name { display: block; font-family: var(--font-heading); font-weight: 700; font-size: 16px; transition: color var(--transition); }
+    .glance-sub { display: block; font-size: 12.5px; color: rgba(255,255,255,0.55); margin-top: 2px; }
+    .glance-row:hover .glance-name { color: #4ade80; }
+    .glance-price { font-family: var(--font-display); font-size: 34px; line-height: 1; white-space: nowrap; }
+    .glance-price small { font-size: 16px; margin-left: 2px; }
+    .glance-price .pre { font-family: var(--font-heading); font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.6); margin: 0 4px 0 0; }
+    .soon-pill { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-heading); font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #fbbf24; background: rgba(251,191,36,0.12); border: 1px solid rgba(251,191,36,0.3); padding: 5px 10px; border-radius: 999px; white-space: nowrap; }
+
+    /* Pack cards */
+    .pack-grid { display: grid; gap: 20px; }
+    @media (min-width: 860px) { .pack-grid { grid-template-columns: 1fr 1fr; gap: 24px; } }
+    .pack-card { position: relative; display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 30px 24px 26px; overflow: hidden; box-shadow: 0 2px 10px rgba(15,23,42,0.04); transition: box-shadow var(--transition), transform var(--transition); }
+    .pack-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--green), #4ade80); }
+    .pack-card:hover { transform: translateY(-3px); box-shadow: 0 20px 50px rgba(15,23,42,0.1); }
+    @media (min-width: 768px) { .pack-card { padding: 38px 34px 32px; } }
+    .pack-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+    .pack-tag { font-family: var(--font-heading); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green); background: rgba(22,163,74,0.1); padding: 6px 11px; border-radius: 999px; }
+    .pack-region { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-heading); font-size: 13px; font-weight: 600; color: var(--muted); }
+    .pack-name { font-family: var(--font-heading); font-size: clamp(21px, 2.4vw, 25px); font-weight: 700; line-height: 1.2; color: var(--dark); }
+    .pack-text { font-size: 15px; line-height: 1.7; color: #475569; margin-top: 12px; }
+    .pack-foot { margin-top: auto; padding-top: 24px; }
+    .pack-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .pack-price .num { font-family: var(--font-display); font-size: 58px; line-height: 1; color: var(--dark); }
+    .pack-price .unit { font-family: var(--font-heading); font-size: 14px; font-weight: 600; color: var(--muted); }
+    .pack-plus { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 14px; line-height: 1.5; color: #334155; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 11px 14px; }
+    .plus-badge { flex-shrink: 0; font-family: var(--font-heading); font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--white); background: var(--green); padding: 4px 9px; border-radius: 999px; }
+    .pack-card .btn-main { width: 100%; margin-top: 20px; }
+
+    /* Dark "coming soon" band */
+    .sec-dark { position: relative; overflow: hidden; color: var(--white); background:
+      radial-gradient(ellipse 60% 55% at 85% 0%, rgba(37,99,235,0.18), transparent 60%),
+      radial-gradient(ellipse 55% 60% at 0% 100%, rgba(22,163,74,0.16), transparent 60%), #07111f; }
+    .soon-kicker { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #fbbf24; }
+    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: #fbbf24; flex-shrink: 0; animation: pulse 2s infinite; }
+    @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(251,191,36,0.55); } 70% { box-shadow: 0 0 0 12px rgba(251,191,36,0); } 100% { box-shadow: 0 0 0 0 rgba(251,191,36,0); } }
+    .soon-title { font-family: var(--font-display); font-size: clamp(64px, 14vw, 160px); line-height: 0.88; letter-spacing: 2px; margin-top: 14px; }
+    .soon-title span { color: transparent; -webkit-text-stroke: 2px #fbbf24; }
+    html[lang="ru"] .soon-title { font-size: clamp(54px, 11vw, 128px); line-height: 0.98; }
+    .soon-sub { font-size: 17px; line-height: 1.7; color: rgba(255,255,255,0.74); max-width: 640px; margin-top: 20px; }
+    .soon-head { margin-bottom: 44px; }
+    .pack-card.is-soon { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.12); box-shadow: none; }
+    .pack-card.is-soon:hover { background: rgba(255,255,255,0.06); box-shadow: 0 20px 50px rgba(0,0,0,0.3); }
+    .pack-card.is-soon::before { background: linear-gradient(90deg, #fbbf24, rgba(251,191,36,0.15)); }
+    .is-soon .pack-name { color: var(--white); }
+    .is-soon .pack-text { color: rgba(255,255,255,0.68); }
+    .is-soon .pack-region { color: rgba(255,255,255,0.6); }
+    .is-soon .link-arrow { color: #fbbf24; }
+
+    /* Steps */
+    .steps { display: grid; gap: 16px; }
+    @media (min-width: 860px) { .steps { grid-template-columns: repeat(var(--cols, 3), 1fr); gap: 20px; } }
+    .step { position: relative; background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 26px 24px 28px; transition: box-shadow var(--transition), transform var(--transition); }
+    .step:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(15,23,42,0.08); }
+    .step-num { display: block; font-family: var(--font-display); font-size: 54px; line-height: 1; letter-spacing: 1px; color: transparent; -webkit-text-stroke: 1.5px var(--green); margin-bottom: 14px; }
+    .step-title { font-family: var(--font-heading); font-weight: 700; font-size: 18px; line-height: 1.3; color: var(--dark); margin-bottom: 8px; }
+    .step-text { font-size: 15px; line-height: 1.65; color: #475569; }
+
+    /* Callouts */
+    .callout { display: flex; gap: 14px; align-items: flex-start; margin-top: 24px; background: linear-gradient(90deg, rgba(22,163,74,0.1), rgba(22,163,74,0.03)); border: 1px solid rgba(22,163,74,0.25); border-left: 4px solid var(--green); border-radius: 10px; padding: 16px 18px; font-size: 15.5px; line-height: 1.6; color: #14532d; }
+    .callout svg { color: var(--green); flex-shrink: 0; margin-top: 2px; }
+    .callout strong { color: var(--dark); }
+    .callout-dark { display: flex; gap: 14px; align-items: center; margin-top: 24px; background: var(--dark); color: var(--white); border-radius: 12px; padding: 18px 20px; font-family: var(--font-heading); font-weight: 600; font-size: 16px; line-height: 1.5; }
+    .callout-dark svg { color: #4ade80; flex-shrink: 0; }
+    .callout-warn { display: flex; gap: 14px; align-items: flex-start; margin-top: 24px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #f59e0b; border-radius: 10px; padding: 16px 18px; font-size: 15.5px; line-height: 1.6; color: #78350f; }
+    .callout-warn svg { color: #d97706; flex-shrink: 0; margin-top: 2px; }
+
+    /* Info cards (icon in tinted box) */
+    .info-grid { display: grid; gap: 16px; }
+    @media (min-width: 768px) { .info-grid { grid-template-columns: repeat(var(--cols, 2), 1fr); gap: 20px; } }
+    .info-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 26px 24px; transition: box-shadow var(--transition), transform var(--transition); }
+    .info-card:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(15,23,42,0.08); }
+    .info-icon { width: 46px; height: 46px; border-radius: 12px; background: rgba(22,163,74,0.1); color: var(--green); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .info-title { font-family: var(--font-heading); font-weight: 700; font-size: 18px; line-height: 1.3; color: var(--dark); margin-bottom: 8px; }
+    .info-text { font-size: 15px; line-height: 1.7; color: #475569; }
+    .info-text + .info-text { margin-top: 10px; }
+    .info-text a { color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Exclusions */
+    .excl { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 26px 24px; }
+    .excl-list { list-style: none; display: grid; gap: 12px; margin-top: 16px; }
+    @media (min-width: 560px) { .excl-list { grid-template-columns: 1fr 1fr; } }
+    .excl-list li { display: flex; gap: 10px; align-items: center; font-size: 15px; line-height: 1.45; color: #334155; }
+    .x-dot { width: 24px; height: 24px; border-radius: 50%; background: rgba(220,38,38,0.1); color: #dc2626; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+
+    /* Plans */
+    .plan-grid { display: grid; gap: 24px; }
+    @media (min-width: 768px) { .plan-grid { grid-template-columns: 1fr 1fr; } }
+    .plan { position: relative; display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--border); border-radius: 18px; padding: 32px 26px 28px; }
+    .plan.is-featured { background: linear-gradient(160deg, #0F172A 0%, #1A3A6B 100%); border-color: transparent; color: var(--white); box-shadow: 0 24px 60px rgba(15,23,42,0.25); }
+    .plan-badge { position: absolute; top: -12px; left: 24px; font-family: var(--font-heading); font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #0F172A; background: #4ade80; padding: 5px 12px; border-radius: 999px; }
+    .plan-name { font-family: var(--font-heading); font-weight: 700; font-size: 21px; color: var(--dark); }
+    .is-featured .plan-name { color: var(--white); }
+    .plan-desc { font-size: 14.5px; line-height: 1.6; color: var(--muted); margin-top: 6px; }
+    .is-featured .plan-desc { color: rgba(255,255,255,0.72); }
+    .plan-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .plan-price .num { font-family: var(--font-display); font-size: 68px; line-height: 1; color: var(--dark); }
+    .is-featured .plan-price .num { color: var(--white); }
+    .plan-price .unit { font-family: var(--font-heading); font-size: 13px; font-weight: 600; color: var(--muted); }
+    .is-featured .plan-price .unit { color: rgba(255,255,255,0.65); }
+    .plan-extra { display: flex; gap: 10px; align-items: center; margin-top: 18px; padding: 12px 14px; border-radius: 10px; font-family: var(--font-heading); font-weight: 600; font-size: 14.5px; line-height: 1.4; background: var(--surface); border: 1px solid var(--border); color: #334155; }
+    .is-featured .plan-extra { background: rgba(74,222,128,0.12); border-color: rgba(74,222,128,0.32); color: #dcfce7; }
+    .plan-extra svg { color: var(--green); flex-shrink: 0; }
+    .is-featured .plan-extra svg { color: #4ade80; }
+    .incl-box { margin-top: 24px; background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 26px 24px; }
+    .incl-title { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--dark); margin-bottom: 16px; }
+    .incl-list { list-style: none; display: grid; gap: 12px 24px; }
+    @media (min-width: 560px) { .incl-list { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 960px) { .incl-list { grid-template-columns: repeat(3, 1fr); } }
+    .incl-list li { display: flex; gap: 10px; align-items: center; font-family: var(--font-heading); font-weight: 600; font-size: 15px; color: #1e293b; }
+    .tick { width: 22px; height: 22px; border-radius: 50%; background: var(--green); color: var(--white); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .fine { display: grid; gap: 10px; margin-top: 20px; }
+    .fine p { display: flex; gap: 10px; font-size: 14px; line-height: 1.6; color: var(--muted); }
+    .fine svg { flex-shrink: 0; margin-top: 3px; color: #94a3b8; }
+
+    /* Two columns */
+    .two { display: grid; gap: 20px; }
+    @media (min-width: 900px) { .two { grid-template-columns: 1fr 1fr; gap: 24px; } }
+
+    /* Cross link */
+    .xlink { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 24px; background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; transition: border-color var(--transition), box-shadow var(--transition); }
+    .xlink:hover { border-color: var(--green); box-shadow: 0 12px 32px rgba(15,23,42,0.08); }
+    .xlink-k { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--green); }
+    .xlink-t { display: block; font-family: var(--font-heading); font-size: 18px; font-weight: 700; line-height: 1.3; color: var(--dark); margin-top: 4px; }
+    .xlink-arrow { width: 44px; height: 44px; border-radius: 50%; background: var(--green); color: var(--white); display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: transform var(--transition); }
+    .xlink:hover .xlink-arrow { transform: translateX(4px); }
+
+    /* CTA band */
+    .cta-band { position: relative; overflow: hidden; color: var(--white); background: linear-gradient(135deg, #0F172A 0%, #1A3A6B 58%, #14532d 100%); }
+    .cta-inner { max-width: var(--max-w); margin: 0 auto; display: grid; gap: 28px; align-items: center; }
+    @media (min-width: 900px) { .cta-inner { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 48px; } }
+    .cta-title { font-family: var(--font-display); font-size: clamp(42px, 6vw, 68px); line-height: 0.95; letter-spacing: 0.5px; }
+    .cta-title span { color: #4ade80; }
+    html[lang="ru"] .cta-title { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; }
+    .cta-sub { font-size: 16px; line-height: 1.7; color: rgba(255,255,255,0.76); margin-top: 14px; max-width: 580px; }
+    .cta-actions { display: flex; flex-direction: column; gap: 14px; align-items: stretch; }
+    .cta-mail { font-size: 14.5px; color: rgba(255,255,255,0.68); }
+    .cta-mail a { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+    .cta-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .cta-chips li { font-family: var(--font-heading); font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.88); background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); padding: 7px 12px; border-radius: 999px; }
+
+    /* Feature banner (article promo) */
+    .promo { position: relative; display: grid; overflow: hidden; border-radius: 20px; background: #07111f; color: var(--white); box-shadow: 0 24px 60px rgba(15,23,42,0.18); }
+    @media (min-width: 860px) { .promo { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); } }
+    .promo-img { position: relative; min-height: 220px; background-size: cover; background-position: center; }
+    .promo-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,17,31,0.6), transparent 60%); }
+    .promo-body { padding: 32px 26px; display: flex; flex-direction: column; justify-content: center; }
+    @media (min-width: 860px) { .promo-body { padding: 44px 44px; } }
+    .promo-k { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #4ade80; }
+    .promo-t { font-family: var(--font-heading); font-size: clamp(22px, 2.8vw, 30px); font-weight: 700; line-height: 1.2; margin-top: 10px; }
+    .promo-s { font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.74); margin-top: 12px; }
+    .promo .btn-main { align-self: flex-start; margin-top: 22px; }
+
+    /* Reveal */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .ph-bg { animation: none; transform: none; }
+      .pulse-dot { animation: none; }
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 48px;
+    }
+    @media (min-width: 600px) { .pricing-grid { grid-template-columns: 1fr 1fr; } }
+    .pricing-grid-bottom { margin-top: 12px; }
+    @media (min-width: 960px) { .pricing-grid-bottom { grid-template-columns: repeat(3, 1fr); } }
+
+    .price-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 1px 3px rgba(15,23,42,0.04);
+      transition: box-shadow 250ms cubic-bezier(.2,.7,.3,1), transform 250ms cubic-bezier(.2,.7,.3,1), border-color 250ms ease;
+    }
+    .price-card:hover {
+      box-shadow: 0 20px 40px -12px rgba(15,23,42,0.18);
+      transform: translateY(-5px);
+      border-color: rgba(15,23,42,0.18);
+    }
+    .price-card-accent { height: 3px; transition: box-shadow 250ms ease, height 250ms ease; }
+    .price-card-accent.badge-mtb-accent    { background: var(--green); }
+    .price-card-accent.badge-gravel-accent { background: #2563EB; }
+    .price-card-accent.badge-ebike-accent  { background: #D97706; }
+    .price-card:hover .price-card-accent.badge-mtb-accent    { height: 4px; box-shadow: 0 0 10px rgba(22,163,74,0.6); }
+    .price-card:hover .price-card-accent.badge-gravel-accent { height: 4px; box-shadow: 0 0 10px rgba(37,99,235,0.6); }
+    .price-card:hover .price-card-accent.badge-ebike-accent  { height: 4px; box-shadow: 0 0 10px rgba(217,119,6,0.6); }
+    .price-card-head {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(155deg, var(--dark) 0%, #1A3A6B 130%);
+      padding: 20px 24px 16px;
+    }
+    .price-card-head::after {
+      content: '';
+      position: absolute;
+      top: 0; left: -60%;
+      width: 40%; height: 100%;
+      background: linear-gradient(115deg, transparent, rgba(255,255,255,0.16), transparent);
+      transform: skewX(-20deg);
+      transition: left 650ms ease;
+      pointer-events: none;
+    }
+    .price-card:hover .price-card-head::after { left: 130%; }
+    .price-bike-type {
+      font-family: var(--font-display);
+      font-size: 22px;
+      letter-spacing: 0.5px;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 6px;
+      position: relative;
+    }
+    .price-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-heading);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 3px;
+    }
+    .badge-mtb    { background: rgba(22,163,74,0.2);  color: #4ade80; }
+    .badge-gravel { background: rgba(37,99,235,0.2);  color: #93c5fd; }
+    .badge-ebike  { background: rgba(234,179,8,0.2);  color: #fbbf24; }
+    .badge-city   { background: rgba(148,163,184,0.15); color: #94a3b8; }
+
+    .price-card-body { padding: 20px 24px; display: flex; flex-direction: column; flex: 1; }
+    .price-card-body .btn-rent { margin-top: auto; align-self: flex-start; }
+    .price-daily {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      margin-bottom: 12px;
+    }
+    .price-amount {
+      font-family: var(--font-display);
+      font-size: 40px;
+      color: var(--dark);
+      line-height: 1;
+    }
+    .price-unit {
+      font-family: var(--font-heading);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .price-teaser {
+      font-family: var(--font-heading);
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+    .price-discounts {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .price-discounts li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-heading);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .price-discounts li::before {
+      content: '';
+      display: block;
+      flex-shrink: 0;
+      width: 16px;
+      height: 16px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316A34A' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+    .price-discounts .no-discount {
+      color: rgba(100,116,139,0.5);
+      font-style: italic;
+    }
+    .price-discounts .no-discount::before {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='5' y1='12' x2='19' y2='12'/%3E%3C/svg%3E");
+    }
+
+    .btn-rent { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; background: var(--green); color: var(--white); font-family: var(--font-heading); font-weight: 700; font-size: 12px; letter-spacing: 0.5px; padding: 8px 16px; border-radius: var(--radius); transition: background var(--transition), transform 150ms ease, box-shadow 150ms ease; }
+    .btn-rent:hover { background: #15803d; transform: translateY(-1px); box-shadow: 0 6px 14px rgba(22,163,74,0.35); }
+
+    /* ============ RENTAL PAGES ============ */
+    .price-card { background: var(--white); }
+    .boxes .pricing-grid { margin-top: 0; }
+    .boxes .pricing-grid-bottom { margin-top: 12px; }
+    .split { display: grid; gap: 28px; align-items: center; }
+    @media (min-width: 900px) { .split { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 56px; } }
+    .split-img { border-radius: 18px; overflow: hidden; aspect-ratio: 4 / 3; box-shadow: 0 24px 60px rgba(15,23,42,0.16); }
+    .split-img img { width: 100%; height: 100%; object-fit: cover; }
+    .faq { display: grid; gap: 14px; }
+    @media (min-width: 900px) { .faq { grid-template-columns: repeat(3, 1fr); gap: 20px; } }
+    .faq-item { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 24px 22px; }
+    .faq-q { display: flex; gap: 10px; align-items: flex-start; font-family: var(--font-heading); font-weight: 700; font-size: 17px; line-height: 1.35; color: var(--dark); margin-bottom: 10px; }
+    .faq-q svg { color: var(--green); flex-shrink: 0; margin-top: 2px; }
+    .faq-a { font-size: 15px; line-height: 1.7; color: #475569; }
+    section.season { padding: 0 16px; background: #fffbeb; border-bottom: 1px solid #fde68a; }
+    .season-inner { max-width: var(--max-w); margin: 0 auto; display: flex; gap: 16px; align-items: flex-start; padding: 22px 0; }
+    .season-icon { width: 44px; height: 44px; border-radius: 12px; background: #fef3c7; color: #b45309; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .season-title { font-family: var(--font-heading); font-weight: 700; font-size: 17px; color: #78350f; }
+    .season-text { font-size: 15px; line-height: 1.65; color: #92400e; margin-top: 4px; max-width: 920px; }
+    .mini-grid { display: grid; gap: 14px; }
+    @media (min-width: 560px) { .mini-grid { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 960px) { .mini-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
+    .mini-card { display: flex; align-items: center; gap: 14px; background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 18px; font-family: var(--font-heading); font-weight: 600; font-size: 15.5px; line-height: 1.4; color: #1e293b; transition: border-color var(--transition), box-shadow var(--transition); }
+    .mini-card .info-icon { margin: 0; width: 42px; height: 42px; flex-shrink: 0; }
+    a.mini-card { text-decoration: underline; text-decoration-color: rgba(22,163,74,0.4); text-underline-offset: 3px; }
+    a.mini-card:hover { border-color: var(--green); box-shadow: 0 10px 28px rgba(15,23,42,0.08); }
+    .check-list { list-style: none; display: grid; gap: 12px; margin-top: 16px; }
+    .check-list li { display: flex; gap: 10px; align-items: center; font-family: var(--font-heading); font-weight: 600; font-size: 15.5px; color: #1e293b; }
+    .glass-facts { list-style: none; display: grid; gap: 16px; margin-top: 16px; }
+    .glass-facts li { display: flex; gap: 12px; align-items: flex-start; }
+    .glass-facts svg { color: #4ade80; flex-shrink: 0; margin-top: 2px; }
+    .glass-facts b { display: block; font-family: var(--font-heading); font-size: 15.5px; color: var(--white); }
+    .glass-facts small { display: block; font-size: 13.5px; line-height: 1.5; color: rgba(255,255,255,0.68); margin-top: 1px; }
+    .glass-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-family: var(--font-heading); font-weight: 700; font-size: 14px; color: #4ade80; }
+    .glass-link:hover { color: var(--white); }
+    .callout a { color: var(--green); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader" role="status" aria-label="Loading Tandro Bike Tours">
+    <img src="Images/Tandro Logo Without BG.png" alt="Tandro Bike Tours" class="loader-logo" />
+    <div class="loader-track">
+      <div class="loader-road"></div>
+      <img class="loader-bike" src="Icons/bike-road-white.png" width="56" height="31" alt="" aria-hidden="true" />
+    </div>
+    <p class="loader-text">Loading</p>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo" aria-label="Tandro home">
+        <img src="Images/Tandro Logo Without BG.png" alt="Tandro Bike Tours logo" />
+        <span class="nav-logo-name">
+          Tandro
+          <span class="nav-logo-bike-stack">
+            <img src="Icons/bike-road-white.png" class="nav-logo-bike-icon" alt="" />
+            Bikes
+          </span>
+        </span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="/" data-i18n="nav_home">Home</a></li>
+        <li><a href="/tours" data-i18n="nav_tours">Tours</a></li>
+        <li><a href="/rental" class="active" data-i18n="nav_rental">Bike Rental</a></li>
+        <li><a href="/assistance" data-i18n="nav_assist">Assistance Packs</a></li>
+        <li><a href="/#why" data-i18n="nav_about">About</a></li>
+        <li><a href="/#cta" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="nav-social" aria-label="Social media links">
+          <a href="https://www.instagram.com/tandrobikes/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=100087942223965" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://api.whatsapp.com/send/?phone=995599373788&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          </a>
+        </div>
+        <div class="lang-dropdown" id="lang-dropdown">
+          <button class="lang-current" id="lang-btn" onclick="toggleLangMenu()" aria-label="Switch language">
+            <span id="lo-current">EN</span>
+            <svg class="lang-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none">
+              <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <div class="lang-menu" id="lang-menu">
+            <button class="lang-menu-item" id="lo-other" onclick="selectLang()">RU</button>
+          </div>
+        </div>
+
+        <a href="https://api.whatsapp.com/send/?phone=995599373788&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn-book" aria-label="Book a tour on WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          Book Now
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <ul class="mobile-links" role="list">
+      <li><a href="/" onclick="closeMenu()" data-i18n="nav_home">Home</a></li>
+      <li><a href="/tours" onclick="closeMenu()" data-i18n="nav_tours">Tours</a></li>
+      <li><a href="/rental" class="active" onclick="closeMenu()" data-i18n="nav_rental">Bike Rental</a></li>
+      <li><a href="/assistance" onclick="closeMenu()" data-i18n="nav_assist">Assistance Packs</a></li>
+      <li><a href="/#why" onclick="closeMenu()" data-i18n="nav_about">About</a></li>
+      <li><a href="/#cta" onclick="closeMenu()" data-i18n="nav_contact">Contact</a></li>
+    </ul>
+    <a href="https://api.whatsapp.com/send/?phone=995599373788&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn-book" style="font-size:16px; padding: 14px 32px;"><span data-i18n="btn_book">Book Now</span></a>
+    <button class="mobile-lang-toggle" onclick="selectLang()">
+      Switch to <span id="lo-mobile-other">RU</span>
+    </button>
+    <div class="mobile-socials" aria-label="Social media">
+      <a href="https://www.instagram.com/tandrobikes/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=100087942223965" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <a href="https://api.whatsapp.com/send/?phone=995599373788" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <main id="main">
+
+  <!-- HERO -->
+  <section id="page-header">
+    <div class="ph-bg" style="background-image:url('Images/Imige%205.jpeg')"></div>
+    <div class="ph-overlay"></div>
+    <div class="ph-inner">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/" data-i18n="cr_home">Home</a><span aria-hidden="true">/</span><a href="/rental" data-i18n="cr_rental">Bike Rental</a><span aria-hidden="true">/</span><span aria-current="page" data-i18n="cr_cur">Group Rental</span></nav>
+        <p class="eyebrow" data-i18n="gr_eyebrow">Tandro Bikes · Group Rental</p>
+        <h1 class="ph-title" data-i18n-html="gr_title">Group Bike Rental<br><span>in Georgia</span></h1>
+        <p class="ph-tagline" data-i18n="gr_tag">Different riders. One cycling trip.</p>
+        <p class="ph-sub" data-i18n="gr_sub1">A group rarely needs eight identical bikes. Some riders want a hardtail, others need e-bikes, and others may prefer gravel bikes where the route allows.</p>
+        <p class="ph-sub" data-i18n="gr_sub2">Tandro Bikes arranges mixed-bike rentals for multi-day trips in Georgia, with pickup in Tbilisi or Kutaisi and optional transport and vehicle support.</p>
+        <div class="ph-ctas">
+          <a href="https://api.whatsapp.com/send/?phone=995599373788&text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20group%20bike%20rental.%0ADates%3A%0AGroup%20size%3A%0ARider%20heights%3A%0APreferred%20bike%20categories%3A%0APlanned%20route%3A%0ALuggage%20setup%3A%0APedals%3A%0APickup%20%2F%20return%20locations%3A&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn-main"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span data-i18n="gr_cta">Discuss your group rental</span></a>
+          <a href="/rental" class="btn-ghost"><span data-i18n="gr_cta2">Bikes &amp; daily rates</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+      <aside class="glass reveal">
+        <p class="glass-label" data-i18n="gr_g_label">Built for groups</p>
+        <ul class="glass-list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="gr_g1">Mixed bike categories in one booking</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="gr_g2">Pickup in Tbilisi or Kutaisi</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="gr_g3">One clear group proposal</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="gr_g4">Optional transfers and support vehicle</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FLEET -->
+  <section class="sec-alt">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="section-label" data-i18n="gr_f_label">Mixed fleet</p>
+        <h2 class="sec-title" data-i18n="gr_f_title">Build the fleet around your riders</h2>
+        <p class="sec-sub" data-i18n="gr_f_sub">We match the bikes to both the people and the riding.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-card reveal"><div class="info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M5.5 17.5L9.5 9l9 8.5"/><path d="M9.5 9l3.5 4"/><path d="M8 12l4 0"/><path d="M9.5 9h5.5"/><path d="M15 9l3.5 8.5"/><path d="M15 9V7"/><path d="M13.5 7h3"/></svg></div><h3 class="info-title" data-i18n="gr_b1t">Hardtail mountain bikes</h3><p class="info-text" data-i18n="gr_b1">For versatile riding on suitable roads and rougher surfaces.</p></div>
+        <div class="info-card reveal" data-delay="100"><div class="info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3 class="info-title" data-i18n="gr_b2t">E-bikes</h3><p class="info-text" data-i18n="gr_b2">For riders who want assistance on climbs and longer days.</p></div>
+        <div class="info-card reveal"><div class="info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg></div><h3 class="info-title" data-i18n="gr_b3t">Gravel bikes</h3><p class="info-text" data-i18n="gr_b3">For efficient touring on appropriate paved and unpaved routes.</p></div>
+        <div class="info-card reveal" data-delay="100"><div class="info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 8 5-5 5 15H2L8 3z"/></svg></div><h3 class="info-title" data-i18n="gr_b4t">Full-suspension options</h3><p class="info-text" data-i18n="gr_b4">Where the terrain and rider experience justify them, or electric options for full comfort.</p></div>
+      </div>
+      <p class="callout reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span data-i18n="gr_f_note">We consider the whole group’s route, bike sizes, luggage setup and, for e-bikes, charging arrangements. Different bikes should help the group enjoy the same trip.</span></p>
+    </div>
+  </section>
+
+  <!-- ONE COORDINATED RENTAL -->
+  <section>
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="section-label" data-i18n="gr_o_label">How booking works</p>
+        <h2 class="sec-title" data-i18n="gr_o_title">One coordinated rental</h2>
+      </div>
+      <div class="two">
+        <div class="info-card reveal">
+          <div class="info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><polyline points="9 14 11 16 15 12"/></svg></div>
+          <h3 class="info-title" data-i18n="gr_o1t">Agreed before confirmation</h3>
+          <ul class="check-list">
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="gr_o1a">Bike category and size for each rider</span></li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="gr_o1b">Rental dates</span></li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="gr_o1c">Pedals and accessories</span></li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="gr_o1d">Pickup and return arrangements</span></li>
+          </ul>
+        </div>
+        <div class="info-card reveal" data-delay="100">
+          <div class="info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3 class="info-title" data-i18n="gr_o2t">One clear group proposal</h3>
+          <p class="info-text" data-i18n="gr_o2a">You receive a clear group proposal showing the individual rentals and any shared logistics.</p>
+          <p class="info-text" data-i18n="gr_o2b">Availability is confirmed for your dates; the required prepayment secures the booking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUPPORT EXTRAS -->
+  <section class="sec-alt">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="section-label" data-i18n="gr_s_label">Optional extras</p>
+        <h2 class="sec-title" data-i18n="gr_s_title">Add the support your trip needs</h2>
+        <p class="sec-sub" data-i18n="gr_s_sub">Book the bikes alone, or request:</p>
+      </div>
+      <div class="mini-grid">
+        <div class="mini-card reveal" data-delay="0"><span class="info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span data-i18n="gr_x1">Delivery or collection at an agreed location</span></div>
+        <div class="mini-card reveal" data-delay="80"><span class="info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span data-i18n="gr_x2">Passenger and/or bicycle transfers</span></div>
+        <div class="mini-card reveal" data-delay="160"><span class="info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span><span data-i18n="gr_x3">Luggage transfers between overnight stops</span></div>
+        <div class="mini-card reveal" data-delay="0"><span class="info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span><span data-i18n="gr_x4">A support vehicle accompanying the group</span></div>
+        <a href="/assistance" class="mini-card reveal" data-delay="80"><span class="info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span data-i18n="gr_x5">An appropriate Bike Assistance Pack</span></a>
+        <div class="mini-card reveal" data-delay="160"><span class="info-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span><span data-i18n="gr_x6">A guide</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="cta-inner">
+      <div class="reveal">
+        <h2 class="cta-title" data-i18n-html="gr_cta_title">Plan the<br><span>bikes</span></h2>
+        <p class="cta-sub" data-i18n="gr_cta_sub">Send us:</p>
+          <ul class="cta-chips"><li data-i18n="gr_c1">Your dates</li><li data-i18n="gr_c2">Group size</li><li data-i18n="gr_c3">Every rider’s height</li><li data-i18n="gr_c4">Preferred bike categories</li><li data-i18n="gr_c5">Planned route</li><li data-i18n="gr_c6">Luggage setup</li><li data-i18n="gr_c7">Pedal choices</li><li data-i18n="gr_c8">Pickup &amp; return locations</li></ul>
+        <p class="cta-sub" data-i18n="gr_cta_note">One organiser can send the information for the whole group. We will confirm a suitable combination and explain the rental and logistics costs.</p>
+        <a href="/rental" class="glass-link"><span data-i18n="gr_rates">View bike categories and rental rates</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
+      <div class="cta-actions reveal" data-delay="100">
+        <a href="https://api.whatsapp.com/send/?phone=995599373788&text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20group%20bike%20rental.%0ADates%3A%0AGroup%20size%3A%0ARider%20heights%3A%0APreferred%20bike%20categories%3A%0APlanned%20route%3A%0ALuggage%20setup%3A%0APedals%3A%0APickup%20%2F%20return%20locations%3A&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn-main"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span data-i18n="gr_cta_wa">Discuss your group rental on WhatsApp</span></a>
+        <p class="cta-mail" data-i18n-html="cta_mail">Or email us: <a href="mailto:kvkcycling@gmail.com?subject=Group%20bike%20rental%20enquiry">kvkcycling@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+  =========================================== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="Images/Tandro Logo Without BG.png" alt="Tandro Bike Tours logo" />
+        <p class="footer-tagline" data-i18n="footer_tagline">Guided bike tours and bike rentals across Georgia — from ancient Tbilisi to Kutaisi, Mestia, Borjomi and more.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="https://www.instagram.com/tandrobikes/" target="_blank" rel="noopener" aria-label="Instagram">
+            <span class="footer-social-icon" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);border-color:transparent;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="white" stroke="none"/></svg></span>
+            <span class="footer-social-label">Instagram</span>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=100087942223965" target="_blank" rel="noopener" aria-label="Facebook">
+            <span class="footer-social-icon" style="background:#1877F2;border-color:#1877F2;"><svg width="18" height="18" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
+            <span class="footer-social-label">Facebook</span>
+          </a>
+          <a href="https://api.whatsapp.com/send/?phone=995599373788" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <span class="footer-social-icon" style="background:#25D366;border-color:#25D366;"><svg width="18" height="18" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>
+            <span class="footer-social-label">WhatsApp</span>
+          </a>
+          <span class="footer-partner-divider" aria-hidden="true"></span>
+          <a href="https://www.getyourguide.com/tbilisi-l1379/tbilisi-bike-tour-peace-bridge-old-town-sameba-views-t1164852/?ranking_uuid=0132c445-e886-4253-93d0-9188ee75a85d" target="_blank" rel="noopener" aria-label="Book on GetYourGuide" class="footer-partner-link">
+            <span class="footer-social-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 2.5a7.5 7.5 0 1 1 0 15 7.5 7.5 0 0 1 0-15zm0 2l-1.5 4H6l3.5 2.5-1.5 4L12 14l4 2.5-1.5-4L18 10h-4.5z"/></svg></span>
+            <span class="footer-social-label">GetYourGuide</span>
+          </a>
+          <a href="https://www.bajabikes.eu/en/tbilisi-sightseeing-tours/" target="_blank" rel="noopener" aria-label="Book on Baja Bikes" class="footer-partner-link">
+            <span class="footer-social-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M5.5 17.5 L9.5 9 L18.5 17.5"/><path d="M9.5 9 L13 13"/><path d="M8 12 L12 12"/><path d="M9.5 9 L15 9"/><path d="M15 9 L18.5 17.5"/><path d="M15 9 L15 7"/><path d="M13.5 7 L17 7"/></svg></span>
+            <span class="footer-social-label">Baja Bikes</span>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-col-title" data-i18n="footer_nav">Navigate</p>
+        <ul class="footer-links" role="list">
+          <li><a href="/" data-i18n="nav_home">Home</a></li>
+          <li><a href="/tours" data-i18n="nav_tours">Tours</a></li>
+          <li><a href="/rental" data-i18n="nav_rental">Bike Rental</a></li>
+          <li><a href="/assistance" data-i18n="nav_assist">Assistance Packs</a></li>
+          <li><a href="/#why" data-i18n="nav_about">About</a></li>
+          <li><a href="/#cta" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-title" data-i18n="nav_contact">Contact</p>
+        <ul class="footer-contact-list" role="list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6.29 6.29l.98-.98a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+995599373788">+995 599 373 788</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:kvkcycling@gmail.com">kvkcycling@gmail.com</a>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <a href="https://maps.app.goo.gl/dW8tMeMxYSkNPnKz7" target="_blank" rel="noopener" class="footer-map-link">Tbilisi</a> &amp; <a href="https://maps.app.goo.gl/DyHZWoafGciduHgX7" target="_blank" rel="noopener" class="footer-map-link">Kutaisi</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy" data-i18n="footer_copy">© 2026 Tandro Bike Tours &amp; Bike Rent Georgia. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       LANGUAGE SWITCHER
+  =========================================== -->
+  <script>
+    const T = {
+      "en": {
+        "gr_x1": "Delivery or collection at an agreed location",
+        "gr_x2": "Passenger and/or bicycle transfers",
+        "gr_x3": "Luggage transfers between overnight stops",
+        "gr_x4": "A support vehicle accompanying the group",
+        "gr_x5": "An appropriate Bike Assistance Pack",
+        "gr_x6": "A guide",
+        "gr_c1": "Your dates",
+        "gr_c2": "Group size",
+        "gr_c3": "Every rider’s height",
+        "gr_c4": "Preferred bike categories",
+        "gr_c5": "Planned route",
+        "gr_c6": "Luggage setup",
+        "gr_c7": "Pedal choices",
+        "gr_c8": "Pickup & return locations",
+        "gr_cta_note": "One organiser can send the information for the whole group. We will confirm a suitable combination and explain the rental and logistics costs.",
+        "gr_rates": "View bike categories and rental rates",
+        "cr_home": "Home",
+        "cr_rental": "Bike Rental",
+        "cr_cur": "Group Rental",
+        "gr_eyebrow": "Tandro Bikes · Group Rental",
+        "gr_title": "Group Bike Rental<br><span>in Georgia</span>",
+        "gr_tag": "Different riders. One cycling trip.",
+        "gr_sub1": "A group rarely needs eight identical bikes. Some riders want a hardtail, others need e-bikes, and others may prefer gravel bikes where the route allows.",
+        "gr_sub2": "Tandro Bikes arranges mixed-bike rentals for multi-day trips in Georgia, with pickup in Tbilisi or Kutaisi and optional transport and vehicle support.",
+        "gr_cta": "Discuss your group rental",
+        "gr_cta2": "Bikes & daily rates",
+        "gr_g_label": "Built for groups",
+        "gr_g1": "Mixed bike categories in one booking",
+        "gr_g2": "Pickup in Tbilisi or Kutaisi",
+        "gr_g3": "One clear group proposal",
+        "gr_g4": "Optional transfers and support vehicle",
+        "gr_f_label": "Mixed fleet",
+        "gr_f_title": "Build the fleet around your riders",
+        "gr_f_sub": "We match the bikes to both the people and the riding.",
+        "gr_b1t": "Hardtail mountain bikes",
+        "gr_b1": "For versatile riding on suitable roads and rougher surfaces.",
+        "gr_b2t": "E-bikes",
+        "gr_b2": "For riders who want assistance on climbs and longer days.",
+        "gr_b3t": "Gravel bikes",
+        "gr_b3": "For efficient touring on appropriate paved and unpaved routes.",
+        "gr_b4t": "Full-suspension options",
+        "gr_b4": "Where the terrain and rider experience justify them, or electric options for full comfort.",
+        "gr_f_note": "We consider the whole group’s route, bike sizes, luggage setup and, for e-bikes, charging arrangements. Different bikes should help the group enjoy the same trip.",
+        "gr_o_label": "How booking works",
+        "gr_o_title": "One coordinated rental",
+        "gr_o1t": "Agreed before confirmation",
+        "gr_o1a": "Bike category and size for each rider",
+        "gr_o1b": "Rental dates",
+        "gr_o1c": "Pedals and accessories",
+        "gr_o1d": "Pickup and return arrangements",
+        "gr_o2t": "One clear group proposal",
+        "gr_o2a": "You receive a clear group proposal showing the individual rentals and any shared logistics.",
+        "gr_o2b": "Availability is confirmed for your dates; the required prepayment secures the booking.",
+        "gr_s_label": "Optional extras",
+        "gr_s_title": "Add the support your trip needs",
+        "gr_s_sub": "Book the bikes alone, or request:",
+        "gr_cta_title": "Plan the<br><span>bikes</span>",
+        "gr_cta_sub": "Send us:",
+        "gr_cta_wa": "Discuss your group rental on WhatsApp",
+        "cta_mail": "Or email us: <a href=\"mailto:kvkcycling@gmail.com?subject=Group%20bike%20rental%20enquiry\">kvkcycling@gmail.com</a>",
+        "nav_home": "Home",
+        "nav_tours": "Tours",
+        "nav_rental": "Bike Rental",
+        "nav_assist": "Assistance Packs",
+        "nav_about": "About",
+        "nav_contact": "Contact",
+        "btn_book": "Book Now",
+        "footer_tagline": "Guided bike tours and bike rentals across Georgia — from ancient Tbilisi to Kutaisi, Mestia, Borjomi and more.",
+        "footer_nav": "Navigate",
+        "footer_copy": "© 2026 Tandro Bike Tours & Bike Rent Georgia. All rights reserved."
+      },
+      "ru": {
+        "gr_x1": "Доставка или забор в согласованном месте",
+        "gr_x2": "Трансфер людей и/или велосипедов",
+        "gr_x3": "Перевозка багажа между ночёвками",
+        "gr_x4": "Машина сопровождения для группы",
+        "gr_x5": "Подходящий пакет техпомощи",
+        "gr_x6": "Гид",
+        "gr_c1": "Даты",
+        "gr_c2": "Размер группы",
+        "gr_c3": "Рост каждого участника",
+        "gr_c4": "Желаемые категории",
+        "gr_c5": "Планируемый маршрут",
+        "gr_c6": "Система багажа",
+        "gr_c7": "Выбор педалей",
+        "gr_c8": "Места получения и возврата",
+        "gr_cta_note": "Один организатор может прислать информацию за всю группу. Мы подтвердим подходящую комбинацию и объясним стоимость аренды и логистики.",
+        "gr_rates": "Категории велосипедов и цены аренды",
+        "cr_home": "Главная",
+        "cr_rental": "Аренда велосипеда",
+        "cr_cur": "Групповая аренда",
+        "gr_eyebrow": "Tandro Bikes · Групповая аренда",
+        "gr_title": "Групповая аренда<br><span>велосипедов в Грузии</span>",
+        "gr_tag": "Разные велосипедисты. Одно путешествие.",
+        "gr_sub1": "Группе редко нужны восемь одинаковых велосипедов. Кто-то хочет хардтейл, кому-то нужен электровелосипед, а кто-то предпочтёт гравийный велосипед там, где позволяет маршрут.",
+        "gr_sub2": "Tandro Bikes организует смешанную аренду велосипедов для многодневных поездок по Грузии — с получением в Тбилиси или Кутаиси и, по желанию, трансфером и сопровождением на автомобиле.",
+        "gr_cta": "Обсудить групповую аренду",
+        "gr_cta2": "Велосипеды и цены",
+        "gr_g_label": "Для групп",
+        "gr_g1": "Разные категории в одном бронировании",
+        "gr_g2": "Получение в Тбилиси или Кутаиси",
+        "gr_g3": "Одно понятное групповое предложение",
+        "gr_g4": "Трансферы и машина сопровождения — по желанию",
+        "gr_f_label": "Смешанный парк",
+        "gr_f_title": "Парк под ваших велосипедистов",
+        "gr_f_sub": "Мы подбираем велосипеды и под людей, и под маршрут.",
+        "gr_b1t": "Хардтейлы",
+        "gr_b1": "Для универсальной езды по подходящим дорогам и более сложному покрытию.",
+        "gr_b2t": "Электровелосипеды",
+        "gr_b2": "Для тех, кому нужна помощь на подъёмах и в длинные дни.",
+        "gr_b3t": "Гравийные велосипеды",
+        "gr_b3": "Для эффективного туринга по подходящим асфальтовым и грунтовым маршрутам.",
+        "gr_b4t": "Двухподвесы",
+        "gr_b4": "Там, где это оправдано рельефом и опытом велосипедиста, — или электроверсии для максимального комфорта.",
+        "gr_f_note": "Мы учитываем маршрут всей группы, размеры велосипедов, систему перевозки багажа и, для электровелосипедов, возможности зарядки. Разные велосипеды должны помогать группе наслаждаться одним и тем же путешествием.",
+        "gr_o_label": "Как проходит бронирование",
+        "gr_o_title": "Одна согласованная аренда",
+        "gr_o1t": "Согласуем до подтверждения",
+        "gr_o1a": "Категорию и размер велосипеда для каждого",
+        "gr_o1b": "Даты аренды",
+        "gr_o1c": "Педали и аксессуары",
+        "gr_o1d": "Условия получения и возврата",
+        "gr_o2t": "Одно понятное групповое предложение",
+        "gr_o2a": "Вы получаете понятное групповое предложение с индивидуальной арендой каждого участника и общей логистикой.",
+        "gr_o2b": "Наличие подтверждается на ваши даты, а необходимая предоплата закрепляет бронирование.",
+        "gr_s_label": "Дополнительно",
+        "gr_s_title": "Добавьте нужную поддержку",
+        "gr_s_sub": "Бронируйте только велосипеды или дополнительно запросите:",
+        "gr_cta_title": "Спланируем<br><span>велосипеды</span>",
+        "gr_cta_sub": "Пришлите нам:",
+        "gr_cta_wa": "Обсудить групповую аренду в WhatsApp",
+        "cta_mail": "Или напишите на почту: <a href=\"mailto:kvkcycling@gmail.com?subject=Group%20bike%20rental%20enquiry\">kvkcycling@gmail.com</a>",
+        "nav_home": "Главная",
+        "nav_tours": "Туры",
+        "nav_rental": "Аренда велосипеда",
+        "nav_assist": "Техпомощь",
+        "nav_about": "О нас",
+        "nav_contact": "Контакт",
+        "btn_book": "Забронировать",
+        "footer_tagline": "Велотуры с гидом и аренда велосипедов по Грузии — от древнего Тбилиси до Кутаиси, Местии, Боржоми и других мест.",
+        "footer_nav": "Навигация",
+        "footer_copy": "© 2026 Tandro Bike Tours & Bike Rent Georgia. Все права защищены."
+      }
+    };
+
+    function applyLang(lang) {
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (T[lang][key] !== undefined) el.textContent = T[lang][key];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const key = el.getAttribute('data-i18n-html');
+        if (T[lang][key] !== undefined) el.innerHTML = T[lang][key];
+      });
+      const current = document.getElementById('lo-current');
+      const other = document.getElementById('lo-other');
+      if (current && other) {
+        current.textContent = lang === 'en' ? 'EN' : 'RU';
+        other.textContent = lang === 'en' ? 'RU' : 'EN';
+      }
+      const mobileOther = document.getElementById('lo-mobile-other');
+      if (mobileOther) mobileOther.textContent = lang === 'en' ? 'RU' : 'EN';
+      document.documentElement.lang = lang;
+      localStorage.setItem('tandro_lang', lang);
+    }
+
+    function toggleLangMenu() {
+      document.getElementById('lang-dropdown').classList.toggle('open');
+    }
+
+    function selectLang() {
+      const current = localStorage.getItem('tandro_lang') || 'en';
+      applyLang(current === 'en' ? 'ru' : 'en');
+      document.getElementById('lang-dropdown').classList.remove('open');
+    }
+
+    document.addEventListener('click', function(e) {
+      const dd = document.getElementById('lang-dropdown');
+      if (dd && !dd.contains(e.target)) dd.classList.remove('open');
+    });
+
+    const saved = localStorage.getItem('tandro_lang');
+    if (saved && saved !== 'en') applyLang(saved);
+  </script>
+
+  <script>
+    // ---- Loader ----
+    const loader = document.getElementById('loader');
+    function hideLoader() { if (loader && !loader.classList.contains('hidden')) { loader.classList.add('hidden'); setTimeout(() => loader.remove(), 500); } }
+    window.addEventListener('load', () => setTimeout(hideLoader, 800));
+    setTimeout(hideLoader, 4000);
+
+    // ---- Navbar scroll ----
+    const navbar = document.getElementById('navbar');
+    const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 40);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // ---- Hamburger ----
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.contains('open');
+      mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', String(!isOpen));
+      document.body.style.overflow = isOpen ? '' : 'hidden';
+    });
+    function closeMenu() {
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+
+    // ---- Scroll reveal ----
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          setTimeout(() => el.classList.add('visible'), Number(el.dataset.delay || 0));
+          io.unobserve(el);
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+    } else {
+      document.querySelectorAll('.reveal').forEach((el) => el.classList.add('visible'));
+    }
+  </script>
+
+  <!-- WhatsApp click tracking (GA4) -->
+  <script>
+    function isCardEl(el) {
+      return Array.from(el.classList).some(function (c) {
+        const parts = c.split('-');
+        const last = parts[parts.length - 1].toLowerCase();
+        return last === 'card' || last === 'item';
+      });
+    }
+
+    function findCard(link) {
+      let el = link.parentElement;
+      while (el && el !== document.body) {
+        if (isCardEl(el)) return el;
+        el = el.parentElement;
+      }
+      return null;
+    }
+
+    document.addEventListener('click', function (e) {
+      const link = e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
+      if (!link) return;
+
+      const card = findCard(link);
+      const heading = card && card.querySelector('h1, h2, h3, h4, h5, h6, [class*="name"], [class*="title"], [class*="heading"], [class*="type"]');
+      const product = (heading ? heading.textContent : link.textContent).trim().toUpperCase();
+
+      gtag('event', 'whatsapp_click', {
+        'page': location.pathname,
+        'product': product
+      });
+    });
+  </script>
+
+</body>
+</html>
