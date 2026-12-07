@@ -161,7 +161,6 @@ TOURS = [
             (ICON_CLOCK, "Duration", "2 hours (about 2.5 hours with the optional Bagrati ascent)"),
             (ICON_USERS, "Group Size", "Minimum 2 people per booking · private groups available"),
             (ICON_FLAG, "Guide", "Live, English-speaking local guide"),
-            (ICON_SUN, "Cancellation", "Free cancellation up to 24 hours in advance"),
         ],
         sights_label="Kutaisi",
         sights_title="What You'll Cycle Past",

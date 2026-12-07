@@ -588,6 +588,7 @@
       margin: 0 0 48px;
     }
     @media (min-width: 640px) { .trip-facts { grid-template-columns: repeat(4, 1fr); } }
+    @media (min-width: 640px) { .trip-facts:has(> .trip-fact:nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); } }
     .trip-fact {
       display: flex;
       align-items: flex-start;

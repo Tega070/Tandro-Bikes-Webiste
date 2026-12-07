@@ -1078,32 +1078,20 @@
     .city-card-meta { font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.82); }
     .city-card-cta { font-family: var(--font-heading); font-weight: 700; font-size: 14px; color: #4ade80; margin-top: 4px; }
     .city-note { font-size: 14px; color: var(--muted); margin-top: 14px; }
-    .group-teaser { margin-top: 32px; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 18px; background: linear-gradient(135deg, #0F172A 0%, #1A3A6B 100%); border-radius: 12px; padding: 28px 24px; color: var(--white); }
-    @media (min-width: 768px) { .group-teaser { flex-direction: row; align-items: center; padding: 32px 36px; } }
-    .group-teaser-k { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #4ade80; }
-    .group-teaser-t { font-family: var(--font-display); font-size: clamp(28px, 4vw, 38px); line-height: 1; margin-top: 6px; }
-    .group-teaser-s { font-size: 15px; line-height: 1.6; color: rgba(255,255,255,0.75); margin-top: 8px; max-width: 580px; }
-    .group-teaser-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--green); color: var(--white); font-family: var(--font-heading); font-weight: 700; font-size: 14px; padding: 14px 22px; border-radius: var(--radius); white-space: nowrap; transition: background var(--transition); }
-    .group-teaser-btn:hover { background: #15803D; }
-    @media (max-width: 480px) { .group-teaser-btn { white-space: normal; } }
+    .city-more { display: grid; gap: 16px; margin-top: 16px; }
+    @media (min-width: 700px) { .city-more { grid-template-columns: 1fr 1fr; gap: 20px; } }
+    .more-card { display: flex; align-items: center; gap: 16px; padding: 20px 22px; background: var(--white); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 6px 20px rgba(15,23,42,0.05); transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition); }
+    .more-card:hover { border-color: var(--green); box-shadow: 0 14px 34px rgba(15,23,42,0.1); transform: translateY(-2px); }
+    .more-icon { width: 46px; height: 46px; border-radius: 12px; background: rgba(22,163,74,0.1); color: var(--green); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .more-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+    .more-k { font-family: var(--font-heading); font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--green); }
+    .more-t { font-family: var(--font-heading); font-size: 17px; font-weight: 700; line-height: 1.3; color: var(--dark); }
+    .more-s { font-size: 14px; line-height: 1.5; color: var(--muted); }
+    .more-go { width: 36px; height: 36px; border-radius: 50%; background: var(--green); color: var(--white); display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: transform var(--transition); }
+    .more-card:hover .more-go { transform: translateX(3px); }
     html[lang="ru"] .page-header-title { font-size: clamp(36px, 8vw, 80px); overflow-wrap: break-word; }
     .practical-list a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 
-    /* Article promo banner */
-    .promo-sec { padding: 72px 16px; }
-    .promo { position: relative; display: grid; overflow: hidden; border-radius: 20px; background: #07111f; color: #fff; box-shadow: 0 24px 60px rgba(15,23,42,0.18); transition: transform 250ms ease, box-shadow 250ms ease; }
-    .promo:hover { transform: translateY(-3px); box-shadow: 0 30px 70px rgba(15,23,42,0.24); }
-    @media (min-width: 860px) { .promo { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); } }
-    .promo-img { position: relative; display: block; min-height: 220px; background-size: cover; background-position: center; }
-    .promo-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,17,31,0.55), transparent 60%); }
-    .promo-body { display: flex; flex-direction: column; justify-content: center; padding: 30px 24px; }
-    @media (min-width: 860px) { .promo-body { padding: 44px; } }
-    .promo-k { font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #4ade80; }
-    .promo-t { font-family: 'Barlow', sans-serif; font-size: clamp(22px, 2.8vw, 30px); font-weight: 700; line-height: 1.2; margin-top: 10px; }
-    .promo-s { font-size: 15.5px; line-height: 1.65; color: rgba(255,255,255,0.75); margin-top: 12px; }
-    .promo .btn-main { display: inline-flex; align-items: center; gap: 10px; align-self: flex-start; margin-top: 22px; background: #16A34A; color: #fff; font-family: 'Barlow', sans-serif; font-weight: 700; font-size: 15px; min-height: 50px; padding: 0 24px; border-radius: 4px; }
-    .promo:hover .btn-main { background: #15803D; }
-    .city-pick + .promo-sec { padding-top: 0; }
     html[lang="ru"] { --font-display: 'Oswald', sans-serif; }
     html[lang="ru"] .nav-logo-name, html[lang="ru"] .loader-text { font-family: 'Bebas Neue', sans-serif; }
   </style>
@@ -1253,22 +1241,26 @@
           </span>
         </a>
       </div>
+      <div class="city-more">
+        <a href="/group-bike-rental" class="more-card reveal">
+          <span class="more-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <span class="more-body">
+            <span class="more-k" data-i18n="grp_k">Riding as a group?</span>
+            <span class="more-t" data-i18n="grp_t">Group Bike Rental</span>
+            <span class="more-s" data-i18n="grp_s">Mix hardtails, e-bikes and gravel bikes in one booking, with optional transfers and a support vehicle.</span>
+          </span>
+          <span class="more-go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </a>
+        <a href="/rent-or-bring-bike-georgia" class="more-card reveal" data-delay="100">
+          <span class="more-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+          <span class="more-body">
+            <span class="more-k" data-i18n="promo_k">Planning guide</span>
+            <span class="more-t" data-i18n="promo_t">Bringing Your Own Bike to Georgia? Compare It With Renting Locally</span>
+          </span>
+          <span class="more-go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </a>
+      </div>
       <p class="city-note" data-i18n="city_note">One-way rentals between Kutaisi and Tbilisi: 50 GEL per bike.</p>
-    </div>
-  </section>
-
-  <!-- ARTICLE PROMO: rent or bring your own bike -->
-  <section class="promo-sec">
-    <div class="container">
-      <a class="promo reveal" href="/rent-or-bring-bike-georgia">
-        <span class="promo-img" style="background-image:url('Images/gwaldi-pass-ebike-adventure.jpeg')"></span>
-        <span class="promo-body">
-          <span class="promo-k" data-i18n="promo_k">Planning guide</span>
-          <span class="promo-t" data-i18n="promo_t">Bringing Your Own Bike to Georgia? Compare It With Renting Locally</span>
-          <span class="promo-s" data-i18n="promo_s">Breakdowns, bike shops, mobile coverage and backup options: what to know before you fly with your bike.</span>
-          <span class="btn-main"><span data-i18n="promo_b">Read the guide</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-        </span>
-      </a>
     </div>
   </section>
 
@@ -1289,7 +1281,7 @@
           </div>
           <div>
             <p class="feature-title" data-i18n="feat1_title">Elite Bike Fleet</p>
-            <p class="feature-text" data-i18n="feat1_text">Our fleet includes Cube, Trek, Specialized, Stevens, KTM, Orbea, Haibike and other brands. Every bike is inspected and serviced after every rental by professional mechanics.</p>
+            <p class="feature-text" data-i18n="feat1_text">Our fleet includes Canyon, Scott, Cube, Trek, Specialized, Stevens, KTM, Orbea, Haibike and other brands. Bikes are inspected and serviced after every rental by professional mechanics.</p>
           </div>
         </div>
 
@@ -1355,7 +1347,7 @@
     <div class="container">
       <p class="section-label" data-i18n="pricing_label">Rental Prices</p>
       <h2 class="section-title" data-i18n="pricing_title">Bikes & Daily Rates</h2>
-      <p class="section-sub" data-i18n="pricing_sub">All prices in Georgian Lari (GEL). Discounts apply automatically for longer rentals — no negotiation needed.</p>
+      <p class="section-sub" data-i18n="pricing_sub">All prices in Georgian Lari (GEL). Discounts apply automatically for longer rentals.</p>
       <p class="pricing-note" data-i18n="pricing_note">Paid delivery from our Kutaisi base can be arranged. Tbilisi rentals are collected at an agreed meeting point.</p>
 
       <div class="pricing-grid pricing-grid-top">
@@ -1448,14 +1440,6 @@
           </ul>
         </div>
       </div>
-      <div class="group-teaser reveal">
-        <div>
-          <p class="group-teaser-k" data-i18n="grp_k">Riding as a group?</p>
-          <p class="group-teaser-t" data-i18n="grp_t">Group Bike Rental</p>
-          <p class="group-teaser-s" data-i18n="grp_s">Mix hardtails, e-bikes and gravel bikes in one booking, with optional transfers and a support vehicle.</p>
-        </div>
-        <a href="/group-bike-rental" class="group-teaser-btn" data-i18n="grp_cta">Plan a group rental →</a>
-      </div>
     </div>
   </section>
 
@@ -1467,14 +1451,9 @@
         <img src="Images/Tbilisi Bike Rent 1.jpeg" alt="Specialized hardtail mountain bike rental in Tbilisi" loading="lazy" />
         <img src="Images/Tbilisi Bike Rent 2.jpeg" alt="Gravel bike with rear rack rental in Tbilisi" loading="lazy" />
         <img src="Images/Tbilisi Bike Rent 3.jpeg" alt="Trek hardtail mountain bike rental in Tbilisi" loading="lazy" />
-        <img src="Images/Tbilisi Bike Rent 4.jpeg" alt="Stevens touring gravel bike with fenders and rear rack, Tbilisi rental fleet" loading="lazy" />
-        <img src="Images/Tbilisi Bike Rent 5.jpeg" alt="Cube hardtail mountain bike rental in Tbilisi" loading="lazy" />
         <img src="Images/Tbilisi Bike Rent 6.jpeg" alt="Orbea hardtail mountain bike rental in Tbilisi" loading="lazy" />
-        <img src="Images/Tbilisi Bike Rent 7.jpeg" alt="Flat-bar city bike rental in Tbilisi" loading="lazy" />
-        <img src="Images/Kutaisi Bike Rent 1.jpeg" alt="Centurion gravel touring bike with rear rack, Kutaisi rental fleet" loading="lazy" />
         <img src="Images/Kutaisi Bike Rent 2.jpeg" alt="Conway full-suspension electric mountain bike, Kutaisi rental fleet" loading="lazy" />
         <img src="Images/Kutaisi Bike Rent 3.jpeg" alt="Trek hardtail mountain bike rental in Kutaisi" loading="lazy" />
-        <img src="Images/Kutaisi Bike Rent 4.jpeg" alt="Triban gravel bike rental in Kutaisi" loading="lazy" />
         <img src="Images/Kutaisi Bike Rent 5.jpeg" alt="Haibike Sduro hardtail electric mountain bike, Kutaisi rental fleet" loading="lazy" />
         <img src="Images/Kutaisi Bike Rent 7.jpeg" alt="KTM full-suspension electric mountain bike, Kutaisi rental fleet" loading="lazy" />
         <img src="Images/Kutaisi Bike Rent 8.jpeg" alt="Cube hardtail mountain bike rental in Kutaisi" loading="lazy" />
@@ -1643,7 +1622,7 @@
         why_label: 'The Tandro Difference', why_title: 'Why Riders Choose Us',
         why_sub: "Stop settling for generic rentals and unreliable maintenance. Here's what sets Tandro apart from every other shop in Georgia.",
         feat1_title: 'Elite Bike Fleet',
-        feat1_text: 'Our fleet includes Cube, Trek, Specialized, Stevens, KTM, Orbea, Haibike and other brands. Every bike is inspected and serviced after every rental by professional mechanics.',
+        feat1_text: 'Our fleet includes Canyon, Scott, Cube, Trek, Specialized, Stevens, KTM, Orbea, Haibike and other brands. Bikes are inspected and serviced after every rental by professional mechanics.',
         feat2_title: 'Rental Bike Assistance',
         feat2_text: 'For 150 GEL per bike, add mechanical backup to your rental: troubleshooting with our mechanic by video call, then an on-location repair or replacement bike if needed.',
         feat2_link: 'See the assistance pack →',
@@ -1656,7 +1635,7 @@
         feat6_title: 'Flexible Rental Durations',
         feat6_text: 'Single-day urban rides to multi-week cross-country expeditions. Transparent discount tiers for longer rentals — the more days, the lower your daily rate.',
         pricing_label: 'Rental Prices', pricing_title: 'Bikes & Daily Rates',
-        pricing_sub: 'All prices in Georgian Lari (GEL). Discounts apply automatically for longer rentals — no negotiation needed.',
+        pricing_sub: 'All prices in Georgian Lari (GEL). Discounts apply automatically for longer rentals.',
         pricing_note: 'Paid delivery from our Kutaisi base can be arranged. Tbilisi rentals are collected at an agreed meeting point.',
         cities_label: 'Pickup Cities', cities_title: 'Choose Your City',
         city_k_name: 'Kutaisi', city_k_meta: 'Hotel Terrace Kutaisi · 09:00–21:00 daily · free luggage storage',
@@ -1700,7 +1679,7 @@
         policy_link: 'Read full policy →',
         policy_modal_title: 'Full Rental Policy',
         policy_id_title: "Passport / ID / Driver's License",
-        policy_id_desc: "A valid passport, ID card, or driver's license is held as a deposit for the duration of the rental — one document per group, returned in full when the bike comes back.",
+        policy_id_desc: "A valid passport, ID card, or driver's license is held as a deposit for the duration of the rental — one document per group, returned when the bike comes back.",
         policy_deposit_title: 'Cash Deposit',
         policy_deposit_desc: 'Standard bikes require no cash deposit. High-end and carbon bikes require a refundable cash deposit, paid on pickup and returned in full when the bike is brought back undamaged.',
         policy_wear_title: 'Wear & Tear',
@@ -1724,7 +1703,7 @@
         why_label: 'Преимущества Tandro', why_title: 'Почему выбирают нас',
         why_sub: 'Хватит мириться с дешёвыми прокатами и ненадёжным обслуживанием. Вот что отличает Tandro от всех остальных магазинов в Грузии.',
         feat1_title: 'Элитный парк велосипедов',
-        feat1_text: 'В нашем парке — велосипеды Cube, Trek, Specialized, Stevens, KTM, Orbea, Haibike и других брендов. Каждый велосипед проходит осмотр и обслуживание после каждой аренды у профессиональных механиков.',
+        feat1_text: 'В нашем парке — велосипеды Canyon, Scott, Cube, Trek, Specialized, Stevens, KTM, Orbea, Haibike и других брендов. Велосипеды проходят осмотр и обслуживание после каждой аренды у профессиональных механиков.',
         feat2_title: 'Техпомощь для арендованного велосипеда',
         feat2_text: 'За 150 ГЕЛ за велосипед добавьте к аренде техническую подстраховку: диагностика с нашим механиком по видеосвязи, а при необходимости — ремонт на месте или велосипед на замену.',
         feat2_link: 'Подробнее о пакете →',
@@ -1737,7 +1716,7 @@
         feat6_title: 'Гибкие сроки аренды',
         feat6_text: 'От однодневных городских прогулок до многонедельных экспедиций. Прозрачные скидки при длительной аренде — чем больше дней, тем ниже дневная ставка.',
         pricing_label: 'Цены на аренду', pricing_title: 'Велосипеды и дневные тарифы',
-        pricing_sub: 'Все цены в грузинских лари (ГЕЛ). Скидки применяются автоматически при длительной аренде — никаких торгов.',
+        pricing_sub: 'Все цены в грузинских лари (ГЕЛ). Скидки применяются автоматически при длительной аренде.',
         pricing_note: 'Платную доставку из нашей базы в Кутаиси можно организовать. В Тбилиси велосипеды выдаются в согласованном месте встречи.',
         cities_label: 'Города выдачи', cities_title: 'Выберите город',
         city_k_name: 'Кутаиси', city_k_meta: 'Отель Terrace Kutaisi · 09:00–21:00 ежедневно · бесплатное хранение багажа',
@@ -1781,7 +1760,7 @@
         policy_link: 'Читать полные условия →',
         policy_modal_title: 'Полные условия аренды',
         policy_id_title: 'Паспорт / Удостоверение / Водительские права',
-        policy_id_desc: 'Действительный паспорт, удостоверение личности или водительские права остаются в залог на время аренды — один документ на группу, возвращается полностью при сдаче велосипеда.',
+        policy_id_desc: 'Действительный паспорт, удостоверение личности или водительские права остаются в залог на время аренды — один документ на группу, возвращается при сдаче велосипеда.',
         policy_deposit_title: 'Денежный залог',
         policy_deposit_desc: 'Для стандартных велосипедов денежный залог не требуется. Для премиальных и карбоновых велосипедов требуется возвратный денежный залог, который вносится при получении и полностью возвращается при сдаче велосипеда без повреждений.',
         policy_wear_title: 'Расходные материалы',
@@ -1897,7 +1876,7 @@
       <h3 class="policy-modal-title" id="policy-modal-title" data-i18n="policy_modal_title">Full Rental Policy</h3>
       <div class="policy-modal-item">
         <p class="policy-modal-item-title" data-i18n="policy_id_title">Passport / ID / Driver's License</p>
-        <p class="policy-modal-item-desc" data-i18n="policy_id_desc">A valid passport, ID card, or driver's license is held as a deposit for the duration of the rental — one document per group, returned in full when the bike comes back.</p>
+        <p class="policy-modal-item-desc" data-i18n="policy_id_desc">A valid passport, ID card, or driver's license is held as a deposit for the duration of the rental — one document per group, returned when the bike comes back.</p>
       </div>
       <div class="policy-modal-item">
         <p class="policy-modal-item-title" data-i18n="policy_deposit_title">Cash Deposit</p>

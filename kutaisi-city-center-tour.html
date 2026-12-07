@@ -226,6 +226,7 @@
 
     .trip-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 32px 0 48px; }
     @media (min-width: 640px) { .trip-facts { grid-template-columns: repeat(4, 1fr); } }
+    @media (min-width: 640px) { .trip-facts:has(> .trip-fact:nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); } }
     .trip-fact { display: flex; align-items: flex-start; gap: 12px; padding: 18px; background: var(--surface); border-radius: 8px; border: 1px solid var(--border); }
     .trip-fact svg { flex-shrink: 0; color: var(--green); margin-top: 2px; }
     .trip-fact-title { font-family: var(--font-heading); font-weight: 700; font-size: 14px; color: var(--dark); margin-bottom: 2px; }
@@ -392,10 +393,6 @@
         <div class="trip-fact">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1='4' y1='22' x2='4' y2='2'/><path d='M4 4h16l-3 6 3 6H4'/></svg>
           <div><p class="trip-fact-title">Guide</p><p class="trip-fact-text">Live, English-speaking local guide</p></div>
-        </div>
-        <div class="trip-fact">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx='12' cy='12' r='4'/><path d='M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5'/></svg>
-          <div><p class="trip-fact-title">Cancellation</p><p class="trip-fact-text">Free cancellation up to 24 hours in advance</p></div>
         </div>
       </div>
     </div>

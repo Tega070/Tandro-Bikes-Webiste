@@ -9,6 +9,7 @@ from gen_tour_pages import (
 EXTRA_CSS = r"""
     .trip-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 32px 0 48px; }
     @media (min-width: 640px) { .trip-facts { grid-template-columns: repeat(4, 1fr); } }
+    @media (min-width: 640px) { .trip-facts:has(> .trip-fact:nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); } }
     .trip-fact { display: flex; align-items: flex-start; gap: 12px; padding: 18px; background: var(--surface); border-radius: 8px; border: 1px solid var(--border); }
     .trip-fact svg { flex-shrink: 0; color: var(--green); margin-top: 2px; }
     .trip-fact-title { font-family: var(--font-heading); font-weight: 700; font-size: 14px; color: var(--dark); margin-bottom: 2px; }
