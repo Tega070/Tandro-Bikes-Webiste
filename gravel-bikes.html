@@ -195,7 +195,8 @@
     /* ============================================
        SHARED SECTION STYLES
     ============================================ */
-    section { padding: 80px 16px; }
+    section { padding: 48px 16px; }
+    @media (min-width: 768px) { section { padding: 60px 16px; } }
     .container { max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .section-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--green); }
@@ -615,7 +616,7 @@
     .tours-section { padding: 48px 16px; }
     .tours-section:nth-child(even) { background: var(--surface); }
     @media (min-width: 768px) {
-      .tours-section { padding: 72px 24px; }
+      .tours-section { padding: 60px 24px; }
     }
 
     .tour-section-header { margin-bottom: 36px; }

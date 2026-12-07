@@ -22,7 +22,7 @@ TOURS = [
             (ICON_BIKE, "Cycling Distance", "Approx. 25–35 km, depending on preference"),
             (ICON_CLOCK, "Cycling Time", "Approx. 3–4 hours, plus sightseeing and breaks"),
             (ICON_CLOCK, "Total Duration", "A full day from Tbilisi"),
-            (ICON_FLAG, "Difficulty", "Moderate — confidence on uneven gravel is needed"),
+            (ICON_FLAG, "Riding skills", "Confidence on uneven gravel is needed"),
             (ICON_BIKE, "Surface &amp; Bikes", "Mostly gravel and dirt tracks · MTB or E-bike"),
             (ICON_SUN, "Season", "Usually late May – October, weather dependent"),
         ],
@@ -70,9 +70,9 @@ TOURS = [
         booking_text="Send us your preferred date, group size, starting location, bike choice and each rider's height. For e-bikes, please also include rider weights. We will confirm the route, available bikes and total price for your group. Your reservation is confirmed after prepayment.",
         wa_text="Hi%2C+I%27d+like+to+book+the+Truso+Valley+Bike+Tour!",
         related=[
-            dict(name="Juta–Sno Bike Tour", href="juta-sno-tour", img="Images/Juta Image to use for tours.jpeg", meta="Full Day · Moderate"),
-            dict(name="Kazbegi &amp; Gudauri — 7-Day Tour", href="kazbegi-bike-tour", img="Images/Kazbegi Tour 1.jpeg", meta="7 Days · Challenging"),
-            dict(name="Gwaldi Pass E-Bike Adventure", href="gwaldi-pass-tour", img="Images/gwaldi-pass-ebike-adventure.jpeg", meta="3–4h · Challenging"),
+            dict(name="Juta–Sno Bike Tour", href="juta-sno-tour", img="Images/Juta Image to use for tours.jpeg", meta="Full Day"),
+            dict(name="Kazbegi &amp; Gudauri — 7-Day Tour", href="kazbegi-bike-tour", img="Images/Kazbegi Tour 1.jpeg", meta="7 Days"),
+            dict(name="Gwaldi Pass E-Bike Adventure", href="gwaldi-pass-tour", img="Images/gwaldi-pass-ebike-adventure.jpeg", meta="3–4h"),
         ],
     ),
 
@@ -93,7 +93,7 @@ TOURS = [
             (ICON_BIKE, "Cycling Distance", "Approx. 15–30 km, depending on preference and transfers"),
             (ICON_CLOCK, "Cycling Time", "Approx. 2–4 hours, plus sightseeing and breaks"),
             (ICON_CLOCK, "Total Duration", "A full day from Tbilisi"),
-            (ICON_FLAG, "Difficulty", "Moderate — confidence on gravel and descents is needed"),
+            (ICON_FLAG, "Riding skills", "Confidence on gravel and descents is needed"),
             (ICON_BIKE, "Surface &amp; Bikes", "Mixed asphalt and gravel · MTB or E-bike"),
             (ICON_SUN, "Season", "Usually June – October, weather dependent"),
         ],
@@ -140,9 +140,9 @@ TOURS = [
         booking_text="Send us your preferred date, group size, starting location, bike choice and each rider's height. For e-bikes, please also include rider weights. We will confirm the route, available bikes and total price for your group. Your reservation is confirmed after prepayment.",
         wa_text="Hi%2C+I%27d+like+to+book+the+Juta%E2%80%93Sno+Bike+Tour!",
         related=[
-            dict(name="Truso Valley Bike Tour", href="truso-valley-tour", img="Images/Turso Valley to use.jpeg", meta="Full Day · Moderate"),
-            dict(name="Kazbegi &amp; Gudauri — 7-Day Tour", href="kazbegi-bike-tour", img="Images/Kazbegi Tour 1.jpeg", meta="7 Days · Challenging"),
-            dict(name="Gwaldi Pass E-Bike Adventure", href="gwaldi-pass-tour", img="Images/gwaldi-pass-ebike-adventure.jpeg", meta="3–4h · Challenging"),
+            dict(name="Truso Valley Bike Tour", href="truso-valley-tour", img="Images/Turso Valley to use.jpeg", meta="Full Day"),
+            dict(name="Kazbegi &amp; Gudauri — 7-Day Tour", href="kazbegi-bike-tour", img="Images/Kazbegi Tour 1.jpeg", meta="7 Days"),
+            dict(name="Gwaldi Pass E-Bike Adventure", href="gwaldi-pass-tour", img="Images/gwaldi-pass-ebike-adventure.jpeg", meta="3–4h"),
         ],
     ),
 
@@ -202,9 +202,9 @@ TOURS = [
         booking_text="Message us on WhatsApp with your preferred date and group size (minimum 2 people) to check availability. Private groups can also be arranged.",
         wa_text="Hi%2C+I%27d+like+to+book+the+Kutaisi+City+Center+%26+Riverside+bike+tour!",
         related=[
-            dict(name="Kutaisi City Ride", href="kutaisi-city-ride-tour", img="Images/Kutaisi City Ride Image.jpg", meta="2–3h · Easy"),
-            dict(name="Winery Tour", href="winery-tour", img="Images/Winery Tour image.jpeg", meta="4–5h · Easy"),
-            dict(name="Tskaltubo Tour", href="tskaltubo-tour", img="Images/Tskaltubo Tour.jpeg", meta="3h · Easy"),
+            dict(name="Kutaisi City Ride", href="kutaisi-city-ride-tour", img="Images/Kutaisi City Ride Image.jpg", meta="2–3h"),
+            dict(name="Winery Tour", href="winery-tour", img="Images/Winery Tour image.jpeg", meta="4–5h"),
+            dict(name="Tskaltubo Tour", href="tskaltubo-tour", img="Images/Tskaltubo Tour.jpeg", meta="3h"),
         ],
     ),
 ]

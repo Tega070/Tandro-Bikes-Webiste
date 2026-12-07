@@ -89,7 +89,8 @@ HEAD_CSS = r"""
     @media (max-width: 359px) { #navbar .btn-book svg { display: none; } }
     @media (max-width: 400px) { html[lang="ru"] #navbar .btn-book { padding: 0 10px; font-size: 11px; } }
 
-    section { padding: 80px 16px; }
+    section { padding: 48px 16px; }
+    @media (min-width: 768px) { section { padding: 60px 16px; } }
     .container { max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .section-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--green); }
@@ -467,7 +468,6 @@ def lean_page(t):
       <p class="page-header-breadcrumb"><a href="/">Home</a> / <a href="/tours">Tours</a> / {t['name']}</p>
       <div class="page-header-meta">
         <span class="tour-badge badge-duration">{t['duration']}</span>
-        <span class="tour-badge {t['badge_class']}">{t['difficulty']}</span>
       </div>
       <h1 class="page-header-title">{t['title_html']}</h1>
       <p class="page-header-sub">{t['sub']}</p>
@@ -542,39 +542,9 @@ TOURS = [
         best_for="Best for: all fitness levels — E-bikes make the hills feel flat, regular bikes make them rewarding.",
         wa_text="Hi%2C+I%27m+interested+in+the+Tbilisi+Urban+Discovery+tour!",
         related=[
-            dict(name="Turtle Lake MTB", href="turtle-lake-tour", img="Images/Turtle Lake 1.jpeg", meta="3h · Moderate"),
-            dict(name="Bevreti &amp; Lisi Lake", href="bevreti-lisi-lake-tour", img="Images/Bevreti 1.jpeg", meta="5–6h · Moderate"),
-            dict(name="Kazbegi &amp; Gudauri — 7-Day Tour", href="kazbegi-bike-tour", img="Images/Kazbegi Tour 1.jpeg", meta="7 Days · Challenging"),
-        ],
-    ),
-    dict(
-        slug="turtle-lake-tour",
-        name="Turtle Lake MTB",
-        meta_desc="A 3-hour MTB ride from Tbilisi up to Turtle Lake through Vake Park — forest trails, a lakeside loop, and the Vake cable car. Book on WhatsApp.",
-        duration="3h", difficulty="Moderate", badge_class="badge-moderate",
-        hero_img="Images/Turtle Lake 1.jpeg",
-        title_html="Turtle Lake<br><span>MTB</span>",
-        sub="Kus Tba — hidden inside a forest just 6km from central Tbilisi, where locals actually spend their weekends.",
-        photos=[
-            dict(src="Images/Turtle Lake 1.jpeg", alt="Turtle Lake Tbilisi — forest climb through Vake Park"),
-            dict(src="Images/Turtle Lake 2.jpeg", alt="Kus Tba lake shore above Tbilisi"),
-        ],
-        description="Kus Tba — Turtle Lake — sits at 687 metres above Tbilisi, hidden inside a dense forest just 6 km from the city centre. This is where locals actually go on weekends; tourists almost never find it. The ride climbs through the upscale Vake district and its enormous 200-hectare park, gaining 217 metres of elevation before breaking out of the tree line at the lake. At the top, a full loop around the shoreline awaits — accessible to all levels, from a relaxed lakeside cruise to a faster MTB-style lap through the forest trails. The descent is fast, long, and completely satisfying.",
-        highlights_title="Tour Highlights",
-        highlights=[
-            "<strong>Vake Park climb</strong> — one of Tbilisi's great green lungs, past cascade fountains, a WWII memorial, and open-air cafes tucked under the trees",
-            "<strong>Turtle Lake arrival</strong> — a pristine mountain lake fed by the Varaziskhevi river, circled by thick forest and almost completely quiet",
-            "<strong>The lake loop</strong> — a 1 km shoreline ride with mountain views, ducks on the water, and lakeside bars if you want to stop",
-            "<strong>Vake Cable Car</strong> — 1,140 metres of gondola over the forest canopy, 6 minutes from lake to city — an optional way down for those who want the views without the legs",
-            "<strong>The descent</strong> — a rewarding, long roll back through the park and into the Vake neighbourhood, with Tbilisi spreading out below you",
-            "<strong>Panoramic views</strong> — at the lake you're looking out over the Mtatsminda ridge and the Caucasus foothills — the city feels a world away",
-        ],
-        best_for="Best for: intermediate riders and anyone who wants to see where Tbilisi residents actually spend their Sundays.",
-        wa_text="Hi%2C+I%27m+interested+in+the+Turtle+Lake+tour!",
-        related=[
-            dict(name="Tbilisi Urban Discovery", href="tbilisi-urban-discovery-tour", img="Images/Imige 1.jpeg", meta="3h · Easy"),
-            dict(name="Bevreti &amp; Lisi Lake", href="bevreti-lisi-lake-tour", img="Images/Bevreti 1.jpeg", meta="5–6h · Moderate"),
-            dict(name="Zekari Pass &amp; Borjomi", href="zekari-borjomi-tour", img="Images/Zekari&Borjomi 1.jpeg", meta="3 Days · Challenging"),
+            dict(name="Truso Valley Bike Tour", href="truso-valley-tour", img="Images/Turso Valley to use.jpeg", meta="Full Day"),
+            dict(name="Bevreti &amp; Lisi Lake", href="bevreti-lisi-lake-tour", img="Images/Bevreti 1.jpeg", meta="5–6h"),
+            dict(name="Kazbegi &amp; Gudauri — 7-Day Tour", href="kazbegi-bike-tour", img="Images/Kazbegi Tour 1.jpeg", meta="7 Days"),
         ],
     ),
     dict(
@@ -602,9 +572,9 @@ TOURS = [
         best_for="50km · 5–6 hours · 600m+ elevation · Mixed asphalt, gravel, dirt ridgelines. High fitness required — book an E-bike if you're not a regular climber.",
         wa_text="Hi%2C+I%27m+interested+in+the+Bevreti+%26+Lisi+Lake+tour!",
         related=[
-            dict(name="Turtle Lake MTB", href="turtle-lake-tour", img="Images/Turtle Lake 1.jpeg", meta="3h · Moderate"),
-            dict(name="Tbilisi Urban Discovery", href="tbilisi-urban-discovery-tour", img="Images/Imige 1.jpeg", meta="3h · Easy"),
-            dict(name="Kazbegi &amp; Gudauri — 7-Day Tour", href="kazbegi-bike-tour", img="Images/Kazbegi Tour 1.jpeg", meta="7 Days · Challenging"),
+            dict(name="Truso Valley Bike Tour", href="truso-valley-tour", img="Images/Turso Valley to use.jpeg", meta="Full Day"),
+            dict(name="Tbilisi Urban Discovery", href="tbilisi-urban-discovery-tour", img="Images/Imige 1.jpeg", meta="3h"),
+            dict(name="Kazbegi &amp; Gudauri — 7-Day Tour", href="kazbegi-bike-tour", img="Images/Kazbegi Tour 1.jpeg", meta="7 Days"),
         ],
     ),
     dict(
@@ -628,9 +598,9 @@ TOURS = [
         best_for="Best for: couples, solo travelers, families &amp; thanks to the E-bikes, even beginners.",
         wa_text="Hi%2C+I%27m+interested+in+the+Mestia+Bike+Tour!",
         related=[
-            dict(name="Gwaldi Pass E-Bike Adventure", href="gwaldi-pass-tour", img="Images/gwaldi-pass-ebike-adventure.jpeg", meta="3–4h · Challenging"),
-            dict(name="Mestia &amp; Svaneti — 7-Day Expedition", href="mestia-svaneti-tour", img="Images/Mestia Tour 1.jpeg", meta="7 Days · Challenging"),
-            dict(name="Svaneti-Racha — 8-Day Group Tour", href="svaneti-racha-tour", img="Images/8 day tour for september/day 1.jpg", meta="8 Days · Challenging"),
+            dict(name="Gwaldi Pass E-Bike Adventure", href="gwaldi-pass-tour", img="Images/gwaldi-pass-ebike-adventure.jpeg", meta="3–4h"),
+            dict(name="Mestia &amp; Svaneti — 7-Day Expedition", href="mestia-svaneti-tour", img="Images/Mestia Tour 1.jpeg", meta="7 Days"),
+            dict(name="Svaneti-Racha — 8-Day Group Tour", href="svaneti-racha-tour", img="Images/8 day tour for september/day 1.jpg", meta="8 Days"),
         ],
     ),
     dict(
@@ -655,9 +625,9 @@ TOURS = [
         best_for="35 km · 3–4 hours · ~600m climb · Gravel &amp; alpine trails · Season: May 15 – November 15. Intermediate to advanced riders only.",
         wa_text="Hi%2C+I%27m+interested+in+the+Gwaldi+Pass+E-Bike+Adventure!",
         related=[
-            dict(name="Mestia Bike Tour", href="mestia-bike-tour", img="Images/mestia-bike-tour.jpeg", meta="3h · Easy"),
-            dict(name="Mestia &amp; Svaneti — 7-Day Expedition", href="mestia-svaneti-tour", img="Images/Mestia Tour 1.jpeg", meta="7 Days · Challenging"),
-            dict(name="Svaneti-Racha — 8-Day Group Tour", href="svaneti-racha-tour", img="Images/8 day tour for september/day 1.jpg", meta="8 Days · Challenging"),
+            dict(name="Mestia Bike Tour", href="mestia-bike-tour", img="Images/mestia-bike-tour.jpeg", meta="3h"),
+            dict(name="Mestia &amp; Svaneti — 7-Day Expedition", href="mestia-svaneti-tour", img="Images/Mestia Tour 1.jpeg", meta="7 Days"),
+            dict(name="Svaneti-Racha — 8-Day Group Tour", href="svaneti-racha-tour", img="Images/8 day tour for september/day 1.jpg", meta="8 Days"),
         ],
     ),
     dict(
@@ -682,9 +652,9 @@ TOURS = [
         best_for="Best for: solo travelers, couples &amp; families — total beginners welcome.",
         wa_text="Hi%2C+I%27m+interested+in+the+Kutaisi+City+Ride+tour!",
         related=[
-            dict(name="Winery Tour", href="winery-tour", img="Images/Winery Tour image.jpeg", meta="4–5h · Easy"),
-            dict(name="Tskaltubo Tour", href="tskaltubo-tour", img="Images/Tskaltubo Tour.jpeg", meta="3h · Easy"),
-            dict(name="Svaneti-Racha — 8-Day Group Tour", href="svaneti-racha-tour", img="Images/8 day tour for september/day 1.jpg", meta="8 Days · Challenging"),
+            dict(name="Winery Tour", href="winery-tour", img="Images/Winery Tour image.jpeg", meta="4–5h"),
+            dict(name="Tskaltubo Tour", href="tskaltubo-tour", img="Images/Tskaltubo Tour.jpeg", meta="3h"),
+            dict(name="Svaneti-Racha — 8-Day Group Tour", href="svaneti-racha-tour", img="Images/8 day tour for september/day 1.jpg", meta="8 Days"),
         ],
     ),
     dict(
@@ -709,9 +679,9 @@ TOURS = [
         best_for="Best for: wine lovers, casual cyclists &amp; culture seekers.",
         wa_text="Hi%2C+I%27m+interested+in+the+Winery+Tour!",
         related=[
-            dict(name="Kutaisi City Ride", href="kutaisi-city-ride-tour", img="Images/Kutaisi City Ride Image.jpg", meta="2–3h · Easy"),
-            dict(name="Tskaltubo Tour", href="tskaltubo-tour", img="Images/Tskaltubo Tour.jpeg", meta="3h · Easy"),
-            dict(name="Kakheti 550km Loop", href="kakheti-tour", img="Images/Kakheti 1.jpeg", meta="7 Days · Pro Level"),
+            dict(name="Kutaisi City Ride", href="kutaisi-city-ride-tour", img="Images/Kutaisi City Ride Image.jpg", meta="2–3h"),
+            dict(name="Tskaltubo Tour", href="tskaltubo-tour", img="Images/Tskaltubo Tour.jpeg", meta="3h"),
+            dict(name="Kakheti 550km Loop", href="kakheti-tour", img="Images/Kakheti 1.jpeg", meta="7 Days"),
         ],
     ),
     dict(
@@ -734,9 +704,9 @@ TOURS = [
         best_for="Best for: history lovers, casual riders &amp; anyone curious about Soviet Georgia.",
         wa_text="Hi%2C+I%27m+interested+in+the+Tskaltubo+Tour!",
         related=[
-            dict(name="Kutaisi City Ride", href="kutaisi-city-ride-tour", img="Images/Kutaisi City Ride Image.jpg", meta="2–3h · Easy"),
-            dict(name="Winery Tour", href="winery-tour", img="Images/Winery Tour image.jpeg", meta="4–5h · Easy"),
-            dict(name="Mestia Bike Tour", href="mestia-bike-tour", img="Images/mestia-bike-tour.jpeg", meta="3h · Easy"),
+            dict(name="Kutaisi City Ride", href="kutaisi-city-ride-tour", img="Images/Kutaisi City Ride Image.jpg", meta="2–3h"),
+            dict(name="Winery Tour", href="winery-tour", img="Images/Winery Tour image.jpeg", meta="4–5h"),
+            dict(name="Mestia Bike Tour", href="mestia-bike-tour", img="Images/mestia-bike-tour.jpeg", meta="3h"),
         ],
     ),
 ]

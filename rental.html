@@ -190,7 +190,8 @@
     /* ============================================
        SHARED SECTION STYLES
     ============================================ */
-    section { padding: 80px 16px; }
+    section { padding: 48px 16px; }
+    @media (min-width: 768px) { section { padding: 60px 16px; } }
     .container { max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .section-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--green); }
@@ -207,7 +208,7 @@
     ============================================ */
     #page-header {
       background: linear-gradient(160deg, #07111f 0%, #0F172A 45%, #091a0d 100%);
-      padding: 140px 16px 120px;
+      padding: 140px 16px 72px;
       position: relative;
       overflow: hidden;
     }
@@ -540,7 +541,7 @@
     /* ============================================
        CITY RENTAL SECTIONS
     ============================================ */
-    .city-section { padding: 80px 16px; }
+    .city-section { padding: 48px 16px; }
     .city-section:nth-of-type(odd) { background: var(--dark); }
     .city-section:nth-of-type(even) { background: #060E1A; }
 
@@ -1444,7 +1445,7 @@
   </section>
 
   <!-- BIKE PHOTOS -->
-  <section style="padding: 64px 16px; background: var(--surface);">
+  <section style="padding: 48px 16px; background: var(--surface);">
     <div class="container">
       <h2 class="section-title" style="margin-bottom: 32px;" data-i18n="fleet_title">A few bikes from our fleet</h2>
       <div class="photo-grid">

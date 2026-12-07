@@ -138,7 +138,8 @@
     @media (max-width: 359px) { #navbar .btn-book svg { display: none; } }
     @media (max-width: 400px) { html[lang="ru"] #navbar .btn-book { padding: 0 10px; font-size: 11px; } }
 
-    section { padding: 80px 16px; }
+    section { padding: 48px 16px; }
+    @media (min-width: 768px) { section { padding: 60px 16px; } }
     .container { max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .section-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--green); }
@@ -314,7 +315,6 @@
       <p class="page-header-breadcrumb"><a href="/">Home</a> / <a href="/tours">Tours</a> / Tbilisi Urban Discovery</p>
       <div class="page-header-meta">
         <span class="tour-badge badge-duration">3h</span>
-        <span class="tour-badge badge-easy">Easy</span>
       </div>
       <h1 class="page-header-title">Tbilisi Urban<br><span>Discovery</span></h1>
       <p class="page-header-sub">The Ultimate City Bike &amp; E-Bike Tour of Tbilisi — hidden lanes, bike-friendly paths, and a local friend who knows where to stop.</p>
@@ -361,25 +361,25 @@
       <p class="section-label">More Rides</p>
       <h2 class="section-title">You Might Also Like</h2>
       <div class="related-grid">
-        <a href="/turtle-lake-tour" class="related-card">
-          <img src="Images/Turtle Lake 1.jpeg" alt="Turtle Lake MTB" loading="lazy" />
+        <a href="/truso-valley-tour" class="related-card">
+          <img src="Images/Turso Valley to use.jpeg" alt="Truso Valley Bike Tour" loading="lazy" />
           <div class="related-card-body">
-            <p class="related-card-name">Turtle Lake MTB</p>
-            <p class="related-card-meta">3h · Moderate</p>
+            <p class="related-card-name">Truso Valley Bike Tour</p>
+            <p class="related-card-meta">Full Day</p>
           </div>
         </a>
         <a href="/bevreti-lisi-lake-tour" class="related-card">
           <img src="Images/Bevreti 1.jpeg" alt="Bevreti &amp; Lisi Lake" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Bevreti &amp; Lisi Lake</p>
-            <p class="related-card-meta">5–6h · Moderate</p>
+            <p class="related-card-meta">5–6h</p>
           </div>
         </a>
         <a href="/kazbegi-bike-tour" class="related-card">
           <img src="Images/Kazbegi Tour 1.jpeg" alt="Kazbegi &amp; Gudauri — 7-Day Tour" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Kazbegi &amp; Gudauri — 7-Day Tour</p>
-            <p class="related-card-meta">7 Days · Challenging</p>
+            <p class="related-card-meta">7 Days</p>
           </div>
         </a>
       </div>

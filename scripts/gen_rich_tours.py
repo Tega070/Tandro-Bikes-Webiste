@@ -154,7 +154,6 @@ def rich_page(t):
       <p class="page-header-breadcrumb"><a href="/">Home</a> / <a href="/tours">Tours</a> / {t['name']}</p>
       <div class="page-header-meta">
         <span class="tour-badge badge-duration">{t['duration']}</span>
-        <span class="tour-badge {t['badge_class']}">{t['difficulty']}</span>
       </div>
       <h1 class="page-header-title">{t['title_html']}</h1>
       <p class="page-header-sub">{t['sub']}</p>

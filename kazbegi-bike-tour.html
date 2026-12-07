@@ -263,7 +263,8 @@
     /* ============================================
        SHARED SECTION STYLES
     ============================================ */
-    section { padding: 80px 16px; }
+    section { padding: 48px 16px; }
+    @media (min-width: 768px) { section { padding: 60px 16px; } }
     .container { max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .section-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--green); }
@@ -277,7 +278,7 @@
     ============================================ */
     #page-header {
       background: var(--dark);
-      padding: 140px 16px 120px;
+      padding: 140px 16px 72px;
       position: relative;
       overflow: hidden;
     }
@@ -819,10 +820,6 @@
           <span class="hero-stat-label">Duration</span>
         </div>
         <div class="hero-stat">
-          <span class="hero-stat-num">Challenging</span>
-          <span class="hero-stat-label">Difficulty</span>
-        </div>
-        <div class="hero-stat">
           <span class="hero-stat-num">4x4</span>
           <span class="hero-stat-label">Support Vehicle</span>
         </div>
@@ -852,7 +849,7 @@
         </div>
         <div class="trip-fact">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M19 9l-5 5-4-4-3 3"/></svg>
-          <div><p class="trip-fact-title">Challenging</p><p class="trip-fact-text">2,200m mountain passes</p></div>
+          <div><p class="trip-fact-title">Terrain</p><p class="trip-fact-text">2,200m mountain passes</p></div>
         </div>
         <div class="trip-fact">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>

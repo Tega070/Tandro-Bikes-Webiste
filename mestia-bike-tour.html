@@ -138,7 +138,8 @@
     @media (max-width: 359px) { #navbar .btn-book svg { display: none; } }
     @media (max-width: 400px) { html[lang="ru"] #navbar .btn-book { padding: 0 10px; font-size: 11px; } }
 
-    section { padding: 80px 16px; }
+    section { padding: 48px 16px; }
+    @media (min-width: 768px) { section { padding: 60px 16px; } }
     .container { max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .section-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--green); }
@@ -314,7 +315,6 @@
       <p class="page-header-breadcrumb"><a href="/">Home</a> / <a href="/tours">Tours</a> / Mestia Bike Tour</p>
       <div class="page-header-meta">
         <span class="tour-badge badge-duration">3h</span>
-        <span class="tour-badge badge-easy">Easy</span>
       </div>
       <h1 class="page-header-title">Mestia<br><span>Bike Tour</span></h1>
       <p class="page-header-sub">A relaxed 3-hour E-bike tour through the heart of Upper Svaneti — Svan towers, river roads and mountain viewpoints.</p>
@@ -364,21 +364,21 @@
           <img src="Images/gwaldi-pass-ebike-adventure.jpeg" alt="Gwaldi Pass E-Bike Adventure" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Gwaldi Pass E-Bike Adventure</p>
-            <p class="related-card-meta">3–4h · Challenging</p>
+            <p class="related-card-meta">3–4h</p>
           </div>
         </a>
         <a href="/mestia-svaneti-tour" class="related-card">
           <img src="Images/Mestia Tour 1.jpeg" alt="Mestia &amp; Svaneti — 7-Day Expedition" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Mestia &amp; Svaneti — 7-Day Expedition</p>
-            <p class="related-card-meta">7 Days · Challenging</p>
+            <p class="related-card-meta">7 Days</p>
           </div>
         </a>
         <a href="/svaneti-racha-tour" class="related-card">
           <img src="Images/8 day tour for september/day 1.jpg" alt="Svaneti-Racha — 8-Day Group Tour" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Svaneti-Racha — 8-Day Group Tour</p>
-            <p class="related-card-meta">8 Days · Challenging</p>
+            <p class="related-card-meta">8 Days</p>
           </div>
         </a>
       </div>

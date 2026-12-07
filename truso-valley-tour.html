@@ -138,7 +138,8 @@
     @media (max-width: 359px) { #navbar .btn-book svg { display: none; } }
     @media (max-width: 400px) { html[lang="ru"] #navbar .btn-book { padding: 0 10px; font-size: 11px; } }
 
-    section { padding: 80px 16px; }
+    section { padding: 48px 16px; }
+    @media (min-width: 768px) { section { padding: 60px 16px; } }
     .container { max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .section-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--green); }
@@ -364,7 +365,6 @@
       <p class="page-header-breadcrumb"><a href="/">Home</a> / <a href="/tours">Tours</a> / Truso Valley Bike Tour</p>
       <div class="page-header-meta">
         <span class="tour-badge badge-duration">Full Day</span>
-        <span class="tour-badge badge-moderate">Moderate</span>
       </div>
       <h1 class="page-header-title">Truso Valley<br><span>Bike Tour</span></h1>
       <p class="page-header-sub">White mineral terraces, red-stained springs, old stone villages and a fortress above the river — a private ride from Tbilisi or Kazbegi.</p>
@@ -404,7 +404,7 @@
         </div>
         <div class="trip-fact">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1='4' y1='22' x2='4' y2='2'/><path d='M4 4h16l-3 6 3 6H4'/></svg>
-          <div><p class="trip-fact-title">Difficulty</p><p class="trip-fact-text">Moderate — confidence on uneven gravel is needed</p></div>
+          <div><p class="trip-fact-title">Riding skills</p><p class="trip-fact-text">Confidence on uneven gravel is needed</p></div>
         </div>
         <div class="trip-fact">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx='5.5' cy='17.5' r='3.5'/><circle cx='18.5' cy='17.5' r='3.5'/><path d='M5.5 17.5 L9.5 9 L18.5 17.5'/><path d='M9.5 9 L15 9'/></svg>
@@ -597,21 +597,21 @@
           <img src="Images/Juta Image to use for tours.jpeg" alt="Juta–Sno Bike Tour" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Juta–Sno Bike Tour</p>
-            <p class="related-card-meta">Full Day · Moderate</p>
+            <p class="related-card-meta">Full Day</p>
           </div>
         </a>
         <a href="/kazbegi-bike-tour" class="related-card">
           <img src="Images/Kazbegi Tour 1.jpeg" alt="Kazbegi &amp; Gudauri — 7-Day Tour" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Kazbegi &amp; Gudauri — 7-Day Tour</p>
-            <p class="related-card-meta">7 Days · Challenging</p>
+            <p class="related-card-meta">7 Days</p>
           </div>
         </a>
         <a href="/gwaldi-pass-tour" class="related-card">
           <img src="Images/gwaldi-pass-ebike-adventure.jpeg" alt="Gwaldi Pass E-Bike Adventure" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Gwaldi Pass E-Bike Adventure</p>
-            <p class="related-card-meta">3–4h · Challenging</p>
+            <p class="related-card-meta">3–4h</p>
           </div>
         </a>
       </div>

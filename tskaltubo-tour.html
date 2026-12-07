@@ -138,7 +138,8 @@
     @media (max-width: 359px) { #navbar .btn-book svg { display: none; } }
     @media (max-width: 400px) { html[lang="ru"] #navbar .btn-book { padding: 0 10px; font-size: 11px; } }
 
-    section { padding: 80px 16px; }
+    section { padding: 48px 16px; }
+    @media (min-width: 768px) { section { padding: 60px 16px; } }
     .container { max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .section-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--green); }
@@ -314,7 +315,6 @@
       <p class="page-header-breadcrumb"><a href="/">Home</a> / <a href="/tours">Tours</a> / Tskaltubo Tour</p>
       <div class="page-header-meta">
         <span class="tour-badge badge-duration">3h</span>
-        <span class="tour-badge badge-easy">Easy</span>
       </div>
       <h1 class="page-header-title">Tskaltubo<br><span>Tour</span></h1>
       <p class="page-header-sub">A town famous for its grand park and hauntingly beautiful Soviet-era sanatoriums — a side of Georgia most tourists never see.</p>
@@ -363,21 +363,21 @@
           <img src="Images/Kutaisi City Ride Image.jpg" alt="Kutaisi City Ride" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Kutaisi City Ride</p>
-            <p class="related-card-meta">2–3h · Easy</p>
+            <p class="related-card-meta">2–3h</p>
           </div>
         </a>
         <a href="/winery-tour" class="related-card">
           <img src="Images/Winery Tour image.jpeg" alt="Winery Tour" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Winery Tour</p>
-            <p class="related-card-meta">4–5h · Easy</p>
+            <p class="related-card-meta">4–5h</p>
           </div>
         </a>
         <a href="/mestia-bike-tour" class="related-card">
           <img src="Images/mestia-bike-tour.jpeg" alt="Mestia Bike Tour" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Mestia Bike Tour</p>
-            <p class="related-card-meta">3h · Easy</p>
+            <p class="related-card-meta">3h</p>
           </div>
         </a>
       </div>

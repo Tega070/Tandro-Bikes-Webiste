@@ -190,7 +190,8 @@
     /* ============================================
        SHARED SECTION STYLES
     ============================================ */
-    section { padding: 80px 16px; }
+    section { padding: 48px 16px; }
+    @media (min-width: 768px) { section { padding: 60px 16px; } }
     .container { max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .section-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--green); }
@@ -204,7 +205,7 @@
     ============================================ */
     #page-header {
       background: var(--dark);
-      padding: 140px 16px 120px;
+      padding: 140px 16px 72px;
       position: relative;
       overflow: hidden;
     }
@@ -1052,7 +1053,6 @@
             <img src="Images/Turso Valley to use.jpeg" alt="Truso Valley bike tour — mineral terraces near Kazbegi" loading="lazy" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">Full Day</span>
-              <span class="tour-badge badge-moderate">Moderate</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1070,7 +1070,6 @@
             <img src="Images/Juta Image to use for tours.jpeg" alt="Juta-Sno bike tour — Chaukhi peaks near Kazbegi" loading="lazy" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">Full Day</span>
-              <span class="tour-badge badge-moderate">Moderate</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1088,7 +1087,6 @@
             <img src="Images/Kazbegi Tour 1.jpeg" alt="Kazbegi bike tour — Georgian Military Highway under Mt. Kazbek" loading="lazy" style="object-position: center 15%;" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">7 Days</span>
-              <span class="tour-badge badge-hard">Challenging</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1107,7 +1105,6 @@
             <div class="tour-card-badges">
               <span class="tour-badge badge-popular">Most Popular</span>
               <span class="tour-badge badge-duration">7 Days</span>
-              <span class="tour-badge badge-hard">Challenging</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1125,7 +1122,6 @@
             <img src="Images/8 day tour for september/day 1.jpg" alt="Svaneti and Racha 8-day group bike tour in September" loading="lazy" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">8 Days</span>
-              <span class="tour-badge badge-hard">Challenging</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1159,7 +1155,6 @@
             <img src="Images/Imige 1.jpeg" alt="Tbilisi city bike tour — Bridge of Peace and Old Town" loading="lazy" style="object-position: 35% center;" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">3h</span>
-              <span class="tour-badge badge-easy">Easy</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1172,30 +1167,12 @@
           </div>
         </a>
 
-        <a href="/turtle-lake-tour" class="tour-card">
-          <div class="tour-card-img-wrap">
-            <img src="Images/Turtle Lake 1.jpeg" alt="Turtle Lake Tbilisi — forest climb through Vake Park" loading="lazy" />
-            <div class="tour-card-badges">
-              <span class="tour-badge badge-duration">3h</span>
-              <span class="tour-badge badge-moderate">Moderate</span>
-            </div>
-          </div>
-          <div class="tour-card-body">
-            <p class="tour-card-name">Turtle Lake MTB</p>
-            <p class="tour-card-teaser">A forest climb through Vake Park to a hidden mountain lake locals actually ride to.</p>
-            <span class="tour-card-link">
-              <span>View Full Tour</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </span>
-          </div>
-        </a>
 
         <a href="/bevreti-lisi-lake-tour" class="tour-card">
           <div class="tour-card-img-wrap">
             <img src="Images/Bevreti 1.jpeg" alt="Bevreti climb — Trialeti Ridge above Tbilisi" loading="lazy" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">5–6h</span>
-              <span class="tour-badge badge-moderate">Moderate</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1229,7 +1206,6 @@
             <img src="Images/mestia-bike-tour.jpeg" alt="Mestia E-bike tour — Upper Svaneti mountains" loading="lazy" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">3h</span>
-              <span class="tour-badge badge-easy">Easy</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1247,7 +1223,6 @@
             <img src="Images/gwaldi-pass-ebike-adventure.jpeg" alt="Gwaldi Pass E-bike adventure — Caucasus alpine trail in Svaneti" loading="lazy" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">3–4h</span>
-              <span class="tour-badge badge-hard">Challenging</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1281,7 +1256,6 @@
             <img src="Images/Kutaisi City Ride Image.jpg" alt="Kutaisi city bike tour" loading="lazy" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">2–3h</span>
-              <span class="tour-badge badge-easy">Easy</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1299,7 +1273,6 @@
             <img src="Images/Winery Tour image.jpeg" alt="Baia's Winery bike tour" loading="lazy" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">4–5h</span>
-              <span class="tour-badge badge-easy">Easy</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1317,7 +1290,6 @@
             <img src="Images/Tskaltubo Tour.jpeg" alt="Tskaltubo Soviet sanatoriums bike tour" loading="lazy" />
             <div class="tour-card-badges">
               <span class="tour-badge badge-duration">3h</span>
-              <span class="tour-badge badge-easy">Easy</span>
             </div>
           </div>
           <div class="tour-card-body">
@@ -1337,7 +1309,7 @@
   <!-- ==========================================
        KUTAISI CITY CENTER TOUR (added at the bottom)
   =========================================== -->
-  <section class="tours-section" id="kutaisi-city-center" style="background: var(--surface); padding-top: 12px; padding-bottom: 80px;">
+  <section class="tours-section" id="kutaisi-city-center" style="background: var(--surface); padding-top: 12px; padding-bottom: 48px;">
     <div class="container">
       <div class="tour-section-header">
         <p class="section-label">Kutaisi</p>
@@ -1348,7 +1320,6 @@
           <img src="Images/Kutaisi City Ride Image.jpg" alt="Kutaisi Bike Tour — City Center, History and Riverside Paths" loading="lazy" />
           <div class="feature-tour-img-badges">
             <span class="tour-badge badge-duration">2 Hours</span>
-            <span class="tour-badge badge-easy">Easy</span>
           </div>
         </div>
         <div class="feature-tour-body">
@@ -1367,7 +1338,7 @@
   <!-- ==========================================
        CUSTOM TOUR CTA (very bottom, before footer)
   =========================================== -->
-  <section class="tours-section" style="padding-top: 0; padding-bottom: 80px;">
+  <section class="tours-section" style="padding-top: 0; padding-bottom: 48px;">
     <div class="container">
       <div class="tour-card tour-card-custom" style="position: static;">
         <div class="tour-card-custom-text">

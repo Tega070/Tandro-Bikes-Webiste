@@ -138,7 +138,8 @@
     @media (max-width: 359px) { #navbar .btn-book svg { display: none; } }
     @media (max-width: 400px) { html[lang="ru"] #navbar .btn-book { padding: 0 10px; font-size: 11px; } }
 
-    section { padding: 80px 16px; }
+    section { padding: 48px 16px; }
+    @media (min-width: 768px) { section { padding: 60px 16px; } }
     .container { max-width: var(--max-w); margin: 0 auto; }
     .section-label { font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
     .section-label::before { content: ''; display: block; width: 20px; height: 2px; background: var(--green); }
@@ -314,7 +315,6 @@
       <p class="page-header-breadcrumb"><a href="/">Home</a> / <a href="/tours">Tours</a> / Kutaisi City Ride</p>
       <div class="page-header-meta">
         <span class="tour-badge badge-duration">2–3h</span>
-        <span class="tour-badge badge-easy">Easy</span>
       </div>
       <h1 class="page-header-title">Kutaisi<br><span>City Ride</span></h1>
       <p class="page-header-sub">One of Georgia's oldest cities — history, nature, and laid-back charm, on flat roads with no fitness required.</p>
@@ -365,21 +365,21 @@
           <img src="Images/Winery Tour image.jpeg" alt="Winery Tour" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Winery Tour</p>
-            <p class="related-card-meta">4–5h · Easy</p>
+            <p class="related-card-meta">4–5h</p>
           </div>
         </a>
         <a href="/tskaltubo-tour" class="related-card">
           <img src="Images/Tskaltubo Tour.jpeg" alt="Tskaltubo Tour" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Tskaltubo Tour</p>
-            <p class="related-card-meta">3h · Easy</p>
+            <p class="related-card-meta">3h</p>
           </div>
         </a>
         <a href="/svaneti-racha-tour" class="related-card">
           <img src="Images/8 day tour for september/day 1.jpg" alt="Svaneti-Racha — 8-Day Group Tour" loading="lazy" />
           <div class="related-card-body">
             <p class="related-card-name">Svaneti-Racha — 8-Day Group Tour</p>
-            <p class="related-card-meta">8 Days · Challenging</p>
+            <p class="related-card-meta">8 Days</p>
           </div>
         </a>
       </div>
