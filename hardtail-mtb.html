@@ -960,6 +960,10 @@
     }
     html[lang="ru"] { --font-display: 'Oswald', sans-serif; }
     html[lang="ru"] .nav-logo-name, html[lang="ru"] .loader-text { font-family: 'Bebas Neue', sans-serif; }
+    .hardtail-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 22px; }
+    .hardtail-photos figure { margin: 0; background: #fff; border-radius: 10px; overflow: hidden; }
+    .hardtail-photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; padding: 8px; display: block; }
+    .hardtail-photos figcaption { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 0.5px; color: var(--dark); text-align: center; padding: 0 8px 10px; }
   </style>
 </head>
 <body>
@@ -1079,6 +1083,10 @@
       </div>
 
       <div class="pricing-hero">
+        <div class="hardtail-photos">
+          <figure><img src="Images/Orbea Hardtail.jpeg" alt="Orbea hardtail mountain bike for rent in Georgia" loading="lazy" /><figcaption>Orbea hardtail</figcaption></figure>
+          <figure><img src="Images/Cube Hardtail.jpeg" alt="Cube hardtail mountain bike for rent in Georgia" loading="lazy" /><figcaption>Cube hardtail</figcaption></figure>
+        </div>
         <p class="pricing-hero-label">Daily Rate</p>
 
         <div class="pricing-tier-table">
