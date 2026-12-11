@@ -908,6 +908,31 @@
     }
     html[lang="ru"] { --font-display: 'Oswald', sans-serif; }
     html[lang="ru"] .nav-logo-name, html[lang="ru"] .loader-text { font-family: 'Bebas Neue', sans-serif; }
+    /* Featured new tour */
+    .t9-feature-sec { padding: 40px 16px 8px; }
+    @media (min-width: 768px) { .t9-feature-sec { padding: 56px 16px 12px; } }
+    .t9-feature { display: grid; overflow: hidden; border-radius: 20px; background: linear-gradient(150deg, #0F172A 0%, #13284d 55%, #0d2a1a 100%); color: #fff; box-shadow: 0 30px 70px -20px rgba(15,23,42,0.45); transition: transform 300ms ease, box-shadow 300ms ease; }
+    .t9-feature:hover { transform: translateY(-3px); box-shadow: 0 36px 80px -20px rgba(15,23,42,0.55); }
+    @media (min-width: 900px) { .t9-feature { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); } }
+    .t9-feature-img { position: relative; display: block; min-height: 240px; overflow: hidden; }
+    .t9-feature-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 700ms ease; }
+    .t9-feature:hover .t9-feature-img img { transform: scale(1.04); }
+    .t9-feature-new { position: absolute; top: 16px; left: 16px; font-family: var(--font-heading); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #0F172A; background: #4ade80; padding: 6px 12px; border-radius: 999px; box-shadow: 0 6px 18px rgba(74,222,128,0.4); }
+    .t9-feature-body { display: flex; flex-direction: column; gap: 14px; padding: 28px 24px 30px; }
+    @media (min-width: 900px) { .t9-feature-body { padding: 44px 44px 42px; } }
+    .t9-feature-k { font-family: var(--font-heading); font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #4ade80; }
+    .t9-feature-t { font-family: var(--font-display); font-size: clamp(36px, 5vw, 56px); line-height: 0.98; letter-spacing: 0.5px; }
+    .t9-feature-t em { font-style: normal; color: #4ade80; }
+    .t9-feature-s { font-size: 15.5px; line-height: 1.7; color: rgba(255,255,255,0.78); }
+    .t9-feature-route { display: flex; align-items: center; gap: 10px; font-family: var(--font-heading); font-weight: 700; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.92); }
+    .t9-feature-route i { flex: 1; max-width: 60px; height: 2px; background: repeating-linear-gradient(90deg, #4ade80 0 6px, transparent 6px 12px); }
+    .t9-feature-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: 6px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.12); }
+    .t9-feature-price { font-size: 14px; color: rgba(255,255,255,0.75); }
+    .t9-feature-price b { font-family: var(--font-display); font-size: 30px; font-weight: 400; letter-spacing: 0.5px; color: #fff; margin-right: 4px; }
+    .t9-feature-cta { display: inline-flex; align-items: center; gap: 8px; background: var(--green); color: #fff; font-family: var(--font-heading); font-weight: 700; font-size: 14px; padding: 13px 20px; border-radius: var(--radius); transition: background 250ms ease; }
+    .t9-feature:hover .t9-feature-cta { background: #15803D; }
+    .t9-feature:hover .t9-feature-cta svg { transform: translateX(3px); }
+    .t9-feature-cta svg { transition: transform 250ms ease; }
   </style>
 </head>
 <body>
@@ -1038,6 +1063,22 @@
   <!-- ==========================================
        GEORGIA-WIDE TOURS
   =========================================== -->
+  <!-- FEATURED: 9-Day E-MTB Tour -->
+  <section class="t9-feature-sec" aria-label="New tour">
+    <div class="container">
+      <a href="/tbilisi-kazbegi-borjomi-e-mtb-tour" class="t9-feature">
+        <span class="t9-feature-img"><img src="Images/Kazbegi%20Tour%202.jpeg" alt="Cyclists with loaded mountain bikes in the Kazbegi mountains" loading="lazy" /><span class="t9-feature-new">New tour</span></span>
+        <span class="t9-feature-body">
+          <span class="t9-feature-k">Private · Fully supported · 9 days / 8 nights</span>
+          <span class="t9-feature-t">9-Day E-MTB Tour<br><em>Tbilisi, Kazbegi &amp; Borjomi</em></span>
+          <span class="t9-feature-s">Forest trails above Tbilisi, the high valleys of the Greater Caucasus and the green hills of Borjomi, with full-suspension e-bikes, guides, a support vehicle and 8 nights included.</span>
+          <span class="t9-feature-route"><span>Tbilisi</span><i></i><span>Kazbegi</span><i></i><span>Borjomi</span></span>
+          <span class="t9-feature-foot"><span class="t9-feature-price"><b>4,250 GEL</b> per person · group of 8</span><span class="t9-feature-cta">View the tour <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></span>
+        </span>
+      </a>
+    </div>
+  </section>
+
   <section class="tours-section" id="georgia-tours" aria-labelledby="georgia-title">
     <div class="container">
       <div class="tour-section-header">
