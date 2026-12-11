@@ -71,9 +71,8 @@ HEAD_CSS = r"""
     .mobile-socials a:hover { opacity: 1; border-color: var(--green); }
     #mobile-menu { padding: 88px 16px 32px; overflow-y: auto; justify-content: safe center; }
     .mobile-links a { display: block; text-align: center; font-size: clamp(28px, 9vw, 40px); line-height: 1.2; }
-    @media (min-width: 1024px) { .nav-links { display: flex; gap: 16px; } .nav-links a { white-space: nowrap; font-size: 13px; } .hamburger { display: none; } .lang-dropdown { display: block; } .mobile-lang-toggle { display: none; } }
-    @media (min-width: 1280px) { .nav-social { display: flex; } .nav-links { gap: 28px; } .nav-links a { font-size: 14px; } }
-    @media (min-width: 1280px) and (max-width: 1439px) { html[lang="ru"] .nav-links { gap: 18px; } }
+    @media (min-width: 1024px) { .nav-links { display: flex; gap: 20px; } .nav-links a { white-space: nowrap; } .hamburger { display: none; } .lang-dropdown { display: block; } .mobile-lang-toggle { display: none; } }
+    @media (min-width: 1280px) { .nav-social { display: flex; } .nav-links { gap: 32px; } }
     /* Small phones: keep logo, Book Now and menu button on one line */
     .footer-socials { flex-wrap: wrap; }
     @media (max-width: 400px) {
@@ -222,7 +221,6 @@ NAV_HTML = r"""
         <li><a href="/assistance">Assistance Packs</a></li>
         <li><a href="/#why">About</a></li>
         <li><a href="/bike-transport-georgia">Transportation</a></li>
-        <li><a href="/articles">Articles</a></li>
       </ul>
       <div class="nav-right">
         <div class="nav-social" aria-label="Social media links">
@@ -256,7 +254,6 @@ NAV_HTML = r"""
       <li><a href="/assistance" onclick="closeMenu()">Assistance Packs</a></li>
       <li><a href="/#why" onclick="closeMenu()">About</a></li>
       <li><a href="/bike-transport-georgia" onclick="closeMenu()">Transportation</a></li>
-      <li><a href="/articles" onclick="closeMenu()">Articles</a></li>
     </ul>
     <a href="https://api.whatsapp.com/send/?phone=995599373788&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn-book" style="font-size:16px; padding: 14px 32px;">Book Now</a>
     <div class="mobile-socials" aria-label="Social media">
