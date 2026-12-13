@@ -817,6 +817,59 @@
     @media (min-width: 900px) { .tl-banner img { aspect-ratio: 21 / 8; } }
     .tl-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
     .tl-chips li { font-family: var(--font-heading); font-weight: 600; font-size: 14px; color: #1e293b; background: var(--white); border: 1px solid var(--border); padding: 8px 14px; border-radius: 999px; }
+    /* ============================================
+       PRICE POPUP
+    ============================================ */
+    .pm { border: 0; padding: 0; margin: auto auto 0; width: 100%; max-width: 100%; max-height: 92dvh; border-radius: 18px 18px 0 0; background: var(--white); color: var(--dark); box-shadow: 0 -20px 60px rgba(7,17,31,0.35); overflow: hidden; }
+    .pm[open] { display: flex; animation: pmUp 320ms cubic-bezier(.2,.8,.2,1); }
+    .pm::backdrop { background: rgba(7,17,31,0.62); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+    .pm-inner { display: flex; flex-direction: column; width: 100%; min-height: 0; }
+    .pm-head { position: relative; display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; padding: 22px 20px 20px; background: linear-gradient(135deg, var(--dark) 0%, var(--navy) 100%); color: var(--white); }
+    .pm-kicker { font-family: var(--font-heading); font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #4ade80; }
+    .pm-title { font-family: var(--font-display); font-weight: 400; font-size: 36px; line-height: 1; letter-spacing: 0.5px; margin-top: 6px; }
+    .pm-sub { font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.75); margin-top: 6px; }
+    .pm-close { flex-shrink: 0; width: 40px; height: 40px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.18); background: rgba(255,255,255,0.08); color: var(--white); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background 250ms ease; }
+    .pm-close:hover { background: rgba(255,255,255,0.18); }
+    .pm-body { overflow-y: auto; overscroll-behavior: contain; padding: 16px; display: grid; gap: 12px; background: var(--surface); }
+    .pm-cat { background: var(--white); border: 1px solid var(--border); border-top: 3px solid var(--c); border-radius: 12px; padding: 14px 14px 6px; }
+    .pm-cat-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 4px; }
+    .pm-cat-head h3 { font-family: var(--font-heading); font-weight: 700; font-size: 17px; color: var(--dark); }
+    .pm-cat-head a { font-family: var(--font-heading); font-weight: 700; font-size: 13px; color: var(--green); white-space: nowrap; }
+    .pm-cat-head a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .pm-row { padding: 10px 0; border-top: 1px solid var(--border); }
+    .pm-cat-head + .pm-row { border-top: 0; }
+    .pm-model { font-size: 13px; font-weight: 500; color: var(--muted); margin-bottom: 8px; }
+    .pm-tiers { list-style: none; display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: 6px; }
+    .pm-tiers li { display: flex; flex-direction: column; align-items: flex-start; padding: 8px 10px; border-radius: 8px; background: var(--surface); }
+    .pm-tiers span { font-family: var(--font-heading); font-size: 10.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+    .pm-tiers b { font-family: var(--font-display); font-weight: 400; font-size: 28px; line-height: 1.05; color: var(--dark); margin-top: 2px; }
+    .pm-tiers small { font-size: 11px; color: var(--muted); }
+    .pm-tiers li.best { background: rgba(22,163,74,0.09); }
+    .pm-tiers li.best b { color: var(--green); }
+    .pm-extra { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .pm-extra h3 { font-family: var(--font-heading); font-weight: 700; font-size: 15px; margin-bottom: 10px; }
+    .pm-addons { list-style: none; display: grid; gap: 6px; }
+    .pm-addons li { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: #334155; padding: 6px 0; border-bottom: 1px dashed var(--border); }
+    .pm-addons li:last-child { border-bottom: 0; }
+    .pm-addons b { font-family: var(--font-heading); font-weight: 700; color: var(--dark); text-align: right; }
+    .pm-note { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; line-height: 1.55; color: #334155; background: rgba(22,163,74,0.08); border: 1px solid rgba(22,163,74,0.22); border-radius: 10px; padding: 12px 14px; }
+    .pm-note svg { color: var(--green); flex-shrink: 0; margin-top: 2px; }
+    .pm-foot { display: flex; flex-direction: column; gap: 10px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); border-top: 1px solid var(--border); background: var(--white); }
+    .pm-foot p { font-size: 13px; color: var(--muted); }
+    .pm-foot .btn-main { justify-content: center; }
+    html:has(.pm[open]) { overflow: hidden; }
+    @keyframes pmUp { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+    @media (min-width: 700px) {
+      .pm { margin: auto; width: min(780px, calc(100% - 48px)); max-height: calc(100dvh - 48px); border-radius: 18px; box-shadow: 0 40px 100px rgba(7,17,31,0.45); }
+      .pm-head { padding: 28px 28px 24px; }
+      .pm-title { font-size: 44px; }
+      .pm-body { padding: 20px 28px; gap: 14px; }
+      .pm-cat { padding: 16px 18px 8px; }
+      .pm-row { display: grid; grid-template-columns: 170px 1fr; gap: 16px; align-items: center; }
+      .pm-model { margin: 0; font-size: 14px; color: #334155; }
+      .pm-foot { flex-direction: row; align-items: center; justify-content: space-between; padding: 16px 28px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .pm[open] { animation: none; } }
   </style>
 </head>
 <body>
@@ -1012,7 +1065,7 @@
         </div>
         </div>
       </div>
-      <p class="callout reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>All bicycles are professionally maintained and inspected before rental. Our standard rental prices and long-term rental discounts apply, with delivery and collection charged separately. <a href="/rental">View bike rental prices →</a></span></p>
+      <p class="callout reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>All bicycles are professionally maintained and inspected before rental. Our standard rental prices and long-term rental discounts apply, with delivery and collection charged separately. <a href="/rental" data-open-prices aria-haspopup="dialog">View bike rental prices →</a></span></p>
     </div>
   </section>
 
@@ -1136,6 +1189,29 @@
   </section>
 
   </main>
+
+  <dialog id="price-modal" class="pm" aria-labelledby="pm-title">
+    <div class="pm-inner">
+      <div class="pm-head">
+        <div>
+          <p class="pm-kicker">Tandro Bikes · Rental rates</p>
+          <h2 id="pm-title" class="pm-title">Bike rental prices</h2>
+          <p class="pm-sub">Per bike, per day. The longer you ride, the lower your daily rate.</p>
+        </div>
+        <button type="button" class="pm-close" aria-label="Close prices" autofocus><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <div class="pm-body">
+        <div class="pm-cat" style="--c:var(--green)"><div class="pm-cat-head"><h3>Hardtail MTB</h3><a href="/hardtail-mtb">Bike details ↗</a></div><div class="pm-row"><p class="pm-model">Orbea &amp; Cube hardtails</p><ul class="pm-tiers" style="--n:2"><li><span>Days 1–10</span><b>70</b><small>GEL / day</small></li><li class="best"><span>Day 11+</span><b>50</b><small>GEL / day</small></li></ul></div></div><div class="pm-cat" style="--c:#2563EB"><div class="pm-cat-head"><h3>Gravel Bike</h3><a href="/gravel-bikes">Bike details ↗</a></div><div class="pm-row"><p class="pm-model">Regular</p><ul class="pm-tiers" style="--n:3"><li><span>Days 1–7</span><b>100</b><small>GEL / day</small></li><li><span>Days 8–14</span><b>80</b><small>GEL / day</small></li><li class="best"><span>Days 15+</span><b>60</b><small>GEL / day</small></li></ul></div><div class="pm-row"><p class="pm-model">Premium</p><ul class="pm-tiers" style="--n:3"><li><span>Days 1–7</span><b>140</b><small>GEL / day</small></li><li><span>Days 8–14</span><b>100</b><small>GEL / day</small></li><li class="best"><span>Days 15+</span><b>80</b><small>GEL / day</small></li></ul></div><div class="pm-row"><p class="pm-model">Luxury</p><ul class="pm-tiers" style="--n:3"><li><span>Days 1–7</span><b>200</b><small>GEL / day</small></li><li><span>Days 8–14</span><b>150</b><small>GEL / day</small></li><li class="best"><span>Days 15+</span><b>130</b><small>GEL / day</small></li></ul></div></div><div class="pm-cat" style="--c:var(--green)"><div class="pm-cat-head"><h3>Full Suspension MTB</h3><a href="/full-suspension-mtb">Bike details ↗</a></div><div class="pm-row"><p class="pm-model">Aluminium</p><ul class="pm-tiers" style="--n:3"><li><span>Days 1–7</span><b>160</b><small>GEL / day</small></li><li><span>Days 8–14</span><b>120</b><small>GEL / day</small></li><li class="best"><span>Days 15+</span><b>110</b><small>GEL / day</small></li></ul></div><div class="pm-row"><p class="pm-model">Carbon</p><ul class="pm-tiers" style="--n:3"><li><span>Days 1–7</span><b>190</b><small>GEL / day</small></li><li><span>Days 8–14</span><b>150</b><small>GEL / day</small></li><li class="best"><span>Days 15+</span><b>130</b><small>GEL / day</small></li></ul></div></div><div class="pm-cat" style="--c:#D97706"><div class="pm-cat-head"><h3>Hardtail E-Bike</h3><a href="/hardtail-ebike">Bike details ↗</a></div><div class="pm-row"><p class="pm-model">Hardtail e-MTB</p><ul class="pm-tiers" style="--n:3"><li><span>Days 1–3</span><b>180</b><small>GEL / day</small></li><li><span>Days 4–6</span><b>140</b><small>GEL / day</small></li><li class="best"><span>Day 7+</span><b>120</b><small>GEL / day</small></li></ul></div></div><div class="pm-cat" style="--c:#D97706"><div class="pm-cat-head"><h3>Full Suspension E-Bike</h3><a href="/full-suspension-ebike">Bike details ↗</a></div><div class="pm-row"><p class="pm-model">Full-suspension e-MTB</p><ul class="pm-tiers" style="--n:3"><li><span>Days 1–3</span><b>250</b><small>GEL / day</small></li><li><span>Days 4–6</span><b>210</b><small>GEL / day</small></li><li class="best"><span>Day 7+</span><b>180</b><small>GEL / day</small></li></ul></div></div>
+        <div class="pm-extra"><h3>Optional add-ons</h3><ul class="pm-addons"><li><span>Helmet</span><b>10 GEL / day</b></li><li><span>Pannier bags</span><b>20 GEL / day</b></li><li><span>SPD pedals</span><b>10 GEL / day</b></li><li><span>Fast 4A e-bike charger</span><b>10 GEL / day, max 100 GEL</b></li><li><span>Rental Bike Assistance Pack</span><b>150 GEL / bike</b></li></ul></div>
+        <p class="pm-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span><strong>Rates apply per tier.</strong> Example: a 10-day Regular Gravel rental is 7 days × 100 GEL + 3 days × 80 GEL = <strong>940 GEL</strong>.</span></p>
+      </div>
+      <div class="pm-foot">
+        <p>Delivery &amp; collection are charged separately.</p>
+        <a href="https://api.whatsapp.com/send/?phone=995599373788&text=Hi%2C%20I%27d%20like%20to%20rent%20bikes%20in%20Telavi%20%2F%20Kakheti.%0ARental%20dates%3A%0ARiders%20and%20their%20heights%3A%0APreferred%20bike%20categories%3A%0ADelivery%20location%3A%0AReturn%20%2F%20collection%20location%3A%0AAccessories%3A&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn-main"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Get an exact quote</span></a>
+      </div>
+    </div>
+  </dialog>
+
 
   <!-- ==========================================
        FOOTER
@@ -1396,5 +1472,22 @@
     });
   </script>
 
+<script>
+  /* Price popup: opens from any [data-open-prices] link; falls back to /rental without JS */
+  (function () {
+    var d = document.getElementById('price-modal');
+    if (!d || typeof d.showModal !== 'function') return;
+    document.querySelectorAll('[data-open-prices]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        d.showModal();
+        d.querySelector('.pm-body').scrollTop = 0;
+        if (typeof gtag === 'function') gtag('event', 'view_prices_popup');
+      });
+    });
+    d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+    d.querySelector('.pm-close').addEventListener('click', function () { d.close(); });
+  })();
+  </script>
 </body>
 </html>
