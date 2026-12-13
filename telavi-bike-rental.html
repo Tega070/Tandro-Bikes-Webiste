@@ -832,9 +832,9 @@
     .pm-close:hover { background: rgba(255,255,255,0.18); }
     .pm-body { overflow-y: auto; overscroll-behavior: contain; padding: 16px; display: grid; gap: 12px; background: var(--surface); }
     .pm-cat { background: var(--white); border: 1px solid var(--border); border-top: 3px solid var(--c); border-radius: 12px; padding: 14px 14px 6px; }
-    .pm-cat-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 4px; }
-    .pm-cat-head h3 .hot-badge { margin-left: 8px; }
-    .pm-cat-head h3 { font-family: var(--font-heading); font-weight: 700; font-size: 17px; color: var(--dark); }
+    .pm-cat-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 4px; }
+    .pm-cat-head h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-family: var(--font-heading); font-weight: 700; font-size: 17px; line-height: 1.3; color: var(--dark); }
+    .pm-cat-head h3 .hot-badge { margin: 0; line-height: 1; padding: 5px 10px 5px 8px; }
     .pm-cat-head a { font-family: var(--font-heading); font-weight: 700; font-size: 13px; color: var(--green); white-space: nowrap; }
     .pm-cat-head a:hover { text-decoration: underline; text-underline-offset: 3px; }
     .pm-row { padding: 10px 0; border-top: 1px solid var(--border); }
