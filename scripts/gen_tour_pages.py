@@ -32,9 +32,9 @@ HEAD_CSS = r"""
     .nav-inner { max-width: var(--max-w); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
     .nav-logo { display: flex; align-items: center; gap: 10px; }
     .nav-logo img { height: 44px; width: auto; }
-    .nav-logo-name { font-family: var(--font-display); font-size: 22px; color: var(--white); letter-spacing: 1px; line-height: 1; display: flex; align-items: flex-end; gap: 5px; }
-    .nav-logo-bike-stack { display: flex; flex-direction: column; align-items: center; gap: 2px; }
-    .nav-logo-bike-stack svg { width: 18px; height: 18px; opacity: 0.9; }
+    .nav-logo-text { display: flex; flex-direction: column; justify-content: center; gap: 5px; }
+    .nav-logo-name { font-family: var(--font-display); font-size: 24px; font-weight: 400; color: var(--white); letter-spacing: 1.6px; line-height: 0.8; white-space: nowrap; }
+    .nav-logo-tag { font-family: var(--font-heading); font-size: 9px; font-weight: 700; letter-spacing: 2.35px; margin-right: -2.35px; text-transform: uppercase; color: #4ade80; line-height: 1; white-space: nowrap; }
     .nav-links { display: none; list-style: none; gap: 32px; }
     .nav-links a { font-family: var(--font-heading); font-weight: 600; font-size: 14px; letter-spacing: 0.5px; color: var(--white); opacity: 0.85; transition: opacity var(--transition); }
     .nav-links a:hover { opacity: 1; }
@@ -80,8 +80,9 @@ HEAD_CSS = r"""
       #navbar .nav-inner { gap: 8px; }
       #navbar .nav-logo { gap: 6px; flex-shrink: 0; }
       #navbar .nav-logo img { height: 36px; }
-      #navbar .nav-logo-name { font-size: 18px; }
-      #navbar .nav-logo-bike-stack img { width: 16px; }
+      #navbar .nav-logo-name { font-size: 20px; letter-spacing: 1.3px; }
+      #navbar .nav-logo-text { gap: 4px; }
+      #navbar .nav-logo-tag { font-size: 8px; letter-spacing: 1.6px; margin-right: -1.6px; }
       #navbar .nav-right { gap: 6px; }
       #navbar .btn-book { height: 36px; padding: 0 12px; gap: 6px; font-size: 12px; }
       #navbar .hamburger { min-width: 40px; padding: 6px; }
@@ -206,13 +207,7 @@ NAV_HTML = r"""
     <div class="nav-inner">
       <a href="/" class="nav-logo" aria-label="Tandro home">
         <img src="Images/Tandro Logo Without BG.png" alt="Tandro Bike Tours logo" />
-        <span class="nav-logo-name">
-          Tandro
-          <span class="nav-logo-bike-stack">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M9 10.5l3 6.5H5.5"/><path d="M9 10.5l7-1"/><path d="M16 9.5l-4 7.5"/><path d="M16 9.5l2.5 7.5"/><path d="M7.5 9.5h3.5"/><path d="M9 9.5v1"/><path d="M15 7.5h3"/><path d="M16.5 7.5l-.5 2"/></svg>
-            Bikes
-          </span>
-        </span>
+        <span class="nav-logo-text"><span class="nav-logo-name">Tandro Bikes</span><span class="nav-logo-tag">Cycling Georgia</span></span>
       </a>
       <ul class="nav-links" role="list">
         <li><a href="/">Home</a></li>
